@@ -1,5 +1,8 @@
 Generic road events for any level (1 to 20), per region and level tier. Companion to [[Road Encounters The 5000 km Journey]], which stays the fixed table for session 2.
 
+# Road events: every event and creature list
+
+Creatures are shown as Name (CR). The app picks from the list for the party's tier and sizes the fight to party size and difficulty. Side quests are events 7 and 8 of each category. Roll a d6 for the category and a d8 for the event.
 
 ## Anywhere
 
@@ -644,6 +647,146 @@ Generic road events for any level (1 to 20), per region and level tier. Companio
 - Lv 5-10: Ghast (2), Wight (3), Mummy (3), Ghost (4), Wraith (5), Vampire Spawn (5), Shadow (1/2)
 - Lv 11-16: Vampire Spawn (5), Wraith (5), Ghost (4), Mummy (3), Wight (3)
 - Lv 17-20: Vampire, Vampire Form (13), Vampire, Mist Form (13), Mummy Lord (15), Lich (21), Wraith (5)
+
+**Raiders**
+
+- Lv 1-4: Goblin Warrior (1/4), Gnoll Warrior (1/2), Hobgoblin Warrior (1/2), Bugbear Warrior (1), Ogre (2), Hobgoblin Captain (3)
+- Lv 5-10: Hobgoblin Captain (3), Ettin (4), Troll (5), Ogre (2), Oni (7), Hill Giant (5), Bugbear Stalker (3)
+- Lv 11-16: Troll (5), Stone Giant (7), Frost Giant (8), Fire Giant (9), Oni (7)
+- Lv 17-20: Storm Giant (13), Cloud Giant (9), Fire Giant (9), Frost Giant (8)
+
+## Gryndovar
+
+### Combat (scaled)
+
+1. Dead Dominion raiders slipped past the Gravewall [fight: Undead]
+2. A sandworm breaks up through the road in Qasrava [fight: Burrowers]
+3. Beasts and wyrms down from the Vhaerakoth peaks [fight: Dragons]
+4. The Forest Guard of Elarwyn turns travellers back, and not gently [fight: Wyrmrest wilds]
+5. Vaelmarian deserters and press gangs on the coast road [fight: Highwaymen and hired blades]
+6. River drakes and mirebacks in the Thalassyr marshes [fight: Marsh dwellers]
+7. Cult or fiend raiders strike the road (side quest) [fight: Cultists and fiends]
+8. Something undead hunts a passenger, or an NPC the party carries (side quest) [fight: Undead]
+
+### Social
+
+1. Vaelmarian marines halt the road for a loyalty inspection
+2. A Brindlevale village insists everyone eats first, and talks business after
+3. Tax collector inspecting the cargo for contraband
+4. Pilgrims begging for a ride
+5. Town market where rumours and favours are traded
+6. Travelling magistrate accuses the coachman of a crime, so they must argue the case or bribe him
+7. Noble convoy that offers to hire them as guards (side quest)
+8. Rival adventuring party offers a wager, or a joint job with a split reward (side quest)
+
+### Hazards and obstacles
+
+1. Qasrava dry crossing: Waterkeepers set a price, and the next well is far
+2. The Aelrun floods the canal road, and the boats charge triple
+3. Blizzard or thick fog, and they lose the road
+4. Broken axle in the middle of nowhere
+5. Poisoned water trough that makes the horses sick
+6. Wildfire races across the dry fields toward the road, and the horses panic
+7. Collapsed bridge over a gorge (side quest)
+8. Sinkhole opens in the road above old tunnels, and the carriage hangs on the edge (side quest)
+
+### Mystery
+
+1. A buried town uncovered by a shifted dune
+2. Milestones that seem to loop the road in circles (fey)
+3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
+5. Roadside shrine where the offerings keep vanishing (fey or ghost)
+6. An abandoned carriage identical to theirs, with their names on the passenger list
+7. Murder at a roadside inn (side quest)
+8. Empty caravan with signs of a struggle but no bodies (side quest)
+
+### Stealth and ambush
+
+1. A breach in the Gravewall, with something already through [fight: Undead]
+2. A desert burrow of an ashfang pack [fight: Dry-country hunters]
+3. A dragon's roost on a ledge above the road [fight: Dragons]
+4. A forest hollow held by something old [fight: Wyrmrest wilds]
+5. A river fort used by smugglers and hired blades [fight: Highwaymen and hired blades]
+6. A mine tunnel under Kharadûn where something knocks [fight: Things from the deep mines]
+7. Cultists performing a ritual by the roadside (side quest) [fight: Cultists and fiends]
+8. A slaver camp with drunk guards and a dangerous overseer (side quest) [fight: Raiders]
+
+### Wonders and roleplay
+
+1. A Brindlevale harvest feast welcomes any traveller
+2. Giant statue at a crossroads with a hidden secret
+3. Bard at a campfire sharing stories and rumours
+4. Fey crossroads where you trade a memory for a favour
+5. Harvest fair in a town, with contests, games and rumours, so it works as a rest day
+6. Healing spring at a wayside shrine where each drinker must answer one honest question
+7. Travelling merchant selling odd magic items (side quest)
+8. Treant or friendly giant guarding a stretch of road who asks for help (side quest)
+
+### Fight creatures by level (Gryndovar)
+
+**Undead**
+
+- Lv 1-4: Skeleton (1/4), Zombie (1/4), Ghoul (1), Specter (1), Warhorse Skeleton (1/2), Ghast (2), Shadow (1/2)
+- Lv 5-10: Ghast (2), Wight (3), Mummy (3), Ghost (4), Wraith (5), Vampire Spawn (5), Shadow (1/2)
+- Lv 11-16: Vampire Spawn (5), Wraith (5), Ghost (4), Mummy (3), Wight (3)
+- Lv 17-20: Vampire, Vampire Form (13), Vampire, Mist Form (13), Mummy Lord (15), Lich (21), Wraith (5)
+
+**Burrowers**
+
+- Lv 1-4: Giant Centipede (1/4), Giant Scorpion (3), Ankheg (2), Rust Monster (1/2), Giant Wolf Spider (1/4)
+- Lv 5-10: Bulette (5), Giant Scorpion (3), Ankheg (2), Otyugh (5), Roper (5), Xorn (5)
+- Lv 11-16: Behir (11), Remorhaz (11), Bulette (5), Roper (5), Otyugh (5)
+- Lv 17-20: Purple Worm (15), Remorhaz (11), Behir (11)
+
+**Dragons**
+
+- Lv 1-4: White Dragon Wyrmling (2), Black Dragon Wyrmling (2), Green Dragon Wyrmling (2), Copper Dragon Wyrmling (1), Brass Dragon Wyrmling (1), Pseudodragon (1/4), Blue Dragon Wyrmling (3), Red Dragon Wyrmling (4)
+- Lv 5-10: Young White Dragon (6), Young Brass Dragon (6), Young Black Dragon (7), Young Copper Dragon (7), Young Bronze Dragon (8), Young Green Dragon (8), Red Dragon Wyrmling (4)
+- Lv 11-16: Young Blue Dragon (9), Young Red Dragon (10), Young Gold Dragon (10), Adult White Dragon (13), Adult Black Dragon (14), Adult Green Dragon (15)
+- Lv 17-20: Adult White Dragon (13), Adult Black Dragon (14), Adult Copper Dragon (14), Adult Red Dragon (17), Adult Blue Dragon (16), Adult Gold Dragon (17), Ancient White Dragon (20), Ancient Green Dragon (22), Ancient Red Dragon (24)
+
+**Wyrmrest wilds**
+
+- Lv 1-4: Dire Wolf (1), Giant Elk (2), Black Bear (1/2), Dryad (1), Awakened Tree (2), Owlbear (3)
+- Lv 5-10: Owlbear (3), Treant (9), Shambling Mound (5), Unicorn (5), Manticore (3)
+- Lv 11-16: Treant (9), Young Green Dragon (8), Unicorn (5), Adult Green Dragon (15)
+- Lv 17-20: Adult Green Dragon (15), Storm Giant (13), Treant (9), Adult Bronze Dragon (15)
+
+**Highwaymen and hired blades**
+
+- Lv 1-4: Bandit (1/8), Tough (1/2), Scout (1/2), Spy (1), Warrior Infantry (1/8), Bandit Captain (2)
+- Lv 5-10: Bandit Captain (2), Knight (3), Warrior Veteran (3), Gladiator (5), Mage (6), Tough Boss (4)
+- Lv 11-16: Gladiator (5), Mage (6), Assassin (8), Archmage (12), Knight (3), Warrior Veteran (3)
+- Lv 17-20: Archmage (12), Assassin (8), Gladiator (5), Mage (6)
+
+**Marsh dwellers**
+
+- Lv 1-4: Crocodile (1/2), Giant Frog (1/4), Giant Toad (1), Giant Lizard (1/4), Constrictor Snake (1/4), Swarm of Insects (1/2)
+- Lv 5-10: Giant Crocodile (5), Shambling Mound (5), Hydra (8), Will-o’-Wisp (2), Green Hag (3), Otyugh (5)
+- Lv 11-16: Hydra (8), Spirit Naga (8), Young Green Dragon (8), Adult Black Dragon (14), Chuul (4)
+- Lv 17-20: Adult Black Dragon (14), Adult Green Dragon (15), Hydra (8), Purple Worm (15)
+
+**Cultists and fiends**
+
+- Lv 1-4: Cultist (1/8), Imp (1), Quasit (1), Cultist Fanatic (2), Priest (2), Dretch (1/4)
+- Lv 5-10: Cultist Fanatic (2), Bearded Devil (3), Succubus (4), Incubus (4), Barbed Devil (5), Priest (2)
+- Lv 11-16: Vrock (6), Hezrou (8), Chain Devil (8), Bone Devil (9), Glabrezu (9), Horned Devil (11), Erinyes (12)
+- Lv 17-20: Nalfeshnee (13), Horned Devil (11), Ice Devil (14), Marilith (16), Erinyes (12), Balor (19)
+
+**Dry-country hunters**
+
+- Lv 1-4: Giant Hyena (1), Giant Scorpion (3), Lion (1), Giant Vulture (1), Dust Mephit (1/2)
+- Lv 5-10: Mummy (3), Giant Scorpion (3), Manticore (3), Gorgon (5), Salamander (5), Air Elemental (5)
+- Lv 11-16: Gorgon (5), Manticore (3), Efreeti (11), Djinni (11), Sphinx of Lore (11), Behir (11), Young Red Dragon (10)
+- Lv 17-20: Mummy Lord (15), Purple Worm (15), Adult Gold Dragon (17), Adult Red Dragon (17), Sphinx of Valor (17)
+
+**Things from the deep mines**
+
+- Lv 1-4: Giant Centipede (1/4), Grimlock (1/4), Darkmantle (1/2), Gray Ooze (1/2), Rust Monster (1/2), Gelatinous Cube (2)
+- Lv 5-10: Black Pudding (4), Otyugh (5), Roper (5), Xorn (5), Gelatinous Cube (2), Drider (6)
+- Lv 11-16: Aboleth (10), Stone Golem (10), Drider (6), Remorhaz (11), Hezrou (8)
+- Lv 17-20: Purple Worm (15), Aboleth (10), Iron Golem (16), Nalfeshnee (13)
 
 **Raiders**
 
