@@ -1,7 +1,5 @@
 Brunna's grandchild · Mossgarth, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A dwarf child who lives at The Dented Anvil and has decided that the party are heroes. Pip follows them around town.

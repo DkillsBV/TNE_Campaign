@@ -1,7 +1,5 @@
 Coal hauler · Slagwynd, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A young adult male orc who carries coal and iron for the forges. Gentle, strong and saving up to buy his own cart.

@@ -1,7 +1,5 @@
 Keeper of the Hold's archive · Dunmarch Hold, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 An elderly male gnome who looks after the records and old banners from the time Dunmarch was a capital. The officers have moved crates of supplies into half of his archive.

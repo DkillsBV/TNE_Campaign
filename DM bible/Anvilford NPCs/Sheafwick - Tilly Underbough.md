@@ -1,7 +1,5 @@
 Farmer on the newer fields · Sheafwick, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A female halfling who came from the west and now works one of the newer fields.

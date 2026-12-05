@@ -1,7 +1,5 @@
 Owner of one of the front houses · Hitchwell, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 An adult female tiefling who runs a house that looks like any other. She is careful, sharp and protective of the people who work for her.

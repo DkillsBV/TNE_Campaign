@@ -1,7 +1,5 @@
 Smith · Slagwynd, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A female dwarf smith with burn scars on both arms. She has been working nearly without sleep since the army arrived.

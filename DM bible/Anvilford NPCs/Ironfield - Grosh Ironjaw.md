@@ -1,7 +1,5 @@
 Veteran soldier · Ironfield, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 An older male orc in the frontier regiments who joined for the wages and stayed for the people. He runs the dice game.

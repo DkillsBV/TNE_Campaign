@@ -1,7 +1,5 @@
 Cloth merchant · Coppercross, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A human woman in her forties who has had the same stall for twenty years. She remembers when Coppercross was quiet.

@@ -1,7 +1,5 @@
 Refugee · Westerrest, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A female halfling mother from the lost western province. Every evening she sets one extra plate.

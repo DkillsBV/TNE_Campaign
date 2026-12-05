@@ -1,7 +1,5 @@
 Former clerk · Westerrest, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 An older human man who kept records in the western province. He saw it go from a dispute on paper to soldiers in the street.

@@ -1,7 +1,5 @@
 Farmer · Sheafwick, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A human farmer in his sixties whose harvest is almost ready. Soldiers keep cutting across his fields.

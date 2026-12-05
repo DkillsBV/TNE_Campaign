@@ -1,7 +1,5 @@
 Unton sergeant · Ironfield, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A human woman who commands a group of new levies and a few veterans.

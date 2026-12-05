@@ -1,7 +1,5 @@
 Trader and unofficial town crier · Coppercross, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A male gnome who sells pots, string and anything else that fits on his stall at The Crossing. He hears everything and repeats most of it.

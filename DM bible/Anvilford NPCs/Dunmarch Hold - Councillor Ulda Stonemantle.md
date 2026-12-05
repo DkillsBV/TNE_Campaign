@@ -1,7 +1,5 @@
 Member of the council · Dunmarch Hold, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 An elderly female dwarf who has sat on the council for longer than most of the officers have been alive. She is proud of Dunmarch's past as a capital and glad to be part of [[Unton]]. She does not like her council hall being used as a bedroom.

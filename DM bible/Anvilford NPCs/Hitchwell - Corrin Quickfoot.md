@@ -1,7 +1,5 @@
 Fixer · Hitchwell, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
 
-Everything below is my proposal. Change anything that doesn't fit.
-
 ## Who they are
 
 A male halfling who knows everyone and owes about half of them. He arranges things that are not sold by daylight.
