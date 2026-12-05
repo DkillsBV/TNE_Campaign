@@ -6,6 +6,8 @@ Grael was never conquered, married into an empire, or born from tragedy — it w
 
 **Dwarves** remain Grael's founding and dominant people — the miners, engineers, and senators whose expertise in stonework and ore-craft built the Republic's fortune in the first place, and whose culture still shapes its architecture, its work ethic, and its blunt, ledger-minded approach to governance. But Grael's mines needed hands faster than dwarven families alone could provide, and the wages were honest enough that word spread. **Humans, gnomes, goliaths, halflings, orcs, elves, tieflings, and dragonborn** all arrived over the generations that followed, drawn by steady work and a nation that, unusually, never asked what you were before it asked what you could do.
 
+In recent years, **dragonborn** from the Crimson Forests have started travelling on from [[Untore]] to Grael. Their numbers recently passed 100, which earned them their own two seats in the Twin Seats.
+
 ### The Twin Seats
 
 That founding pragmatism eventually became formal law. Every race with an established population in Grael holds exactly two seats in the ruling senate — one male, one female — regardless of that race's total numbers or how recently they arrived. A race gains its two seats the moment its population across the nation reaches 100. A dwarf senator carries no more formal weight than a halfling one, even though dwarves outnumber halflings many times over in the mines below. The arrangement, known as the **Twin Seats**, was written into Grael's charter specifically to prevent its founding race from ever legislating the rest into second-class status simply by weight of numbers — a dwarf-built safeguard against a dwarf-dominated future.
