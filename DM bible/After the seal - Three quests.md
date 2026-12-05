@@ -2,11 +2,11 @@ ONLY FOR THE DM · Party level 4 · 5 players · After [[The Seal Dungeon]]
 
 ## How it works
 
-The party lands in the northern nation, north of [[Empire of Am Aupeth]], and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
+The party lands in [[Cangansov]], north of [[Empire of Am Aupeth]], and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
 
 ## 1. Find out where she is and what she is doing
 
-A town that Am Aupeth has taken, run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
+A town in southern [[Cangansov]] that Am Aupeth has taken, run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
 
 - **Roleplay:** win the trust of a clerk who has a lot to lose.
 - **Puzzle:** piece together three clues: a supply order, a courier route and a sermon. Together they point to the capital.
@@ -39,6 +39,9 @@ A muster camp where the army is gathering.
 ## The second battle of Anvilford
 
 Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). What they found out decides how ready their side is.
+
+- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies, such as the [[Kingdom of Taginumn]].
+- If the party failed to convince Grael, Grael and its allies come late or not at all.
 
 ## Balance
 

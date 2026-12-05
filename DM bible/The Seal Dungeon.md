@@ -62,6 +62,6 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 
 - **Start of the fight:** [[Vashtera Aupeth III]] breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside.
 - **Combat:** the fight happens outside. Use her stat block, but at level 4 leave out Decree of the Motherhouse, and give her only 1 Legendary Action per round and 1 Legendary Resistance.
-- **Half HP (75):** she teleports herself and the party away. She goes to the capital (**the players don't know this**). The party is sent to the northern nation, north of [[Empire of Am Aupeth]].
+- **Half HP (75):** she teleports herself and the party away. She goes to the capital (**the players don't know this**). The party is sent to [[Cangansov]], north of [[Empire of Am Aupeth]].
 
 Continue with [[After the seal - Three quests]].
