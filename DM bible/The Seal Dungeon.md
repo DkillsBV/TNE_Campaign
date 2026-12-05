@@ -1,10 +1,10 @@
-ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, level 3 to 5
+ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, level 3 (level 4 at the end)
 
 ![[The Seal Dungeon Map.png|700]]
 
 ## How it works
 
-The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they reach **level 4** after room 4 and **level 5** after room 8, each time with a long rest. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
+The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through the dungeon and reach **level 4** at the end of it. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
 
 ## 1. The Gate (puzzle + combat)
 
@@ -25,7 +25,7 @@ A long table, still laid for dinner, with one chair for each party member. Let t
 - **Puzzle:** put the Motherhouse's records in order, using seals, handwriting and events (DC 13 History or Investigation, three successes).
 - **Find:** one year is scratched out. Old carvings show the crown with empty jewel settings.
 
-**Milestone: level 4, with a long rest.**
+**Long rest.**
 
 ## 5. The Fertile Garden (puzzle + combat)
 
@@ -45,7 +45,7 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 - **Puzzle:** each crossing costs something: an item, a memory told aloud or some Hit Points. A coin with an empty jewel setting pays for everyone.
 - **Combat:** 2 Ghasts and 8 Skeletons push from behind.
 
-**Milestone: level 5, with a long rest.**
+**Long rest.**
 
 ## 9. The Quiet Room (story)
 
@@ -53,9 +53,11 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 
 ## 10. The Last Ward (combat + puzzle)
 
-- **Combat:** 3 Wights and 8 Skeletons.
+- **Combat:** 2 Wights and 8 Skeletons.
 - **Puzzle:** keep the ward alive by standing on the four pillars' marks. It weakens when party members hurt each other, even by accident.
 
 ## 11. The Seal (finale)
 
 [[Vashtera Aupeth III]] breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside. Give them something they can still win before that: saving the spirits, taking a jewel or learning how to hurt her.
+
+**Milestone: level 4, once they are outside.**
