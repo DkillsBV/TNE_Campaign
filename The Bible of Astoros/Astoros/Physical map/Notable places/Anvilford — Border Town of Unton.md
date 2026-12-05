@@ -29,7 +29,9 @@ For a long time this was not a military post, and Anvilford was a smaller place,
 
 The old capital, walled off on the eastern side of the town. Its walls are older than anyone living can remember, raised when Dunmarch still answered to nobody but itself, and the people inside them talk about that time with interest rather than longing. At its heart stands one large government building, **the Council Hall**, where the council meets and where the higher ranks of the army now stay. Around it are mostly homes, with some storage, services and a modest number of guards. The Hold was built for governing more than for fighting, and it shows: rooms meant for clerks now hold officers' cots, and maps cover tables that used to carry ledgers.
 
-**People:** [[Commander Torgrim Ashvein]], [[Dunmarch Hold - Councillor Ulda Stonemantle|Councillor Ulda Stonemantle]]
+[[Commander Torgrim Ashvein]] leads the defence from the Hold.
+
+**People:** [[Dunmarch Hold - Councillor Ulda Stonemantle|Councillor Ulda Stonemantle]], [[Dunmarch Hold - Nim Fennwhistle|Nim Fennwhistle]]
 
 ## The Town
 
