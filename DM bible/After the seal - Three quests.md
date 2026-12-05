@@ -2,11 +2,11 @@ ONLY FOR THE DM · Party level 4 · 5 players · After [[The Seal Dungeon]]
 
 ## How it works
 
-The party lands in the northern nation, north of [[Empire of Am Aupeth]], and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
+The party lands in [[Cangansov]], north of [[Empire of Am Aupeth]], and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
 
 ## 1. Find out where she is and what she is doing
 
-A town that Am Aupeth has taken, run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
+A town in southern [[Cangansov]] that Am Aupeth has taken, run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
 
 - **Roleplay:** win the trust of a clerk who has a lot to lose.
 - **Puzzle:** piece together three clues: a supply order, a courier route and a sermon. Together they point to the capital.
@@ -30,15 +30,27 @@ A muster camp where the army is gathering.
 
 - **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
-- **Roleplay:** convince the Twin Seats senate in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
-- **Success:** Unton is ready and Grael sends help to Anvilford.
-- **Failure:** Unton gets an incomplete warning, or Grael stays out.
+- **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
+  - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. With proof, the undecided come over without a roll. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].
+- **Success:** Unton is ready. With a majority in the Twin Seats, Grael's allies come to Anvilford on time and in full force.
+- **Failure:** Unton gets an incomplete warning. Without a majority, Grael's allies only come once Unton has nearly fallen.
 
 **Milestone: level 5, after quest 3.**
 
 ## The second battle of Anvilford
 
 Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). What they found out decides how ready their side is.
+
+- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent, with the [[Kingdom of Taginumn]] leading the way.
+- Without a majority, Grael and its allies only come once [[Unton]] has nearly fallen. They come in **full force**, but in **stages**, closer nations first:
+
+| Stage | Who arrives |
+|---|---|
+| 1 | [[Kingdom of Taginumn]], [[Firk]], Wesch |
+| 2 | [[Grael]], [[Baval pen]], Ins, [[Virk]] |
+| 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]], [[Tuis]] |
+
+[[Manorn nore]] only comes if [[Cangansov]] falls.
 
 ## Balance
 
