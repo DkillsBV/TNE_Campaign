@@ -65,3 +65,66 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 - **Half HP (75):** she teleports herself and the party away. She goes to the capital (**the players don't know this**). The party is sent to [[Cangansov]], north of [[Empire of Am Aupeth]].
 
 Continue with [[After the seal - Three quests]].
+
+---
+
+## Spare rooms (only if the party is fast)
+
+A spare room is on the route: if you use it, the party has to go through it. Pick the map that matches the rooms you use. Check the clock at each long rest: session 1 should end after room 4 and session 2 after room 8. If the party is more than 30 minutes ahead, add one.
+
+### The eight maps
+
+**No spare rooms**
+![[The Seal Dungeon Map.png|500]]
+
+**With A**
+![[The Seal Dungeon Map with A.png|500]]
+
+**With B**
+![[The Seal Dungeon Map with B.png|500]]
+
+**With C**
+![[The Seal Dungeon Map with C.png|500]]
+
+**With A and B**
+![[The Seal Dungeon Map with AB.png|500]]
+
+**With A and C**
+![[The Seal Dungeon Map with AC.png|500]]
+
+**With B and C**
+![[The Seal Dungeon Map with BC.png|500]]
+
+**With A, B and C**
+![[The Seal Dungeon Map with ABC.png|500]]
+
+### A. The Cells (story) · after room 2 · about 30 minutes
+
+![[Spare - The Cells.png|600]]
+
+One prisoner is still locked up. They know the way ahead, but they can't say why everyone else is gone and they aren't.
+
+- **Choice:** free them or leave them. Let the party argue about it.
+- **Check:** DC 13 Insight shows they are hiding something, not whether it is dangerous.
+- **If freed:** they give one hint for a later puzzle, then slip away when nobody is looking.
+- **If left:** the party hears them calling for a long time.
+
+### B. The Flooded Stair (puzzle) · after room 4 · about 30 minutes
+
+![[Spare - The Flooded Stair.png|600]]
+
+The stairs go down and the water comes up.
+
+- **Puzzle:** three wheels close the water gates. The marks on the wall show the order (DC 13 Investigation).
+- **Wrong wheel:** the water rises faster. Each character makes a DC 12 Strength saving throw or takes 1d6 bludgeoning damage.
+- **Other ways:** swimming down, holding a gate shut or a clever spell all count.
+
+### C. The Mirror Hall (combat + story) · after room 8 · about 60 minutes
+
+![[Spare - The Mirror Hall.png|600]]
+
+Every character sees a copy of themselves that says what they are afraid to say.
+
+- **Story:** talking honestly with their copy makes it fade.
+- **Combat:** if someone attacks a mirror, 2 Doppelgangers (official 5.5e stat block, 1,400 XP) step out wearing the faces of party members.
+
