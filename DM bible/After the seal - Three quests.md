@@ -40,7 +40,7 @@ A muster camp where the army is gathering.
 
 Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). What they found out decides how ready their side is.
 
-- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies, such as the [[Kingdom of Taginumn]].
+- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent, with the [[Kingdom of Taginumn]] leading the way.
 - If the party failed to convince Grael, Grael and its allies come late or not at all.
 
 ## Balance
