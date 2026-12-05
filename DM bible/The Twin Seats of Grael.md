@@ -2,7 +2,7 @@ ONLY FOR THE DM · Government of [[Grael]] · [[Antwin — Capital of the Grael 
 
 ## How it works
 
-The Twin Seats have 18 seats: one man and one woman for each of the 9 races. A race gets its two seats the moment its population across [[Grael]] reaches 100. At the start **7 say yes**, **6 are undecided** and **5 say no**. The party needs **10**, a majority. With a majority, [[Grael]]'s allies come **on time** and in **full force**.
+The Twin Seats have 18 seats: one man and one woman for each of the 9 races. A race gets its two seats the moment its population across [[Grael]] reaches 100. At the start **7 say yes**, **6 are undecided** and **5 say no**. The party needs **10**, a majority. With a majority, [[Grael]]'s allies come **on time** and in **full force**. Without it, they only come once [[Unton]] has **nearly fallen**.
 
 - **Undecided** (maybes): if the players can prove their story (what they found in quests 1 and 2), all 6 come over without a roll. Without proof: the solution or a good compromise and a DC 12 Persuasion check.
 - **No** (harder): the solution or a good compromise **and** a Persuasion check against the DC in the table.

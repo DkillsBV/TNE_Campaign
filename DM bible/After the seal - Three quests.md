@@ -33,7 +33,7 @@ A muster camp where the army is gathering.
 - **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
   - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. With proof, the undecided come over without a roll. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].
 - **Success:** Unton is ready. With a majority in the Twin Seats, Grael's allies come to Anvilford on time and in full force.
-- **Failure:** Unton gets an incomplete warning, or Grael stays out.
+- **Failure:** Unton gets an incomplete warning. Without a majority, Grael's allies only come once Unton has nearly fallen.
 
 **Milestone: level 5, after quest 3.**
 
@@ -42,7 +42,7 @@ A muster camp where the army is gathering.
 Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). What they found out decides how ready their side is.
 
 - **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent, with the [[Kingdom of Taginumn]] leading the way.
-- If the party failed to convince Grael, Grael and its allies come late or not at all.
+- Without a majority, Grael and its allies only come once [[Unton]] has nearly fallen.
 
 ## Balance
 
