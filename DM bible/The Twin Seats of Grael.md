@@ -8,42 +8,42 @@ The Twin Seats have 16 seats: one man and one woman for each of the 8 races. 6 a
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **Hrolda Veinwright** | Dwarf | F | "Grael can't sell ore to a continent that is on fire." |
-| **Dorrak Pitborn** | Orc | M | "I know what they do with orcs. I won't wait for it." |
-| **Vesna Cole** | Tiefling | F | "They already blame our people for their harvests." |
-| **Teo Barleycroft** | Halfling | M | "Villages like ours are being erased." |
-| **Vorun Highmantle** | Goliath | M | "Taginumn remembers its friends. So should we." |
-| **Maren Holt** | Human | F | "Unton waited too long. We saw how that went." |
+| **[[Dwarf - Hrolda Veinwright\|Hrolda Veinwright]]** | Dwarf | F | "Grael can't sell ore to a continent that is on fire." |
+| **[[Orc - Dorrak Pitborn\|Dorrak Pitborn]]** | Orc | M | "I know what they do with orcs. I won't wait for it." |
+| **[[Tiefling - Vesna Cole\|Vesna Cole]]** | Tiefling | F | "They already blame our people for their harvests." |
+| **[[Halfling - Teo Barleycroft\|Teo Barleycroft]]** | Halfling | M | "Villages like ours are being erased." |
+| **[[Goliath - Vorun Highmantle\|Vorun Highmantle]]** | Goliath | M | "Taginumn remembers its friends. So should we." |
+| **[[Human - Maren Holt\|Maren Holt]]** | Human | F | "Unton waited too long. We saw how that went." |
 
 ## Is this even true? (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **Edric Sallow** | Human | M | "Escaped prisoners tell whatever story gets them help." |
-| **Saelith Morrow** | Elf | F | "Show me something I can check." |
+| **[[Human - Edric Sallow\|Edric Sallow]]** | Human | M | "Escaped prisoners tell whatever story gets them help." |
+| **[[Elf - Saelith Morrow\|Saelith Morrow]]** | Elf | F | "Show me something I can check." |
 
 ## We are no army (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **Bram Oskelund** | Dwarf | M | "We have a militia, not an army. Who stands next to us?" |
-| **Kaela Stoneshoulder** | Goliath | F | "Courage is nothing if we stand alone." |
+| **[[Dwarf - Bram Oskelund\|Bram Oskelund]]** | Dwarf | M | "We have a militia, not an army. Who stands next to us?" |
+| **[[Goliath - Kaela Stoneshoulder\|Kaela Stoneshoulder]]** | Goliath | F | "Courage is nothing if we stand alone." |
 
 ## Why not stay out? (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **Wenna Tinderby** | Gnome | F | "They keep gnomes as clerks. Is that worth dying over?" |
-| **Posy Amberfoot** | Halfling | F | "I won't send our children to a war that isn't here." |
+| **[[Gnome - Wenna Tinderby\|Wenna Tinderby]]** | Gnome | F | "They keep gnomes as clerks. Is that worth dying over?" |
+| **[[Halfling - Posy Amberfoot\|Posy Amberfoot]]** | Halfling | F | "I won't send our children to a war that isn't here." |
 
 ## Against, they can't be won (4)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **Orrin Fizzlemark** | Gnome | M | "War is bad for the ledgers. Trade with whoever wins." |
-| **Caerun Vell** | Elf | M | "I have seen empires come and go. This one will too." |
-| **Urzha Redtally** | Orc | F | "Orcs always bleed first. Not this time." |
-| **Lucan Emberly** | Tiefling | M | "If we lose, we are the first they hunt down." |
+| **[[Gnome - Orrin Fizzlemark\|Orrin Fizzlemark]]** | Gnome | M | "War is bad for the ledgers. Trade with whoever wins." |
+| **[[Elf - Caerun Vell\|Caerun Vell]]** | Elf | M | "I have seen empires come and go. This one will too." |
+| **[[Orc - Urzha Redtally\|Urzha Redtally]]** | Orc | F | "Orcs always bleed first. Not this time." |
+| **[[Tiefling - Lucan Emberly\|Lucan Emberly]]** | Tiefling | M | "If we lose, we are the first they hunt down." |
 
 ## What convinces them
 
