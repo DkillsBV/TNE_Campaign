@@ -23,13 +23,13 @@ Long ago, **Dunmarch Hold** was the capital of an old country of its own. Today 
 
 For a long time this was not a military post, and Anvilford was a smaller place, a village beside the Hold. It was not a border settlement either. That changed barely a year ago, when [[Unton]] lost its western province to the [[Empire of Am Aupeth]]. The border now lies to the west, refugees have settled along the river, new farms and roads have appeared, and an army is camped outside. What was once a village has grown into a town of roughly 2,500 people, not counting the soldiers.
 
----
+
 
 ## Dunmarch Hold
 
 The old capital, walled off on the eastern side of the town. At its heart stands one large government building, where the council meets and where the higher ranks of the army now stay. Around it are mostly homes, with some storage, services and a modest number of guards.
 
----
+
 
 ## The Town
 
