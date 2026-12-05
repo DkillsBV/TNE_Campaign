@@ -74,6 +74,8 @@ These are not on the map. Check the clock at each long rest: session 1 should en
 
 ### The Cells (story) · after room 2 · about 30 minutes
 
+![[Spare - The Cells.png|600]]
+
 One prisoner is still locked up. They know the way ahead, but they can't say why everyone else is gone and they aren't.
 
 - **Choice:** free them or leave them. Let the party argue about it.
@@ -83,6 +85,8 @@ One prisoner is still locked up. They know the way ahead, but they can't say why
 
 ### The Flooded Stair (puzzle) · after room 4 · about 30 minutes
 
+![[Spare - The Flooded Stair.png|600]]
+
 The stairs go down and the water comes up.
 
 - **Puzzle:** three wheels close the water gates. The marks on the wall show the order (DC 13 Investigation).
@@ -90,6 +94,8 @@ The stairs go down and the water comes up.
 - **Other ways:** swimming down, holding a gate shut or a clever spell all count.
 
 ### The Mirror Hall (combat + story) · after room 8 · about 60 minutes
+
+![[Spare - The Mirror Hall.png|600]]
 
 Every character sees a copy of themselves that says what they are afraid to say.
 
