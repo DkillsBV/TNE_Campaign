@@ -34,4 +34,4 @@ A village lies on the army's road and nobody there believes a few escaped prison
 
 ## Balance
 
-For 5 characters of level 4, the 2024 XP budget is about 1,250 (Low), 1,875 (Moderate) and 2,500 (High). These fights stay under Low on paper (about 650, 500 and 650 XP), but the number of enemies makes them feel harder. If it is too easy, add a second wave.
+For 5 characters of level 4, the 2024 XP budget is about 1,250 (Low), 1,875 (Moderate) and 2,500 (High). These fights stay under Low on paper (about 600, 500 and 650 XP), but the number of enemies makes them feel harder. If it is too easy, add a second wave.
