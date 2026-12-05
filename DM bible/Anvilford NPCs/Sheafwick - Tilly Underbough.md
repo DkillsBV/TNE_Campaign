@@ -12,7 +12,7 @@ Bright and busy, talks while working.
 
 ## What they want from the party
 
-Peace with her older neighbours, starting with [[Wendel Marsh]].
+Peace with her older neighbours, starting with [[Sheafwick - Wendel Marsh|Wendel Marsh]].
 
 ## What they know
 

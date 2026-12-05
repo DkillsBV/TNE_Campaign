@@ -21,7 +21,7 @@ To see a real spell or a real sword, and to be allowed to come along.
 
 ## Before the fight
 
-[[Brunna Hollin]] wants Pip kept indoors. Pip disagrees.
+[[Mossgarth - Brunna Hollin|Brunna Hollin]] wants Pip kept indoors. Pip disagrees.
 
 ## After
 

@@ -4,7 +4,7 @@ Everything below is my proposal. Change anything that doesn't fit.
 
 ## Who they are
 
-A female dwarf widow who runs The Dented Anvil. She saves a table by the hearth for guests she likes, and decides quickly whether she likes them. Her grandchild [[Pip Hollin]] helps, or claims to.
+A female dwarf widow who runs The Dented Anvil. She saves a table by the hearth for guests she likes, and decides quickly whether she likes them. Her grandchild [[Mossgarth - Pip Hollin|Pip Hollin]] helps, or claims to.
 
 ## How they talk
 
