@@ -4,7 +4,7 @@ The army wears the party down. [[Vashtera Aupeth III]] arrives when they are alr
 
 ## Where it happens
 
-The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]], at the bottom of Dravethis. The town of [[Anvilford - Village of the Dunmlarch Keep|Anvilford]] lies in [[Unton]], with the border on its western side. The battle is fought in the open ground west of the town, beyond the Ironfield army camp. The party is in [[Anvilford - Village of the Dunmlarch Keep|Anvilford]] gathering information before the fight. Dunmarch Hold, the capital of an old country, is part of the town. The scar at the heart of the empire is within reach to the north-west, which fits the clues in [[The Price of the First Crown]].
+The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]], at the bottom of Dravethis. The town of [[Anvilford — Border Town of Unton|Anvilford]] lies in [[Unton]], with the border on its western side. The battle is fought in the open ground west of the town, beyond the Ironfield army camp. The party is in [[Anvilford — Border Town of Unton|Anvilford]] gathering information before the fight. Dunmarch Hold, the capital of an old country, is part of the town. The scar at the heart of the empire is within reach to the north-west, which fits the clues in [[The Price of the First Crown]].
 
 ## The battle at large
 
@@ -49,7 +49,7 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 1. **Rounds 1 to 2:** the first group closes in. The party kills many quickly and should feel they can win.
 2. **Rounds 3 to 4:** a second group pushes in from the flanks. Press the Line starts to hurt, since the party cannot kill them faster than they arrive. Show the party the Unton line fighting and slowly giving ground.
-3. **Vashtera arrives:** at the end of round 4 or 5, or earlier if two players drop to 0 HP.
+3. **Vashtera arrives:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round.
 
 ## Vashtera's entrance
 
