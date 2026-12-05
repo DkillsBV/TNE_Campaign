@@ -1,10 +1,10 @@
-ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, level 3 (level 4 at the end)
+ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, level 3 (level 4 for the seal)
 
 ![[The Seal Dungeon Map.png|700]]
 
 ## How it works
 
-The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through the dungeon and reach **level 4** at the end of it. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
+The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through rooms 1 to 10 and reach **level 4** just before the fight at the seal. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
 
 ## 1. The Gate (puzzle + combat)
 
@@ -56,8 +56,11 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 - **Combat:** 2 Wights and 8 Skeletons.
 - **Puzzle:** keep the ward alive by standing on the four pillars' marks. It weakens when party members hurt each other, even by accident.
 
+**Milestone: level 4, with a short rest.**
+
 ## 11. The Seal (finale)
 
-[[Vashtera Aupeth III]] breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside. Give them something they can still win before that: saving the spirits, taking a jewel or learning how to hurt her.
+- **Combat:** [[Vashtera Aupeth III]] fights them. Use her stat block, but at level 4 leave out Decree of the Motherhouse, and give her only 1 Legendary Action per round and 1 Legendary Resistance.
+- **Half HP (75):** she breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside.
 
-**Milestone: level 4, once they are outside.**
+Continue with [[After the seal - Three quests]], while she and her armies rally to take over [[Unton]].
