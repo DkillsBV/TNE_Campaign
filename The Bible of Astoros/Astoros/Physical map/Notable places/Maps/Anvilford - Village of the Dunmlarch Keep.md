@@ -45,7 +45,7 @@ A calm residential district in the north-east. It is home to the large inn where
 
 ### Hitchwell
 
-A small district where the north road comes into town. It is a place of services, inns and drink, with a shadier side: a red light district and sales that only happen after dark. Not all of it is shady.
+A small district where the north road comes into town. It is a place of services, inns and drink, with a shadier side: a red light district and sales that only happen after dark. Not all of it is shady. Some of the houses look like ordinary homes but are really a front for "nightly" activities for sale.
 
 ---
 
