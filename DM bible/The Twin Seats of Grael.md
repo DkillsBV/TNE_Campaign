@@ -8,44 +8,44 @@ The Twin Seats have 18 seats: one man and one woman for each of the 9 races. A r
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **[[#Hrolda Veinwright\|Hrolda Veinwright]]** | Dwarf | F | "Grael can't sell ore to a continent that is on fire." |
-| **[[#Dorrak Pitborn\|Dorrak Pitborn]]** | Orc | M | "I know what they do with orcs. I won't wait for it." |
-| **[[#Vesna Cole\|Vesna Cole]]** | Tiefling | F | "They already blame our people for their harvests." |
-| **[[#Teo Barleycroft\|Teo Barleycroft]]** | Halfling | M | "Villages like ours are being erased." |
-| **[[#Vorun Highmantle\|Vorun Highmantle]]** | Goliath | M | "Taginumn remembers its friends. So should we." |
-| **[[#Maren Holt\|Maren Holt]]** | Human | F | "Unton waited too long. We saw how that went." |
-| **[[#Rhazan Duskhorn\|Rhazan Duskhorn]]** | Dragonborn | M | "Grael gave my people a voice. I will use it to defend her." |
+| **Hrolda Veinwright** | Dwarf | F | "Grael can't sell ore to a continent that is on fire." |
+| **Dorrak Pitborn** | Orc | M | "I know what they do with orcs. I won't wait for it." |
+| **Vesna Cole** | Tiefling | F | "They already blame our people for their harvests." |
+| **Teo Barleycroft** | Halfling | M | "Villages like ours are being erased." |
+| **Vorun Highmantle** | Goliath | M | "Taginumn remembers its friends. So should we." |
+| **Maren Holt** | Human | F | "Unton waited too long. We saw how that went." |
+| **Rhazan Duskhorn** | Dragonborn | M | "Grael gave my people a voice. I will use it to defend her." |
 
 ## Is this even true? (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **[[#Edric Sallow\|Edric Sallow]]** | Human | M | "Escaped prisoners tell whatever story gets them help." |
-| **[[#Saelith Morrow\|Saelith Morrow]]** | Elf | F | "Show me something I can check." |
+| **Edric Sallow** | Human | M | "Escaped prisoners tell whatever story gets them help." |
+| **Saelith Morrow** | Elf | F | "Show me something I can check." |
 
 ## We are no army (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **[[#Bram Oskelund\|Bram Oskelund]]** | Dwarf | M | "We have a militia, not an army. Who stands next to us?" |
-| **[[#Kaela Stoneshoulder\|Kaela Stoneshoulder]]** | Goliath | F | "Courage is nothing if we stand alone." |
+| **Bram Oskelund** | Dwarf | M | "We have a militia, not an army. Who stands next to us?" |
+| **Kaela Stoneshoulder** | Goliath | F | "Courage is nothing if we stand alone." |
 
 ## Why not stay out? (2)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **[[#Wenna Tinderby\|Wenna Tinderby]]** | Gnome | F | "They keep gnomes as clerks. Is that worth dying over?" |
-| **[[#Posy Amberfoot\|Posy Amberfoot]]** | Halfling | F | "I won't send our children to a war that isn't here." |
+| **Wenna Tinderby** | Gnome | F | "They keep gnomes as clerks. Is that worth dying over?" |
+| **Posy Amberfoot** | Halfling | F | "I won't send our children to a war that isn't here." |
 
 ## Against, they can't be won (5)
 
 | Senator | Race | M/F | What they say |
 |---|---|---|---|
-| **[[#Orrin Fizzlemark\|Orrin Fizzlemark]]** | Gnome | M | "War is bad for the ledgers. Trade with whoever wins." |
-| **[[#Caerun Vell\|Caerun Vell]]** | Elf | M | "I have seen empires come and go. This one will too." |
-| **[[#Urzha Redtally\|Urzha Redtally]]** | Orc | F | "Orcs always bleed first. Not this time." |
-| **[[#Lucan Emberly\|Lucan Emberly]]** | Tiefling | M | "If we lose, we are the first they hunt down." |
-| **[[#Vyraxa Emberscale\|Vyraxa Emberscale]]** | Dragonborn | F | "We have only just found a home. I won't spend it on a war." |
+| **Orrin Fizzlemark** | Gnome | M | "War is bad for the ledgers. Trade with whoever wins." |
+| **Caerun Vell** | Elf | M | "I have seen empires come and go. This one will too." |
+| **Urzha Redtally** | Orc | F | "Orcs always bleed first. Not this time." |
+| **Lucan Emberly** | Tiefling | M | "If we lose, we are the first they hunt down." |
+| **Vyraxa Emberscale** | Dragonborn | F | "We have only just found a home. I won't spend it on a war." |
 
 ## What convinces them
 
