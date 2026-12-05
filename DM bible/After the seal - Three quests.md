@@ -32,7 +32,7 @@ A muster camp where the army is gathering.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
 - **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
   - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. With proof, the undecided come over without a roll. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].
-- **Success:** Unton is ready and Grael sends help to Anvilford.
+- **Success:** Unton is ready. With a majority in the Twin Seats, Grael's allies come to Anvilford on time and in full force.
 - **Failure:** Unton gets an incomplete warning, or Grael stays out.
 
 **Milestone: level 5, after quest 3.**
