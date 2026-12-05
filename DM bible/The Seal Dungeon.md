@@ -70,9 +70,9 @@ Continue with [[After the seal - Three quests]].
 
 ## Spare rooms (only if the party is fast)
 
-These are not on the map. Check the clock at each long rest: session 1 should end after room 4 and session 2 after room 8. If the party is more than 30 minutes ahead, add one.
+On the map they are the darker rooms A, B and C. Check the clock at each long rest: session 1 should end after room 4 and session 2 after room 8. If the party is more than 30 minutes ahead, add one.
 
-### The Cells (story) · after room 2 · about 30 minutes
+### A. The Cells (story) · after room 2 · about 30 minutes
 
 ![[Spare - The Cells.png|600]]
 
@@ -83,7 +83,7 @@ One prisoner is still locked up. They know the way ahead, but they can't say why
 - **If freed:** they give one hint for a later puzzle, then slip away when nobody is looking.
 - **If left:** the party hears them calling for a long time.
 
-### The Flooded Stair (puzzle) · after room 4 · about 30 minutes
+### B. The Flooded Stair (puzzle) · after room 4 · about 30 minutes
 
 ![[Spare - The Flooded Stair.png|600]]
 
@@ -93,7 +93,7 @@ The stairs go down and the water comes up.
 - **Wrong wheel:** the water rises faster. Each character makes a DC 12 Strength saving throw or takes 1d6 bludgeoning damage.
 - **Other ways:** swimming down, holding a gate shut or a clever spell all count.
 
-### The Mirror Hall (combat + story) · after room 8 · about 60 minutes
+### C. The Mirror Hall (combat + story) · after room 8 · about 60 minutes
 
 ![[Spare - The Mirror Hall.png|600]]
 
