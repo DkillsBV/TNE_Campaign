@@ -64,6 +64,5 @@ The farmland around the south of the town, including the newer fields to the wes
 The army camp west of the town, closest to the border. Most of the common soldiers sleep here, in long rows along one main road, among supply stores, field forges and guard posts. It is noisy and muddy, with drinking, dice and everything else that tends to follow an army, plus a small shrine for those who want one before a fight. It is meant to become part of the town later on, and to keep its name.
 
 ## The Dented Anvil
-Bounty board
 
-![[Anvilford_TheDentedAnvil_BountyBoard.png|700]]
+The large inn in Mossgarth, away from the noise of the market and the camp. It has a warm common room, beds for travellers and a table by the hearth that regulars are slow to give up. Locals, refugees and soldiers all find their way here in the evening, so it is a good place to hear what is going on in town.
