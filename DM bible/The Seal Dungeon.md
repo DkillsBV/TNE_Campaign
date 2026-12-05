@@ -4,7 +4,7 @@ ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, le
 
 ## How it works
 
-The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. They reach **level 4** after room 4 and **level 5** after room 8, each time with a long rest. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
+The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they reach **level 4** after room 4 and **level 5** after room 8, each time with a long rest. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
 
 ## 1. The Gate (puzzle + combat)
 
@@ -25,7 +25,7 @@ A long table, still laid for dinner, with one chair for each party member. Let t
 - **Puzzle:** put the Motherhouse's records in order, using seals, handwriting and events (DC 13 History or Investigation, three successes).
 - **Find:** one year is scratched out. Old carvings show the crown with empty jewel settings.
 
-**Level 4 and long rest.**
+**Milestone: level 4, with a long rest.**
 
 ## 5. The Fertile Garden (puzzle + combat)
 
@@ -45,7 +45,7 @@ Statues of the three Empresses who served him. Turn them to face the seal in the
 - **Puzzle:** each crossing costs something: an item, a memory told aloud or some Hit Points. A coin with an empty jewel setting pays for everyone.
 - **Combat:** 2 Ghasts and 8 Skeletons push from behind.
 
-**Level 5 and long rest.**
+**Milestone: level 5, with a long rest.**
 
 ## 9. The Quiet Room (story)
 
