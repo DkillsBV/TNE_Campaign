@@ -2,36 +2,42 @@ ONLY FOR THE DM · Party level 4 · 5 players · After [[The Seal Dungeon]]
 
 ## How it works
 
-The party is outside. [[Vashtera Aupeth III]] and her armies are rallying to take over [[Unton]]. These are three separate quests, and the players choose the order. They get one long rest right away. Every quest they leave for later gets harder: add 4 [[Imperial Conscript]] to the second one and 8 to the third.
+The party lands north of [[Empire of Am Aupeth]] and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
 
-## 1. Slow the army
+## 1. Find out where she is and what she is doing
 
-The supply wagons have to cross an old stone bridge.
+A town run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
 
-- **Puzzle:** three supports hold the bridge. Break them in the right order (DC 14 Investigation to read the stonework). A wrong one alerts the guards.
-- **Combat:** 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
-- **Success:** the army arrives days later.
-- **Failure:** the army keeps its pace.
+- **Roleplay:** win the trust of a clerk who has a lot to lose.
+- **Puzzle:** piece together three clues: a supply order, a courier route and a sermon. Together they point to the capital.
+- **Combat (only if they are exposed):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
+- **Success:** they know she is in the capital and that she is preparing her armies.
+- **Failure:** they only learn that she is alive and giving orders.
 
-## 2. Warn the people
+## 2. Gather info about the army
 
-A village lies on the army's road and nobody there believes a few escaped prisoners.
+A muster camp where the army is gathering.
 
-- **Roleplay:** win over the village elder. Proof, a personal story or help with a problem all count.
-- **Challenge:** get everyone moving before dark (three successes, each character uses a different skill).
-- **Combat:** outriders arrive: 2 [[Imperial Sergeant]] and 12 [[Imperial Conscript]].
-- **Success:** the village gets out.
-- **Failure:** only some get out.
+- **Stealth or disguise:** get in without being noticed.
+- **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
+- **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
+- **Success:** all three answers.
+- **Failure:** they get out with only what they found.
 
-## 3. Get the information out
+## 3. Relay it to Unton and Grael
 
-[[Commander Torgrim Ashvein]] has to know that the seal is broken and where her new power comes from.
+[[Commander Torgrim Ashvein]] in [[Unton]] and the senate of [[Grael]] both have to know.
 
 - **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
-- **Success:** [[Unton]] knows what it is fighting.
-- **Failure:** the message arrives incomplete, and Unton prepares for the wrong enemy.
+- **Roleplay:** convince the Twin Seats senate in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
+- **Success:** Unton is ready and Grael sends help to Anvilford.
+- **Failure:** Unton gets an incomplete warning, or Grael stays out.
+
+## The second battle of Anvilford
+
+What they found out decides how ready their side is.
 
 ## Balance
 
-For 5 characters of level 4, the 2024 XP budget is about 1,250 (Low), 1,875 (Moderate) and 2,500 (High). These fights stay under Low on paper (about 600, 500 and 650 XP), but the number of enemies makes them feel harder. If it is too easy, add a second wave.
+For 5 characters of level 4, the 2024 XP budget is about 1,250 (Low), 1,875 (Moderate) and 2,500 (High). These fights stay under Low on paper (about 450, 600 and 650 XP), but the number of enemies makes them feel harder. If the alarm is raised in one quest, add 4 [[Imperial Conscript]] to the next fight.
