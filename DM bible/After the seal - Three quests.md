@@ -48,7 +48,7 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 |---|---|
 | 1 | [[Kingdom of Taginumn]], [[Firk]], Wesch |
 | 2 | [[Grael]], [[Baval pen]], Ins, [[Virk]] |
-| 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]] |
+| 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]], [[Tuis]] |
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
 
