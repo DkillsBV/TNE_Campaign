@@ -72,16 +72,31 @@ Continue with [[After the seal - Three quests]].
 
 A spare room is on the route: if you use it, the party has to go through it. Pick the map that matches the rooms you use. Check the clock at each long rest: session 1 should end after room 4 and session 2 after room 8. If the party is more than 30 minutes ahead, add one.
 
-| Spare rooms used | Map |
-|---|---|
-| None | [[The Seal Dungeon Map.png]] |
-| A | [[The Seal Dungeon Map with A.png]] |
-| B | [[The Seal Dungeon Map with B.png]] |
-| C | [[The Seal Dungeon Map with C.png]] |
-| A and B | [[The Seal Dungeon Map with AB.png]] |
-| A and C | [[The Seal Dungeon Map with AC.png]] |
-| B and C | [[The Seal Dungeon Map with BC.png]] |
-| A, B and C | [[The Seal Dungeon Map with ABC.png]] |
+### The eight maps
+
+**No spare rooms**
+![[The Seal Dungeon Map.png|500]]
+
+**With A**
+![[The Seal Dungeon Map with A.png|500]]
+
+**With B**
+![[The Seal Dungeon Map with B.png|500]]
+
+**With C**
+![[The Seal Dungeon Map with C.png|500]]
+
+**With A and B**
+![[The Seal Dungeon Map with AB.png|500]]
+
+**With A and C**
+![[The Seal Dungeon Map with AC.png|500]]
+
+**With B and C**
+![[The Seal Dungeon Map with BC.png|500]]
+
+**With A, B and C**
+![[The Seal Dungeon Map with ABC.png|500]]
 
 ### A. The Cells (story) · after room 2 · about 30 minutes
 
