@@ -1,0 +1,31 @@
+Keeper of the Hold's archive · Dunmarch Hold, [[Anvilford — Border Town of Unton|Anvilford]] · Homebrew (new NPC)
+
+## Who they are
+
+An elderly male gnome who looks after the records and old banners from the time Dunmarch was a capital. The officers have moved crates of supplies into half of his archive.
+
+## How they talk
+
+Eager and wandering. Any question can turn into a history lesson, and he is delighted when someone actually listens.
+
+## What they want from the party
+
+Help carrying the oldest records and banners somewhere safe, away from the officers' crates.
+
+## What they know
+
+- The story of the old country of Dunmarch, and how it came to be part of [[Unton]] without hard feelings.
+- The old maps of the Hold, including its doors and storerooms.
+- Old treaties and marriage-ties with the Am Aupeth crown that everyone thought would keep [[Unton]] safe.
+
+## Before the fight
+
+He is packing his records and cannot decide what to leave behind.
+
+## After
+
+If the party helped him, the banners survive. He remembers their names and writes them down.
+
+## Stats
+
+He is not meant to fight, so he has no stat block. If one is ever needed, use an official 5.5e (2024) stat block such as Commoner.
