@@ -31,7 +31,7 @@ A muster camp where the army is gathering.
 - **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
 - **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
-  - It has 18 seats. 7 say yes at the start and the party needs 10. Every no has a reason and a possible solution: see [[The Twin Seats of Grael]].
+  - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].
 - **Success:** Unton is ready and Grael sends help to Anvilford.
 - **Failure:** Unton gets an incomplete warning, or Grael stays out.
 
