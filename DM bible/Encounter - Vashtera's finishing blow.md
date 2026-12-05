@@ -4,23 +4,23 @@ The army wears the party down. [[Vashtera Aupeth III]] arrives when they are alr
 
 ## Where it happens
 
-The southern border between [[Unton]] and the [[Empire of Am Aupeth]], at the bottom of Dravethis. The battle is fought at the border itself, in the open ground in front of Dunmarch Hold. The party is in **Dunmarch Hold**, a fortified border settlement on the Unton side, gathering information before the fight. (Name is my proposal, change it if you like.) The scar at the heart of the empire is within reach to the north-west, which fits the clues in [[The Price of the First Crown]].
+The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]], at the bottom of Dravethis. The town of [[Anvilford — Border Town of Unton|Anvilford]] lies in [[Unton]], with the border on its western side. The battle is fought in the open ground west of the town, beyond the Ironfield army camp. The party is in [[Anvilford — Border Town of Unton|Anvilford]] gathering information before the fight. Dunmarch Hold, the capital of an old country, is part of the town. The scar at the heart of the empire is within reach to the north-west, which fits the clues in [[The Price of the First Crown]].
 
 ## The battle at large
 
 - **Am Aupeth:** about 2,500 soldiers cross the border. [[Vashtera Aupeth III]] is their general and leads them directly, with no other commander above the four Sergeants' groups. She does not fight until the moment she arrives.
-- **Unton:** about 2,500 soldiers from the Dunmarch Hold garrison and nearby holds, roughly equal in numbers, and much more experienced. [[Commander Torgrim Ashvein]] commands them. He does not fight, and the party talks to him before and after. They have never faced Vashtera in person. They have fought Am Aupeth's armies several times and have tried many different tactics against them. Describe their line as practised, not desperate.
+- **Unton:** about 2,500 soldiers camped in the Ironfield, west of Anvilford, from Dunmarch Hold and nearby holds, roughly equal in numbers, and much more experienced. [[Commander Torgrim Ashvein]] commands them. He does not fight, and the party talks to him before and after. They have never faced Vashtera in person. They have fought Am Aupeth's armies several times and have tried many different tactics against them. Describe their line as practised, not desperate.
 - **The party:** they are not the center of the war. They fight one sector of it: the 100 soldiers listed below. The rest of the battle goes on around them, and the party sees pieces of it.
 - Without Vashtera, the veteran Unton line would hold or win. Her arrival is what turns the battle.
 
-## Before the battle: the settlement
+## Before the battle: Anvilford
 
-- The party spends time in the settlement gathering information. Use the adventure 1 clues from [[The Price of the First Crown]] as rumours: empty border villages with tables still set, good harvests in annexed land, officials who speak of the Empress as if her word were already law.
+- The party spends about an hour of real time roleplaying in Anvilford, gathering information. Use the adventure 1 clues from [[The Price of the First Crown]] as rumours: empty border villages with tables still set, good harvests in annexed land, officials who speak of the Empress as if her word were already law.
 - Unton is arming against Am Aupeth (see [[Unton]]), so locals will be nervous, and refugees from the lost western province can tell stories.
-- Dunmarch Hold has a large garrison of Unton soldiers, mostly dwarves, with human levies and a few orcs in the frontier regiments.
-- The garrison fights. The army crosses the border and the Unton soldiers hold the line against it, so the party fights alongside them, not alone. Unton's veterans handle most of the army and take real losses, which keeps the 100 enemies in the party's sector from being joined by the rest.
-- The garrison is the equal of the army in numbers and better in experience, so it holds its line well until Vashtera arrives.
-- The army arrives on the road leading to the settlement. Decide whether the party has warning or is caught off guard.
+- The Ironfield holds a large army of Unton soldiers, mostly dwarves, with human levies and a few orcs in the frontier regiments.
+- The Unton army fights. The enemy army crosses the border and the Unton soldiers hold the line against it, so the party fights alongside them, not alone. Unton's veterans handle most of the army and take real losses, which keeps the 100 enemies in the party's sector from being joined by the rest.
+- The Unton army is the equal of the enemy in numbers and better in experience, so it holds its line well until Vashtera arrives.
+- The enemy army arrives on the road from the west. Decide whether the party has warning or is caught off guard.
 
 ## The forces
 
@@ -34,8 +34,8 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 ## Setup
 
-- A battlefield at the border in front of the gate, with a road, a ditch or a low wall running across it. Shieldbearers hold the front, Conscripts press behind and around them, and the Sergeants stay at the back of their groups.
-- Not all 100 are in contact at once. Only a limited number can reach the party, because they need room to stand. Keep about 12 to 16 soldiers in contact with the party at any time, and as each one dies, a new one steps in. The garrison holds the rest of the army back, so the sea of soldiers around the party is a battle line, with Unton soldiers fighting in it.
+- A battlefield west of the Ironfield, with a road, a ditch or a low wall running across it. Shieldbearers hold the front, Conscripts press behind and around them, and the Sergeants stay at the back of their groups.
+- Not all 100 are in contact at once. Only a limited number can reach the party, because they need room to stand. Keep about 12 to 16 soldiers in contact with the party at any time, and as each one dies, a new one steps in. The Unton soldiers hold the rest of the army back, so the sea of soldiers around the party is a battle line, with Unton soldiers fighting in it.
 - The soldiers are not trying to kill. They have orders to take the party alive, so they target to wound and avoid killing blows if they can.
 - Expect the party to take real damage, since the point is that they are low by the time she appears.
 
@@ -49,13 +49,13 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 1. **Rounds 1 to 2:** the first group closes in. The party kills many quickly and should feel they can win.
 2. **Rounds 3 to 4:** a second group pushes in from the flanks. Press the Line starts to hurt, since the party cannot kill them faster than they arrive. Show the party the Unton line fighting and slowly giving ground.
-3. **Vashtera arrives:** at the end of round 4 or 5, or earlier if two players drop to 0 HP.
+3. **Vashtera arrives:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round.
 
 ## Vashtera's entrance
 
 The imperial soldiers stop and part. She walks through the line without hurrying, unarmed, and does not look at the party until she is in range. The Unton soldiers nearby hesitate when they see her. She says a few words, unhurried, and tells the party they are not worth her effort.
 
-Then she uses **Decree of the Motherhouse** (first-battle version: no roll and no save, instant knockout). She picks only the party. Anyone she hits is at 0 HP and unconscious, rolling death saves as normal, and in the lore not dead (her priests stabilise anyone who would die). Soldiers don't touch the fallen. The experienced Unton line, which had held until now, breaks and pulls back toward the walls of Dunmarch Hold, because there is no standing against her.
+Then she uses **Decree of the Motherhouse** (first-battle version: no roll and no save, instant knockout). She picks only the party. Anyone she hits is at 0 HP and unconscious, rolling death saves as normal, and in the lore not dead (her priests stabilise anyone who would die). Soldiers don't touch the fallen. The experienced Unton line, which had held until now, breaks and pulls back through Anvilford toward the walls of Dunmarch Hold, because there is no standing against her.
 
 ## Aftermath
 
