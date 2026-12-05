@@ -104,9 +104,15 @@ A spare room is on the route: if you use it, the party has to go through it. Pic
 
 One prisoner is still locked up. They know the way ahead, but they can't say why everyone else is gone and they aren't.
 
+**Who:** Ysolde Varrow, a human woman of about fifty, a record keeper of the Motherhouse. She was sent down with the garrison to copy the old records.
+
+- **What she says:** she was locked up for stealing food, and one morning the others were gone.
+- **What she hides:** she was ordered to write the list of the garrison's names, not knowing what it was for. When the first names on it vanished, she understood, and left her own name off. The sergeant found out and locked her up before his name came too.
+- **How to play her:** polite, tired, very exact with dates. She never says anyone's full name out loud.
+
 - **Choice:** free them or leave them. Let the party argue about it.
 - **Check:** DC 13 Insight shows they are hiding something, not whether it is dangerous.
-- **If freed:** they give one hint for a later puzzle, then slip away when nobody is looking.
+- **If freed:** she gives one hint for room 7: "The two who look afraid came first." Then she slips away when nobody is looking.
 - **If left:** the party hears them calling for a long time.
 
 ### B. The Flooded Stair (puzzle) · after room 4 · about 30 minutes
