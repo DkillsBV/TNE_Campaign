@@ -4,7 +4,7 @@ image: [[AntwinMapNormal.png]]
 height: 500px
 lat: 50
 long: 50
-minZoom: 1
+minZoom: .1
 maxZoom: 10
 defaultZoom: 10
 unit: meters
