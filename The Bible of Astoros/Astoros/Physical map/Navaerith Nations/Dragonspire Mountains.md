@@ -6,7 +6,7 @@ The forest was unlike anything else in Navaerith. Towering trees covered the lan
 
 Vael'Tharin was home to several Dragonborn clans and a small Elven population. The two races lived alongside one another, with the Dragonborn protecting the forest and the Elves tending to its ancient magic.
 
-Then the demons attacked. They came up through a crack in the seal that holds the demons beneath Navaerith.
+Then the demons attacked.
 
 The battle devastated the entire region. The earth split open, volcanoes erupted, and the lava beneath the forest surged to the surface.
 
@@ -14,7 +14,7 @@ The Crimson Forest burned.
 
 Most of the Dragonborn inhabitants were killed, while the surviving Elves **fled east toward the ancient forests of Wyrmrest Valley**.
 
-The destruction changed the land forever. It happened long enough ago for the ruin to settle into mountains, and a small patch of crimson forest survived not far from them.
+The destruction changed the land forever. It happened about a thousand years ago, and a small patch of crimson forest survived not far from the mountains.
 
 When the earth finally settled, the once-flat region had become a gigantic mountain range.
 
