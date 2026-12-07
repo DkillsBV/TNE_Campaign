@@ -38,7 +38,7 @@ A spirit cannot remember its name. The party pieces it together from objects in 
 
 ## 7. Chamber of Empresses (puzzle)
 
-Statues of the three Empresses who served him. Turn them to face the seal in the order they reigned. The first two look afraid.
+Statues of three women of the Aupeth line who serve him: Vashtera II (who began to serve him and died not long after), [[Vashtera Aupeth III]], and her daughter [[Isaveth Aupeth]], who has not reigned yet. Turn them to face the seal in the order of the line. The first two look afraid. The third, a girl, is carved calm with her eyes closed: he already counts her as the next.
 
 ## 8. The Toll Bridge (puzzle + combat)
 

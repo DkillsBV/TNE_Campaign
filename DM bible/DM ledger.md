@@ -8,3 +8,4 @@
 [[Imperial Sergeant]]
 [[Encounter - Vashtera's finishing blow]]
 [[Commander Torgrim Ashvein]]
+[[Isaveth Aupeth]]
