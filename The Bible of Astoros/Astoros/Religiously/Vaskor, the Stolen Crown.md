@@ -3,9 +3,7 @@
 **Colors:** Bone-white and arterial red
 **Seat:** None. He was never drawn from [[The First]] and was never offered one.
 
-Vaskor is not one of the twelve. He gained his abilities rather than being born with them, and the Ledger of Ages has a gap where his origin should be. As his reach grew past what any single seat could answer, the Senate sealed him together, splitting his binding across the continents so that no one region holds enough of him to free him. Every seal is complete and holding.
-
-Except one. The seal in Dravethis is being opened.
+Vaskor is not one of the twelve. He gained his abilities rather than being born with them, and the Ledger of Ages has a gap where his origin should be. As his reach grew past what any single seat could answer, the Senate sealed him together, splitting his binding across the continents so that no one region holds enough of him to free him. Every seal was complete when it was made. Four have since broken, over the thousands of years that followed, and no one knows when or how. Only one still stands: the seal in Dravethis, and it is being opened.
 
 As it loosens, he is actively pushing the world into chaos. He is the source of power behind [[Empire of Am Aupeth]], which he has shaped into a matriarchal fascist nation. Its strength comes from him, and as the Dravethis seal weakens, so does the nation's rigidity and reach grow. The chaos he spreads is not Thiska's healthy disruption ([[Thiska, Seat of the Loose Thread]]). It is one nation's enforced order turned into a weapon, and the instability that follows traces back to him.
 
@@ -23,18 +21,20 @@ His power came from those who gave up their say. Where he ruled, people did not 
 
 ### The sealing
 
-By the time the Senate acted, his reach had grown past what any single seat could answer. No seat could hold him alone without becoming a ruler of its own, so they did it together. They split his binding into five seals, one on each continent, so that no region holds enough of him to free him:
+By the time the Senate acted, his reach had grown past what any single seat could answer. No seat could hold him alone without becoming a ruler of its own, so they did it together. They split his binding into five seals, one on each continent, so that no region holds enough of him to free him. Each seal holds a different part of him, the way points along a body each hold a part of its life: his body, his essence, his mind, his power and his memory.
 
-1. **[[Dravethis]]**, the center and largest continent. The seal here is the one being opened. It lies beneath [[Empire of Am Aupeth]], and the empire's growth is how he reaches out.
-2. **[[Navaerith]]**, held by ancient magic that already guards older prisoners beneath it. Dragonborn and elves keep watch over it without remembering why.
-3. **[[Juvessa]]**, the smaller, more active continent, where the wars between kingdoms never stop and few look at what lies under the land.
-4. **[[Malagaerun]]**, the island continent in turmoil, where titles and borders keep splitting and nobody has time to look at the seal.
-5. **[[Gryndovar]]**
-
-Every seal is complete and holding, except the one in Dravethis.
+| Continent | Holds | State |
+|---|---|---|
+| **[[Dravethis]]** | His **body**, beneath [[Empire of Am Aupeth]] | Last one standing, being opened |
+| **[[Navaerith]]** | His **power**, bound by the ancient magic the great dragon guards | Broken |
+| **[[Juvessa]]** | His **mind**, in the land of courts and leverage where few look at what lies under it | Broken |
+| **[[Malagaerun]]** | His **memory**, under a continent whose titles and borders keep splitting and nobody has time to look | Broken |
+| **[[Gryndovar]]** | His **essence**, in the land of many nations where very different peoples live side by side | Broken |
 
 ### Today
 
-As the Dravethis seal loosens, the order Vaskor imposes through Am Aupeth grows stricter and larger. This is how his power is felt even though he is still bound: the continent is being pushed toward chaos by one nation's rigid rule.
+Four of the five parts of him have been free for longer than any record shows, and nobody noticed. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
 
-Who is opening the seal, and whether the Senate knows it is failing, is not decided yet.
+The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding.
+
+Who is opening the last seal is not decided yet.

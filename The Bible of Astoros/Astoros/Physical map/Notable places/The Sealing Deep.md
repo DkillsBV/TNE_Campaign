@@ -1,1 +1,1 @@
-Place where Alkeides' boss, Alkeides' influence is felt the most since the seal placed over 4 thousand years ago is weakening yet it's physical body can't get out
+The place beneath [[Empire of Am Aupeth]] where the last seal holds [[Vaskor, the Stolen Crown|Vaskor's]] body. His influence is felt most strongly here. The seal was placed thousands of years ago and is weakening, yet his body cannot get out.
