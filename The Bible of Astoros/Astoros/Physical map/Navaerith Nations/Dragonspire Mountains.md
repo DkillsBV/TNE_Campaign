@@ -6,7 +6,7 @@ The forest was unlike anything else in Navaerith. Towering trees covered the lan
 
 Vael'Tharin was home to several Dragonborn clans and a small Elven population. The two races lived alongside one another, with the Dragonborn protecting the forest and the Elves tending to its ancient magic.
 
-Then the demons attacked.
+Then the demons attacked. They came through a crack in the seal that holds the demons beneath Navaerith.
 
 The battle devastated the entire region. The earth split open, volcanoes erupted, and the lava beneath the forest surged to the surface.
 
