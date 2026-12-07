@@ -44,7 +44,7 @@ Combat-heavy encounters are built around CR 5-6. Size every fight for High diffi
 1. Abandoned village with the tables still set
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn’t who they claim (doppelganger)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn [Side quest]
@@ -63,7 +63,7 @@ Combat-heavy encounters are built around CR 5-6. Size every fight for High diffi
 
 ## 6. Wonders and roleplay
 
-1. Ancient waystation with old inscriptions
+1. Ancient waystation with inscriptions from the road builders
 2. Giant statue at a crossroads with a hidden secret
 3. Bard at a campfire sharing stories and rumours
 4. Fey crossroads where you trade a memory for a favour
@@ -86,7 +86,7 @@ Each quest is an optional detour of about a day. Fights stay at CR 2-4 or can be
 
 **Hazards 7, Collapsed bridge.** A stranded caravan is stuck on the far side. The quest is to find another way across, such as a narrow gorge path or a rebuilt crossing. It holds a skill challenge (Athletics, Survival, carpentry), a small goblin or giant spider nest on the gorge path (CR 1/4 to 1), and 2-3 stranded NPCs. Reward: rare cargo and a free ride on their next leg.
 
-**Hazards 8, Sinkhole.** The road collapsed into old tunnels beneath it. The quest is to climb down, rescue two trapped workers, and find out why the tunnels failed. It holds cave-ins, 2 giant centipedes or an ankheg (CR 1/4 to 2), and a sealed vault carved with the recurring symbol. Reward: an old relic from the vault and a clue for the main thread.
+**Hazards 8, Sinkhole.** The road collapsed into old tunnels built by the road’s original builders. The quest is to climb down, rescue two trapped workers, and find out why the tunnels failed. It holds cave-ins, 2 giant centipedes or an ankheg (CR 1/4 to 2), and a sealed vault carved with the recurring symbol. Reward: an ancient road-builder relic and a clue for the main thread.
 
 **Mystery 7, Murder at a roadside inn.** The innkeeper has a body and five suspects: a merchant, a bard, a guard, a pilgrim and the innkeeper’s son. The killer plans to leave at dawn. It holds clues in the rooms, a hidden motive, and a confrontation with the killer, who may be a doppelganger (CR 2). Reward: free rooms for the rest of the journey and a tip about the road ahead.
 

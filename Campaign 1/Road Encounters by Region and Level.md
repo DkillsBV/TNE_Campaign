@@ -44,7 +44,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. Abandoned village with the tables still set
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
@@ -63,7 +63,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 
 ### Wonders and roleplay
 
-1. Ancient waystation with old inscriptions
+1. Ancient waystation with inscriptions from the road builders
 2. Giant statue at a crossroads with a hidden secret
 3. Bard at a campfire sharing stories and rumours
 4. Fey crossroads where you trade a memory for a favour
@@ -184,7 +184,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. A great scar in the earth with nothing living near it
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
@@ -310,7 +310,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. An empty fortress with the banner still flying
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
@@ -436,7 +436,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. Whispers from a sealed tunnel beside the road
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
@@ -569,7 +569,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. An heir's carriage, abandoned, with a contested will inside
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
@@ -695,7 +695,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 1. A buried town uncovered by a shifted dune
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
-4. Vaskor's mark (a crown with its jewels pried out) carved into a milestone at every leg (the recurring clue)
+4. Strange symbol carved into a milestone at every leg (the recurring clue)
 5. Roadside shrine where the offerings keep vanishing (fey or ghost)
 6. An abandoned carriage identical to theirs, with their names on the passenger list
 7. Murder at a roadside inn (side quest)
