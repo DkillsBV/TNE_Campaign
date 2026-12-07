@@ -9,7 +9,7 @@ Vashtera's power does not come from [[The First]] or any of the twelve. It comes
 - **The scar:** the Motherhouse's records call the scar at the heart of the [[Empire of Am Aupeth]] "the price of the first crown". It is where the Dravethis seal sits. Long ago an entire population disappeared there in one year. Their lives were taken and they never reached [[Velenna, Seat of the Gentle Door]]'s door.
 - **The payment:** the soil above the scar is unnaturally fertile because that is where the stolen life leaks out.
 - **The Crown:** Vaskor's symbol is a crown with its jewels pried out. Only the Empress wears the **Stolen Crown**, and only she is touched by his power. The Handmaiden-Governors are ordinary officials without power. Whatever a province loses (the vanished, the pacified villages, the famine, the war dead) feeds him through her.
-- **Vashtera's role:** she is the third Empress to serve him, and the first to widen it. "Reunification" feeds the seal's weakening and his power. Tieflings, halflings and gnomes who vanish near the scar are not lost. They are payment.
+- **Vashtera's role:** she is the second Empress to serve him, after her mother, who began to serve him and died not long after. Vashtera is the first to widen it. "Reunification" feeds the seal's weakening and his power. Tieflings, halflings and gnomes who vanish near the scar are not lost. They are payment.
 
 ## Why she is cleric-like
 
