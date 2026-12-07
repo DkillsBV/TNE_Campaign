@@ -59,7 +59,7 @@ Then she uses **Decree of the Motherhouse** (first-battle version: no roll and n
 
 ## Aftermath
 
-- The party wakes up captured and disarmed.
+- The party wakes up captured and disarmed, in captivity south of the seal.
 - She lets them go because in her eyes they are too weak to matter (see [[Vashtera Aupeth III]] for her reasons, and [[The Price of the First Crown]] for the larger story).
 - Leave them one clue from the clue ladder in [[The Price of the First Crown]].
 

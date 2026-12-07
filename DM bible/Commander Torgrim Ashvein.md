@@ -37,7 +37,7 @@ The party sees him giving orders from his post and changing the line as it shift
 
 ## After
 
-- If the party wakes up in Dunmarch Hold, he is waiting.
+- The party does not wake up in Dunmarch Hold. They wake in captivity south of the seal, so he meets them again later, when they bring him their warning (see [[After the seal - Three quests]]).
 - He says what he saw: an army that held, a woman who walked through it, and a party that fell. He is quiet about it.
 - He tells them what Unton has lost, and asks what they plan to do next.
 
