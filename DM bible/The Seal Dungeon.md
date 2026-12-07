@@ -51,6 +51,12 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 
 [[Vaskor, the Stolen Crown]] speaks. He offers each character something and repeats things they said earlier. Pass notes, so the others don't know who accepts.
 
+**Vaskor's Favour.** Whatever he offers, accepting is not dangerous. Anyone who accepts gets the Favour:
+
+- **Now:** **+3 to every damage roll** (weapons and spells). It lasts through rooms 10 and 11 and until the party chooses to fight [[Vashtera Aupeth III]] at Anvilford.
+- **At Anvilford:** the Favour turns. In the second battle everyone who accepted deals **-3 damage on every damage roll** (minimum 0). It lasts the whole battle.
+- Note who accepted. Those who refused are unaffected either way. See [[After the seal - Three quests]].
+
 ## 10. The Last Ward (combat + puzzle)
 
 - **Combat:** 2 Wights and 8 Skeletons.
