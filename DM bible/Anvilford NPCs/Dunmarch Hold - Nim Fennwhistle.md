@@ -18,6 +18,10 @@ Help carrying the oldest records and banners somewhere safe, away from the offic
 - The old maps of the Hold, including its doors and storerooms.
 - Old treaties and marriage-ties with the Am Aupeth crown that everyone thought would keep [[Unton]] safe.
 
+## The record (for the warlock)
+
+While the party helps him, Nim finds an old record that touches the warlock's own patron or backstory. Keep it short and a little unsettling, and make it fit that character. It does not explain anything big. It only makes the warlock wonder how long their patron has been part of this story.
+
 ## Before the fight
 
 He is packing his records and cannot decide what to leave behind.
