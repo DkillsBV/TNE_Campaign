@@ -3,7 +3,7 @@
 **Colors:** Bone-white and arterial red
 **Seat:** None. He was never drawn from [[The First]] and was never offered one.
 
-Vaskor is not one of the twelve. He gained his abilities rather than being born with them, and the Ledger of Ages has a gap where his origin should be. As his reach grew past what any single seat could answer, the Senate sealed him together, splitting his binding across the continents so that no one region holds enough of him to free him. Every seal was complete when it was made. Four have since broken, over the thousands of years that followed, and no one knows when or how. Only one still stands: the seal in Dravethis, and it is being opened.
+Vaskor is not one of the twelve. He gained his abilities rather than being born with them, and his origin is lost. It was so long ago that even the Ledger of Ages has no record of it. As his reach grew past what any single seat could answer, the Senate sealed him together, splitting his binding across the continents so that no one region holds enough of him to free him. Every seal was complete when it was made. Four have since broken, over the thousands of years that followed, and no one knows when or how. Only one still stands: the seal in Dravethis, and it is being opened.
 
 As it loosens, he is actively pushing the world into chaos. He is the source of power behind [[Empire of Am Aupeth]], which he has shaped into a matriarchal fascist nation. Its strength comes from him, and as the Dravethis seal weakens, so does the nation's rigidity and reach grow. The chaos he spreads is not Thiska's healthy disruption ([[Thiska, Seat of the Loose Thread]]). It is one nation's enforced order turned into a weapon, and the instability that follows traces back to him.
 
@@ -11,7 +11,7 @@ As it loosens, he is actively pushing the world into chaos. He is the source of 
 
 ## Backstory (proposal)
 
-The Ledger of Ages has a gap where his origin should be, so nobody can say where Vaskor came from. What follows is the story the continents tell, and none of them agree on the start of it.
+His origin is lost. It was so long ago that even the Ledger of Ages has no record of it, so nobody can say where Vaskor came from. What follows is the story the continents tell, and none of them agree on the start of it.
 
 ### The rise
 
