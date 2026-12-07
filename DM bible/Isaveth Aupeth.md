@@ -4,7 +4,7 @@ This is a proposal. Change anything that doesn't fit your world.
 
 ## Who she is
 
-A human girl of about 13. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Vashtera Aupeth II, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has grown up in the Motherhouse with servants, tutors and priests, and has never been alone with anyone her own age. She knows the Motherhouse's prayers by heart and does not yet know what they pay for.
+A human girl of about 13. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has grown up in the Motherhouse with servants, tutors and priests, and has never been alone with anyone her own age. She knows the Motherhouse's prayers by heart and does not yet know what they pay for.
 
 ## How she talks
 
@@ -22,7 +22,7 @@ To be told the truth by someone, and to see her mother look at her without looki
 
 ## Why she is the third statue
 
-The statue in room 7 shows her as she is now, calm and with her eyes closed. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Vashtera II and Vashtera III, look afraid. She does not, which is the part that should worry the party.
+The statue in room 7 shows her as she is now, calm and with her eyes closed. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and Vashtera III, look afraid. She does not, which is the part that should worry the party.
 
 ## Hooks for later
 
