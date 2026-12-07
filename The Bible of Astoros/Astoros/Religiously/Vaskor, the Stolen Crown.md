@@ -35,6 +35,8 @@ By the time the Senate acted, his reach had grown past what any single seat coul
 
 Four of the five parts of him have been free for longer than any record shows, and nobody noticed. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
 
+With four seals broken, he can already act in the world. He mostly uses that to spread chaos. Part of that chaos is cracking the demon seal in [[Navaerith]]: it is not broken yet, but it is weakening, and the demons that came out of it burned the Crimson Forest of Vael'Tharin.
+
 The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding.
 
 Who is opening the last seal is not decided yet.
