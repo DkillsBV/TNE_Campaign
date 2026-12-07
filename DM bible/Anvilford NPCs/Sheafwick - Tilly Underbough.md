@@ -17,6 +17,10 @@ Peace with her older neighbours, starting with [[Sheafwick - Wendel Marsh|Wendel
 - The older farms think the newcomers take their water.
 - Birds from the west have gone quiet lately.
 
+## The quiet birds (for the druid)
+
+The birds from the west fled something. The druid senses danger from the west but learns nothing exact. It is an omen only, and it does not name the cause.
+
 ## Before the fight
 
 She is loading a cart early, which makes others nervous.

@@ -17,6 +17,10 @@ A discreet errand: recover a crate that went missing between the north road and 
 - Which houses are fronts.
 - Army supplies are being sold after dark.
 
+## The missing crate (for the rogue)
+
+The crate holds **army supplies** that went missing on the way and were sold off at night. Recovering it shows the rogue that Anvilford's own defence is quietly being sold off from inside.
+
 ## Before the fight
 
 He is quietly selling his stock and keeping a cart ready.

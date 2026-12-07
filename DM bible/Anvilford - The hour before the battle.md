@@ -35,11 +35,11 @@ Let the players split up or choose.
 
 ## Something for each character
 
-- **Rogue:** Corrin has a quiet errand in Hitchwell.
+- **Rogue:** Corrin has a quiet errand in Hitchwell: a crate of army supplies that was sold off.
 - **Sorcerer:** Pip wants to see real magic.
-- **Warlock:** Nim finds an old record that makes them uneasy.
+- **Warlock:** Nim finds an old record tied to the warlock's patron or backstory.
 - **Paladin:** Marigold asks if the people she lost can still be found.
-- **Druid:** Tilly's worry: the birds from the west have gone quiet. See [[Sheafwick - Tilly Underbough|Tilly Underbough]].
+- **Druid:** Tilly's worry: the birds from the west have gone quiet. They fled something. See [[Sheafwick - Tilly Underbough|Tilly Underbough]].
 
 ## Ending the hour
 

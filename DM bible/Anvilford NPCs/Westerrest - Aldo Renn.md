@@ -17,6 +17,10 @@ Someone to take his written account to the council in Dunmarch Hold.
 - The annexation began as an 'administrative dispute' by a Handmaiden-Governor.
 - The debt and the succession crisis were arranged.
 
+## His papers
+
+His written account counts as **real proof** at [[The Twin Seats of Grael]]: it shows the annexation was staged and that the debt and succession crisis were arranged. It works like the proof from quests 1 and 2. Delivering it, or carrying it out of Anvilford, is a way to have proof without finding it themselves.
+
 ## Before the fight
 
 He keeps trying to get an audience and keeps being sent away.
