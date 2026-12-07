@@ -2,7 +2,7 @@ Commander of the [[Unton]] forces at Dunmarch Hold · Does not fight · The part
 
 ## Who he is
 
-A male dwarf in his early 70s, which is young for a dwarf. He enlisted as soon as he came of age and has been fighting on the frontier ever since, so he looks and sounds older than he is: a dark beard with early grey, deep lines around the eyes and a scar or two. He has already done his time. He commands about 2,500 Unton soldiers at the border and has led the defence of Dunmarch Hold since the western province fell, which made him a commander far earlier than most. He has fought [[Empire of Am Aupeth]]'s armies several times and tried many different tactics against them. He is practised, tired and careful. Older officers defer to him because he has seen more fighting than they have, even though he is younger.
+A male dwarf in his early 70s, which is young for a dwarf. He enlisted as soon as he came of age and has served on the frontier ever since, but the border was quiet until the western province fell, so most of his fighting came in the last year. That year made him look and sound older than he is: a dark beard with early grey, deep lines around the eyes and a scar or two. He has already done his time. He commands about 2,500 Unton soldiers at the border and has led the defence of Dunmarch Hold since the western province fell, which made him a commander far earlier than most. In that year he has fought [[Empire of Am Aupeth]]'s armies several times and tried many different tactics against them. He is practised, tired and careful. Older officers defer to him because he has seen more fighting than they have, even though he is younger.
 
 He does not take part in the fight. He directs the battle from the wall or a command post behind the line, and the party reaches him there before and after.
 
@@ -37,7 +37,7 @@ The party sees him giving orders from his post and changing the line as it shift
 
 ## After
 
-- If the party wakes up in Dunmarch Hold, he is waiting.
+- The party does not wake up in Dunmarch Hold. They wake in captivity south of the seal, so he meets them again later, when they bring him their warning (see [[After the seal - Three quests]]).
 - He says what he saw: an army that held, a woman who walked through it, and a party that fell. He is quiet about it.
 - He tells them what Unton has lost, and asks what they plan to do next.
 

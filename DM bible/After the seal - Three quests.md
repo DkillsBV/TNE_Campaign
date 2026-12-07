@@ -39,15 +39,15 @@ A muster camp where the army is gathering.
 
 ## The second battle of Anvilford
 
-Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). What they found out decides how ready their side is.
+Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). She has not healed since the seal fight: Vaskor's power fuels her and leaves her unable to heal, and she is too focused on conquest to rest. What they found out decides how ready their side is.
 
 - **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent, with the [[Kingdom of Taginumn]] leading the way.
 - Without a majority, Grael and its allies only come once [[Unton]] has nearly fallen. They come in **full force**, but in **stages**, closer nations first:
 
 | Stage | Who arrives |
 |---|---|
-| 1 | [[Kingdom of Taginumn]], [[Firk]], Wesch |
-| 2 | [[Grael]], [[Baval pen]], Ins, [[Virk]] |
+| 1 | [[Kingdom of Taginumn]], [[Firk]], [[Wesch]] |
+| 2 | [[Grael]], [[Baval pen]], [[Ins]], [[Virk]] |
 | 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]], [[Tuis]] |
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
