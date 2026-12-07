@@ -15,7 +15,7 @@ She uses it on her first turn. The fight is meant to be lost.
 
 ## Why she spares them
 
-She captures the party and lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no use for them. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is what the party can use against her later.
+She captures the party and lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no use for them. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
 
 What the party learns: she is far stronger than they are, she knows who they are, and she lets them walk away.
 
