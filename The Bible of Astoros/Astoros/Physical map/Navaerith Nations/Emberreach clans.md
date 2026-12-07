@@ -8,6 +8,6 @@ At its center stands **Vaerath-Kor**, a great Dragonborn city where Elven famili
 
 After centuries of clan conflicts, the **Ember Council** was formed to keep peace between the different powers of Navaerith.
 
-Beneath the city, however, burns the ancient **First Flame**. Most see it as a symbol of unity and hope. Only a few know that it is connected to the ancient magic protecting Navaerith.
+Beneath the city, however, burns the ancient **First Flame**, made by the great dragon Vaerith, who is also called the First Flame. Most see it as a symbol of unity and hope. Only a few know that it is connected to the ancient magic protecting Navaerith.
 
 Now the flame is beginning to weaken.

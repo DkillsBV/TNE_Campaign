@@ -10,6 +10,6 @@ Their oldest law remains:
 
 > **"The Gate must never open."**
 
-Recently, however, cracks have appeared in the ice surrounding the gate.
+Recently, however, deep cracks have appeared in the ice surrounding the gate, and they let through far more than the old hidden ones ever did.
 
 And some guards claim they can hear something knocking from beneath it.
