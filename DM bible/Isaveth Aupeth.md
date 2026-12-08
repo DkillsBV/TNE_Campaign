@@ -14,7 +14,7 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 ## How she is bound
 
-[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] before Isaveth was born, and her word binds her daughter. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
+[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] before Isaveth was born, and her word binds her daughter. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
 
 ## What she knows
 
@@ -31,7 +31,7 @@ The statue in room 7 shows her as she is now, calm and with her eyes open. It is
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
-- Killing [[Vashtera Aupeth III]] makes Isaveth the Empress, and Vaskor will want her next. Decide later whether her mother's word still binds her after that.
+- Killing [[Vashtera Aupeth III]] makes Isaveth the Empress, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.
 

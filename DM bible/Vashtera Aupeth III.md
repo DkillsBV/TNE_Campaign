@@ -64,6 +64,8 @@ Medium Humanoid (Human), Lawful Evil
 
 ## Notes
 
+- **Her death:** her oath to [[Vaskor, the Stolen Crown]] ends when she dies, and it was the last seal on him. He gets a true physical form. See [[After the seal - Three quests]].
+
 - She starts the second battle at 75 HP and has not healed since the seal fight. Vaskor's power fuels her and leaves her unable to heal, and she is too focused on conquest to rest. Stolen Life and Stolen Pull still work inside a fight.
 - Check against [[Massive damage]]: her level-5 Decree deals 6d10 (average 33). A healthy level-5 character has about 40 HP, so half is about 20, and a failed save will usually knock them out instantly. A successful save (average 16) usually does not. This is intended: if her Decree can cause massive damage, it can.
 - If you want it to kill instead of capture, remove the line about her priests stabilising anyone who would die.
