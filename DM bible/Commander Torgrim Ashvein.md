@@ -6,6 +6,12 @@ A male dwarf in his early 70s, which is young for a dwarf. He enlisted as soon a
 
 He does not take part in the fight. He directs the battle from the wall or a command post behind the line, and the party reaches him there before and after.
 
+## What he looks like
+
+A broad, short dwarf, about 4 feet 6 inches tall and built like a door. His dark beard is cut short for the helmet, with grey coming in at the chin and in two stripes at the corners of his mouth. Deep lines run from his eyes, and his eyes are grey and tired, and rarely blink. A pale scar crosses his left eyebrow and another runs along his jaw under the beard. Two fingers on his left hand are stiff and don't close all the way.
+
+He wears dented dark steel plate that has been mended with mismatched rivets, over a faded grey Unton tabard. A plain iron signet ring hangs on a cord around his neck. He doesn't wear the ring because it doesn't fit over the fingers that don't close. His warhammer hangs on his belt, and the grip is worn smooth. It has not been drawn in the last few weeks. He smells of oil, smoke and old tea. He stands with his weight on his right leg and keeps his back to a wall.
+
 ## How he talks
 
 Short, flat sentences. He trusts people who show him something and not people who promise something. He has stopped being surprised by Am Aupeth and is not hopeful either. He speaks of the Motherhouse's soldiers as drilled and brave and wrong.
