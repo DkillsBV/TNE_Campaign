@@ -1,5 +1,9 @@
 Commander of the [[Unton]] forces at Dunmarch Hold · Does not fight · The party talks to him · Homebrew (new NPC)
 
+|     |
+| --- |
+
+
 ## Who he is
 
 A male dwarf in his early 70s, which is young for a dwarf. He enlisted as soon as he came of age and has served on the frontier ever since, but the border was quiet until the western province fell, so most of his fighting came in the last year. That year made him look and sound older than he is: a dark beard with early grey, deep lines around the eyes and a scar or two. He has already done his time. He commands about 2,500 Unton soldiers at the border and has led the defence of Dunmarch Hold since the western province fell, which made him a commander far earlier than most. In that year he has fought [[Empire of Am Aupeth]]'s armies several times and tried many different tactics against them. He is practised, tired and careful. Older officers defer to him because he has seen more fighting than they have, even though he is younger.
