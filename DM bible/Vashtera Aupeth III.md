@@ -1,5 +1,9 @@
 Empress of [[Empire of Am Aupeth]] · BBEG · Cleric-like · Homebrew (new enemy)
 
+|     |
+| --- |
+
+
 Party: 5 players (Rogue, Sorcerer, Warlock, Paladin, Druid), first-timers. They are level 3 when she defeats them in the first battle and level 5 when they defeat her later.
 
 ## First battle (party level 3): one attack
