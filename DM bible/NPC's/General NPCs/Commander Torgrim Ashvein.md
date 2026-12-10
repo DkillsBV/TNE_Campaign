@@ -1,7 +1,7 @@
 Commander of the [[Unton]] forces at Dunmarch Hold · Does not fight · The party talks to him · Homebrew (new NPC)
 
-|     |
-| --- |
+| ![[Torgrim_background.png]] |
+| --------------------------- |
 
 
 ## Who he is
