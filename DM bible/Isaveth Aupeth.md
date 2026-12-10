@@ -1,6 +1,9 @@
 Daughter of [[Vashtera Aupeth III]] and heir to the throne of [[Empire of Am Aupeth]] · Does not fight · Third statue in room 7 of [[The Seal Dungeon]] · Homebrew (new NPC)
 
-This is a proposal. Change anything that doesn't fit your world.
+
+| ![[Isaveth_background.png]] |
+| --------------------------- |
+
 
 ## Who she is
 
