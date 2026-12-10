@@ -1,4 +1,4 @@
-&ONLY FOR THE DM · Secret lore behind [[Vashtera Aupeth III]] · Covers adventures 1 and 2
+ONLY FOR THE DM · Secret lore behind [[Vashtera Aupeth III]] · Covers adventures 1 and 2
 
 This is a proposal. Change anything that doesn't fit your world.
 
