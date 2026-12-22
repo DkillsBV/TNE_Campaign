@@ -21,7 +21,7 @@ Not every nation fits neatly into that gathering conflict. **Manorn Nore** answe
 Taken together, Dravethis is a continent of old patience running up against new ambition — nations that spent centuries surviving through hospitality, neutrality, or sheer stubbornness now forced to decide whether that's still enough. Am Aupeth's Motherhouse shows no sign of slowing, its next target uncertain even to its own war councils. Whether Cangansov, Unton, and Taginumn's gathering resistance is enough to hold the line — or whether Dravethis is simply watching the opening chapter of the Empire's next century — is a question no nation on the map has an answer to yet.
 
 
-### List of all nations on the continent before the heroes
+### The nations of the continent
 
 * [[Untore]]
 * [[Walingand]]
