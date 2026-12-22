@@ -14,16 +14,29 @@ His dwarven engineers built plate that runs on prayer. The faith of everyone who
 
 ## What he found under the mountains
 
-[[Vaskor, the Stolen Crown]]'s **mind** was sealed in Juvessa, and that seal broke long ago without anyone noticing. Voss found it while his engineers were digging in the southern mountains of Listeder: a prison built by the gods, empty, and the gods didn't know. For him that was the proof. They don't refuse to answer, they aren't even looking. The broken seal also showed his engineers how to hold divine power inside a made thing.
+[[Vaskor, the Stolen Crown]]'s **mind** was sealed in Juvessa, and that seal broke long ago without anyone noticing. Voss found it alone, in a sealed chamber deep in the southern mountains of Listeder: a prison built by the gods, empty. Nobody else in Juvessa knows the seals exist, and he has told no one.
 
-He does not serve Vaskor and never did. He despises him.
+**The engravings.** The twelve carved their work into the walls, one panel for each seat, each with its symbol. Together they tell him:
+
+- something was locked away here by all twelve together
+- this is one seal of five, one on every continent
+- the thing inside drew its strength from people who gave up their say
+- how divine power can be held inside something that was made
+
+They don't say his name. The place where it should be is scratched out from the inside.
+
+**What he made of it.** The gods worked together once, so they can act when they want to. They built this, it broke, and they never came back to look. For him that was the proof: they aren't refusing to answer, they aren't even watching. He copied the last panel by hand and gave the drawings to his engineers as his own design. They don't know where it comes from.
+
+He does not serve Vaskor and never did. What he misses is that he is doing the same thing: living off people who give up their say.
+
+**For the party:** the engravings are the best clue in the adventure. They show what the armor is, how it can be broken, and that Voss has known the truth about the gods all along.
 
 ## Timeline
 
 1. **Before adventure 3:** a rising power inside Listeder. An officer whose evening prayers draw more soldiers every week. The [[Listeder]] page mentions him without a name, so the players can read it.
 2. **The takeover:** he is ordered into another battle that is only meant to send a message. He refuses, and the Standing Line refuses with him. Listeder's rulers wake up without an army. Almost no blood is spilled.
 3. **The adventure starts:** the players hear that he rules Listeder, has broken the oath to [[Kingdom of Newin|Newin]] and is marching on his neighbors.
-4. **The march (suggested order):** [[Starn]] first, because its army is modest and built to be lent out. Then [[Wessyri]], already worn thin on several fronts. Then [[Hignolf]] for its gold, or Newin itself.
+4. **The march:** [[Starn]] falls first, because its army is modest and built to be lent out, not to hold a border. After that (suggestion): [[Wessyri]], already worn thin on several fronts. Then [[Hignolf]] for its gold, or Newin itself.
 
 Towns that kneel are fed, protected and left alone. That is what makes him dangerous: many of them are better off, and their prayers are real.
 
@@ -78,7 +91,7 @@ Medium Humanoid (Human), Lawful Evil
 
 ## The three prayer engines
 
-They stand in the cathedral he is building over the broken seal, and they collect the prayers of his followers. Each has AC 17 and 60 HP. Destroying one before or during the fight takes something away from him:
+They stand in the cathedral he is building over the broken seal, and only he knows what lies under the floor. They collect the prayers of his followers. Each has AC 17 and 60 HP. Destroying one before or during the fight takes something away from him:
 
 | Engine | He loses |
 |---|---|
