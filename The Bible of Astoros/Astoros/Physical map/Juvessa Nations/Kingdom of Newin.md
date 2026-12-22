@@ -8,7 +8,9 @@ Its capital reflects that purpose. Rather than fortress-walls or spiraling defen
 
 ### Three Allies, Kept in Balance
 
-Newin's stability rests on a single, deliberate policy: it keeps its three sworn allies — **Listeder, Starn, and the Kingdom of Hignolf** — just strong enough to be genuinely useful, and just divided enough from each other to never combine into anything that could threaten Newin's own position. Each alliance is bilateral rather than collective by careful design; Newin negotiates individually with each partner, ensures none of the three shares quite the same interests or grievances as the others, and positions itself as the only party any of them can fully trust. It is not friendship. It is architecture, and Newin has spent generations making sure it never needs rebuilding.
+Newin's stability rests on a single, deliberate policy: it keeps its three sworn allies — **Listeder, Starn, and Wessyri** — just strong enough to be genuinely useful, and just divided enough from each other to never combine into anything that could threaten Newin's own position. Each alliance is bilateral rather than collective by careful design; Newin negotiates individually with each partner, ensures none of the three shares quite the same interests or grievances as the others, and positions itself as the only party any of them can fully trust. It is not friendship. It is architecture, and Newin has spent generations making sure it never needs rebuilding.
+
+There was meant to be a fourth. Newin once extended the same offer to **Hignolf**: its banner and its protection, in exchange for an oath. Hignolf rejected it. A nation sitting on most of the region's gold had little use for protection it could already pay for, and no wish to share decisions it was used to making alone. Newin's court took the refusal politely, as it takes everything, and has not forgotten it.
 
 This arrangement has kept Newin's northern border remarkably quiet compared to the rest of the continent — not because its neighbors lack ambition, but because each has more to gain from staying useful to Newin than from testing what happens when they stop.
 
