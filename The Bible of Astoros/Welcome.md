@@ -2,7 +2,7 @@ ONLY FOR THE DM [[DM ledger]]
 For the homebrew [[Rules ledger]]
 
 
-This is the holy bible for both the world of [[Astoros]] and the 
+This is the holy bible for both the world of [[Astoros]] and the legends that roam it
 
 This will include everything ranging from races to the nations on it to the monsers that will be mentioned oh and our gods, starting with [[The First]]
 And of course what our legendary parties of adventurers have done! All in one (too big) book! 
