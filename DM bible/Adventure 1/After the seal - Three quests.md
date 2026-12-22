@@ -54,6 +54,8 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
 
+**When Vashtera dies:** her oath to [[Vaskor, the Stolen Crown]] ends the moment she does, and it was the only seal he had left. He gets a true physical form. Play the moment as the real end of the battle: the party wins, and what they won against is no longer holding him back. [[Isaveth Aupeth]], who was bound by her mother's oath, is free of it at the same moment.
+
 ## Balance
 
 For 5 characters of level 4, the 2024 XP budget is about 1,250 (Low), 1,875 (Moderate) and 2,500 (High). These fights stay under Low on paper (about 450, 600 and 650 XP), but the number of enemies makes them feel harder. If the alarm is raised in one quest, add 4 [[Imperial Conscript]] to the next fight.
