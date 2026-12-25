@@ -18,12 +18,12 @@ The player tells the kill first. After that they can push it for an extra, once 
 
 ## In stealth: "How do you kill it?"
 
-There is no extra roll, the noise roll decides. The player tells the kill and says if they push it before the dice are rolled.
+There is no extra roll, the noise roll from [[Stealth kills]] decides. The player tells the kill and says if they push it before the dice are rolled.
 
-| Noise roll (d20 against d20) | Normal                  | Pushed                  |
-| ---------------------------- | ----------------------- | ----------------------- |
-| Player higher                | Nobody hears it         | Nobody hears it, plus one extra |
-| Equal                        | Heard within 10 feet    | Heard within 30 feet    |
-| Player lower                 | Everyone rolls initiative | Everyone rolls initiative |
+| Noise roll    | When the kill is pushed                 |
+| ------------- | --------------------------------------- |
+| Player higher | Nobody hears it, plus one extra         |
+| Equal         | Heard within 30 feet instead of 10      |
+| Player lower  | Everyone rolls initiative, as always    |
 
 **Extras:** the body is hidden straight away, the player catches something before it hits the ground, or the next noise roll is without disadvantage.

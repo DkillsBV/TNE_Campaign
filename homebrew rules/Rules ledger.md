@@ -17,3 +17,4 @@
 [[Massive damage]]
 [[Let me cook]]
 [[Kills]]
+[[Stealth kills]]
