@@ -14,7 +14,7 @@ The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players
 ## 2. The Stripped Barracks (combat)
 
 - **Combat:** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 6 [[Imperial Conscript]].
-- **Find:** their gear, or new weapons. Letters home that just stop.
+- **Find:** their gear (with [[Old Lepont]]'s coin, if they had it), or new weapons. Letters home that just stop.
 
 ## 3. The Set Table (story)
 
@@ -42,7 +42,7 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 
 ## 8. The Toll Bridge (puzzle + combat)
 
-- **Puzzle:** each crossing costs something: an item, a memory told aloud or some Hit Points. A coin with an empty jewel setting pays for everyone.
+- **Puzzle:** each crossing costs something: an item, a memory told aloud or some Hit Points. A coin with an empty jewel setting pays for everyone ([[Old Lepont]] may have given them one in Anvilford).
 - **Combat:** 2 Ghasts and 8 Skeletons push from behind.
 
 **Long rest.**

@@ -1,0 +1,96 @@
+Ferryman · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
+
+## Who he is
+
+A very old gnome with a small flat ferry and a pole three times as long as he is. He knows something about everything, because everybody talks on a ferry. He is kind, he likes the party from the first minute, and he really wants to help them. Nobody understands a word he says.
+
+He doesn't know that. As far as he can tell, he is perfectly clear and people are just a bit slow.
+
+He has told everyone his real name. Nobody caught it. People call him Old Lepont.
+
+## Hild
+
+His deckhand, a goliath woman from the [[Kingdom of Taginumn]], tall, calm and never in a hurry. She understands him perfectly and sees no reason to make a fuss about it. He talks for a full minute, waving his arms. Then she says: "He says hello."
+
+She never lies. If the party asks her straight out, she says: "He told you. You were standing right there."
+
+## What he looks like
+
+Small and brown from the sun, with a white moustache that moves before the words come out. He wears a straw hat with a fish hook in it and a coat with far too many pockets. He laughs at his own jokes, and nobody knows which parts are the jokes.
+
+### Read aloud
+
+> A flat little ferry bumps against the bank. At the back stands a very old gnome in a straw hat, leaning on a pole three times his size. Behind him a goliath woman is coiling a rope without looking at it. The gnome sees you, throws both arms in the air as if you are family, and starts talking. It is fast, it is warm, and you don't understand any of it.
+
+## How he talks
+
+Very fast, all in one breath, with the words stuck together. Play it completely seriously.
+
+1. **One word per speech is clear**, and it is always the most worrying one. Say it slowly and look at one player. Then laugh and go on.
+2. **It is always true.** The party only finds out later.
+3. **If they ask him to repeat it,** say exactly the same thing, but faster.
+4. **He speaks Common.** Comprehend Languages works perfectly, and changes nothing. If someone reads his thoughts, he thinks the same way he talks.
+
+An Insight check never gives the meaning, only the feeling: he means it, and he is worried about them.
+
+## Where they meet him
+
+Wherever there is water. He is always already there, with the same boat, and he thinks that is normal. Nobody ever finds out how he does it.
+
+| When | Where | The clear word | What he is really saying |
+|---|---|---|---|
+| **First meeting**, before the battle | The river at Westerrest, [[Anvilford — Border Town of Unton\|Anvilford]] | **BRIDGE** | "Keep that coin, you'll need it to pay at the bridge." See *The coin* |
+| Later that same evening | The Dented Anvil | **WALKING** | "When it all goes quiet, don't watch the soldiers, watch the one who is walking." This is how [[Vashtera Aupeth III]] enters |
+| [[After the seal - Three quests]], before quest 3 | A river crossing in [[Cangansov]] | **LETTERS** | "They open all the letters on the road." |
+| After the second battle | On the way to the capital of [[Empire of Am Aupeth]] | **TEA** | "Enjoy the tea while it's warm." Only if you use the snatch on [[Isaveth Aupeth]]'s page |
+| Adventure 2 | A harbour in [[Launavaria]], his tiny ferry between the sea ships | **CAVE** | "He's in the cave, up where the mountains are white." This is [[Vaskor, the Stolen Crown]] in the [[Frostscale Range]] |
+| Adventure 3 | The lake on the north-eastern edge of [[Listeder]] | **PRAYS** | "Watch the one who prays and never says to whom." This is [[Ser Aldren Voss]] |
+
+### Lines to say out loud
+
+Read them as fast as you can, and slow down only for the word in capitals.
+
+- **BRIDGE:** "Ahnowyoukeepdat, keepdat, donspendit, yagonnaneedit forda... BRIDGE. Heheh! Yagotniceboots!"
+- **WALKING:** "Wenitallgoquiet, donwatchda sojers, nono, youwatchda wun whosa... WALKING. Heh! Whosgotda soup?"
+- **LETTERS:** "Ahtellya deyopenemall, eryoneofem, allda... LETTERS. Heheheh! Mindda step!"
+- **TEA:** "Datgirl, shesagoodgirl, youdrinkit wileitswarm, da... TEA." This time he doesn't laugh.
+- **CAVE:** "Hesupdere, hesallupdere, wayupinda wite, inda... CAVE. Hah! Coldonda feet!"
+- **PRAYS:** "Goodboy, politeboy, budyouwatchim wenhe... PRAYS. Heheh! Niceday forit!"
+
+## The coin
+
+At the first crossing he gives them their change: one old coin with an empty jewel setting. He found it in the mud and has no idea what it is, only that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
+
+The party is disarmed when they are captured, so put the coin with their gear in room 2. If they gave it away or forgot it, the bridge still works the normal way.
+
+## What he wants from the party
+
+Nothing. One coin each for the crossing, and somebody to talk to. If they sit down and listen, even without understanding him, he remembers it.
+
+## During the battles
+
+He doesn't fight. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He talks to them the whole way.
+
+## Keeping him fun
+
+- **One meeting per part of the story**, about 5 to 10 minutes. If he shows up every session, the joke wears out.
+- Write down his clear words. When one comes true, wait and let the players find it themselves.
+- He never solves anything for them. He only warned them.
+- Don't kill him. He is the one the players are happy to see again.
+
+## Idea: the one time they understand him (not final)
+
+Once in the whole campaign he says one short sentence slowly, and every word is clear. No laugh, no waving. Use it only once. A good moment is the first time they see him after [[Isaveth Aupeth]] is taken:
+
+> "I am sorry about your friend."
+
+Then he picks up his pole, and the next sentence is a mess again.
+
+## Not decided
+
+- What he really is, and how he gets from one river to the next.
+- His real name. Hild knows it. She says he already told them.
+
+## Stats
+
+He does not fight, so he has no stat block. If he ever needs one, use an official 5.5e (2024) stat block such as Commoner.

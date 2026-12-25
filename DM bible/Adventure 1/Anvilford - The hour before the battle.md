@@ -18,6 +18,7 @@ Let the players split up or choose.
 
 - **Slagwynd:** [[Slagwynd - Dagna Cinderhand|Dagna Cinderhand]] needs someone on the bellows. Reward: their weapons get sharpened.
 - **Westerrest:** [[Westerrest - Marigold Tamsett|Marigold Tamsett]] sets her extra plate. **Clue:** the villages across the border are empty with the tables still set.
+- **The river at Westerrest:** [[Old Lepont]] takes them across, and nobody understands him. He gives them a coin they will need later. This one is extra, on top of the two they pick.
 - **Sheafwick:** [[Sheafwick - Wendel Marsh|Wendel Marsh]] won't leave his harvest. Can they convince him?
 - **Ironfield:** [[Ironfield - Grosh Ironjaw|Grosh Ironjaw]] runs a dice game, and [[Ironfield - Sergeant Rhea Colby|Sergeant Rhea Colby]] wants sparring partners.
 
