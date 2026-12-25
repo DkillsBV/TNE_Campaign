@@ -33,6 +33,16 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she is not afraid of him, and he has not noticed that this is a problem for him.
 
+## What happens to her
+
+She lives. She does not become Vaskor's avatar.
+
+1. **The attempt on her life.** The party talks with her, and a member of the Motherguard tries to kill her in the middle of it. This is a normal fight that the party can win, and a character who is paying attention can notice a sign beforehand. If the party fails, she is badly hurt but survives. Who sent the guard is not decided. It was not [[Vashtera Aupeth III]], because Isaveth is her only heir.
+2. **Her mother dies.** The oath ends, Isaveth is free, and she takes the throne (see [[After the seal - Three quests]]).
+3. **She turns it around.** She rules as queen, not as Empress. The killing stops, the blood records are burned, and everyone inside the borders is a citizen again.
+4. **Vaskor's offer.** He offers her everything, where the party can hear it. For a moment they don't know what she will say. She says no.
+5. **An ally with a problem.** In adventure 2 Am Aupeth is on the party's side, but part of the Motherhouse still believes her mother was right, so she has enemies in her own house.
+
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
