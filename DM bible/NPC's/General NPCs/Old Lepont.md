@@ -45,15 +45,29 @@ An Insight check never gives the meaning, only the feeling: he means it, and he 
 
 ## Teaser for the players
 
-Safe to send or read out before they meet him. It gives nothing away.
+Safe to send or read out before they meet him. Read the normal lines low and slow, and the **bold** ones like someone leaning in from outside the story. The last line is a real hint: it is about *The coin*.
 
-> *There is a river in Anvilford, and on the river there is a ferry. Nobody remembers hiring the ferryman. One morning he was simply there.*
+> *There is a river in Anvilford. The water is black, the mist hangs low, and on it lies a ferry that nobody ordered.*
 >
-> *He has told everyone his name. Nobody caught it.*
+> **(Yes, mist. It's a teaser. There's always mist.)**
 >
-> *He has told everyone something else, too. Nobody caught that either.*
+> *Nobody remembers hiring the ferryman. One morning he was simply there. Waiting. Smiling.*
 >
-> *They really should have.*
+> *He knows what is coming. He knows who is coming. And the very first time you meet him, he will tell you everything.*
+>
+> **(I know! Your DM worked on this plot for months, and this guy just SAYS it.)**
+>
+> *You will not understand a word.*
+>
+> **(No, you can't roll for it. Put the dice down. Yes, you. Down.)**
+>
+> *And one night, sessions from now, one of you will stop in the middle of a sentence, go very pale, and whisper: "Wait."*
+>
+> **(That's my favourite part. I've read ahead.)**
+>
+> *The ferry is waiting. One coin each.*
+>
+> **(Oh, and keep the change. No, seriously. KEEP. THE. CHANGE.)**
 
 ## Where they meet him
 
