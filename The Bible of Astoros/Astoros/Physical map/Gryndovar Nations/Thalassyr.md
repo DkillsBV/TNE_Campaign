@@ -1,6 +1,6 @@
 ### _The Kingdom of Rivers_
 
-Elarwyn is now officially **Thalassyr**, a prosperous human kingdom built around rivers, lakes and vast wetlands.
+**Thalassyr** is a prosperous human kingdom built around rivers, lakes and vast wetlands.
 
 ### The Land
 

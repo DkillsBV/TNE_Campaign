@@ -1,4 +1,4 @@
-_The wealthy southern coast beside Unton_
+_The wealthy south-eastern coast beside Taginumn_
 
 ### Gold Before Crowns
 
