@@ -43,6 +43,16 @@ She lives. She does not become Vaskor's avatar.
 4. **Vaskor's offer.** He offers her everything, where the party can hear it. For a moment they don't know what she will say. She says no.
 5. **An ally with a problem.** In adventure 2 Am Aupeth is on the party's side, but part of the Motherhouse still believes her mother was right, so she has enemies in her own house.
 
+## Idea: Vaskor takes her (not final)
+
+This comes after the party has bonded with her and after she has refused his offer.
+
+- **The snatch.** [[Vaskor, the Stolen Crown]] takes her away. When he does it is not decided.
+- **The ritual.** He takes life essence from Isaveth and from himself and makes a new person out of the two. It is magic only: nobody is touched and there is no pregnancy.
+- **The heir.** She is a grown woman from the moment she exists. She has Isaveth's blood and part of his power, and a real claim to the throne of [[Empire of Am Aupeth]]. She has her own will and has done nothing wrong. No name yet. She is meant for a later plotline.
+- **What it does to Isaveth.** She is left catatonic: alive, but she doesn't wake up. She can be brought back. How is not decided.
+- **The throne.** It is empty while she sleeps, and part of the Motherhouse wants it.
+
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
