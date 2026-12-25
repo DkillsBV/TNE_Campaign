@@ -4,6 +4,8 @@
 [[Vashtera Aupeth III]]
 [[Commander Torgrim Ashvein]]
 [[Isaveth Aupeth]]
+[[Old Lepont]]
+[[Hild]]
 
 ## Adventure 1
 [[Bandit camp guideline]]
