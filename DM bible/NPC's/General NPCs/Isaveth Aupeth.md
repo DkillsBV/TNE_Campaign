@@ -49,7 +49,7 @@ This comes after the party has bonded with her and after she has refused his off
 
 - **The snatch.** [[Vaskor, the Stolen Crown]] takes her away. When he does it is not decided.
 - **The ritual.** He takes life essence from Isaveth and from himself and makes a new person out of the two. It is magic only: nobody is touched and there is no pregnancy.
-- **The heir.** She is a grown woman from the moment she exists. She has Isaveth's blood and part of his power, and a real claim to the throne of [[Empire of Am Aupeth]]. She has her own will and has done nothing wrong. No name yet. She is meant for a later plotline.
+- **The heir.** A baby, brought to life by the ritual itself. She has Isaveth's blood and part of his power, and a real claim to the throne of [[Empire of Am Aupeth]]. She stays: undoing the ritual or waking Isaveth does not cost her life. Nobody hurts or threatens her at the table, and the party is never asked to choose whether she lives. No name yet. She is meant for a later plotline, when she is grown.
 - **What it does to Isaveth.** She is left catatonic: alive, but she doesn't wake up. She can be brought back. How is not decided.
 - **The throne.** It is empty while she sleeps, and part of the Motherhouse wants it.
 
