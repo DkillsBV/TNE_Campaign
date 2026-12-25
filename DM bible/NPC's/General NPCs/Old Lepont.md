@@ -8,6 +8,16 @@ He doesn't know that. As far as he can tell, he is perfectly clear and people ar
 
 He has told everyone his real name. Nobody caught it. People call him Old Lepont.
 
+## His name
+
+Every single time he meets someone, he puts his hand on his chest and says it with great pride: **"MANAMAJEFF."**
+
+His name is Jeff. Your players will hear it straight away, but nobody in the world does:
+
+- In Anvilford they think it is a greeting, and some people politely say it back.
+- [[Dunmarch Hold - Nim Fennwhistle|Nim Fennwhistle]] is sure that Manamajeff is the town he comes from, and has been looking for it on old maps for a month.
+- If a character calls him Jeff, he goes completely quiet, takes off his hat and hugs them. After that, that character crosses for free, forever.
+
 ## Hild
 
 His deckhand, a goliath woman from the [[Kingdom of Taginumn]], tall, calm and never in a hurry. She understands him perfectly and sees no reason to make a fuss about it. He talks for a full minute, waving his arms. Then she says: "He says hello."
@@ -25,6 +35,8 @@ Small and brown from the sun, with a white moustache that moves before the words
 ## How he talks
 
 Very fast, all in one breath, with the words stuck together. Play it completely seriously.
+
+**The voice:** Channing Tatum as Gambit in *Deadpool & Wolverine*. Low, smooth and far too confident for a man in a straw hat. He thinks he is the coolest person on the river, and he leans on his pole as if somebody is painting him.
 
 1. **One word per speech is clear**, and it is always the most worrying one. Say it slowly and look at one player. Then laugh and go on.
 2. **It is always true.** The party only finds out later.
@@ -48,6 +60,14 @@ Wherever there is water. He is always already there, with the same boat, and he 
 
 ### Lines to say out loud
 
+For any moment:
+
+- **Meeting someone:** hand on the chest. "MANAMAJEFF."
+- **Pushing off from the bank:** "Whooooahmabouttamakeanamefamaself OUTTAHERE!"
+- **When Hild translates:** he nods, very pleased, as if that was exactly what he said.
+
+For the warnings:
+
 Read them as fast as you can, and slow down only for the word in capitals.
 
 - **BRIDGE:** "Ahnowyoukeepdat, keepdat, donspendit, yagonnaneedit forda... BRIDGE. Heheh! Yagotniceboots!"
@@ -63,13 +83,19 @@ At the first crossing he gives them their change: one old coin with an empty jew
 
 The party is disarmed when they are captured, so put the coin with their gear in room 2. If they gave it away or forgot it, the bridge still works the normal way.
 
+## His cards
+
+He always has an old, damp deck of cards on him. During a crossing he deals everyone in without asking. Nobody knows what game it is, and he doesn't explain, because he thinks he just did. He throws his last card on the table with a big flick of the wrist, and he always wins. Hild has never seen him lose either.
+
+If you want a roll, a character can try a DC 15 Wisdom (Insight) check to work out the rules. On a success they understand exactly one rule, and it doesn't help.
+
 ## What he wants from the party
 
 Nothing. One coin each for the crossing, and somebody to talk to. If they sit down and listen, even without understanding him, he remembers it.
 
 ## During the battles
 
-He doesn't fight. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He talks to them the whole way.
+He doesn't fight. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
 
 ## Keeping him fun
 
@@ -88,8 +114,7 @@ Then he picks up his pole, and the next sentence is a mess again.
 
 ## Not decided
 
-- What he really is, and how he gets from one river to the next.
-- His real name. Hild knows it. She says he already told them.
+What he really is, and how he gets from one river to the next.
 
 ## Stats
 
