@@ -20,9 +20,7 @@ His name is Jeff. Your players will hear it straight away, but nobody in the wor
 
 ## Hild
 
-His deckhand, a goliath woman from the [[Kingdom of Taginumn]], tall, calm and never in a hurry. She understands him perfectly and sees no reason to make a fuss about it. He talks for a full minute, waving his arms. Then she says: "He says hello."
-
-She never lies. If the party asks her straight out, she says: "He told you. You were standing right there."
+[[Hild]] is his deckhand, a tall, calm goliath woman who understands him perfectly. He talks for a full minute, waving his arms. Then she says: "He says hello." She has her own page.
 
 ## What he looks like
 
@@ -44,6 +42,18 @@ Very fast, all in one breath, with the words stuck together. Play it completely 
 4. **He speaks Common.** Comprehend Languages works perfectly, and changes nothing. If someone reads his thoughts, he thinks the same way he talks.
 
 An Insight check never gives the meaning, only the feeling: he means it, and he is worried about them.
+
+## Teaser for the players
+
+Safe to send or read out before they meet him. It gives nothing away.
+
+> *There is a river in Anvilford, and on the river there is a ferry. Nobody remembers hiring the ferryman. One morning he was simply there.*
+>
+> *He has told everyone his name. Nobody caught it.*
+>
+> *He has told everyone something else, too. Nobody caught that either.*
+>
+> *They really should have.*
 
 ## Where they meet him
 
