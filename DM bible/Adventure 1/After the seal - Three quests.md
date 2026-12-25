@@ -54,7 +54,7 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
 
-**When Vashtera dies:** her oath to [[Vaskor, the Stolen Crown]] ends the moment she does, and it was the only seal he had left. He gets a true physical form. Play the moment as the real end of the battle: the party wins, and what they won against is no longer holding him back. [[Isaveth Aupeth]], who was bound by her mother's oath, is free of it at the same moment.
+**When Vashtera dies:** her oath to [[Vaskor, the Stolen Crown]] ends the moment she does, and it was the only seal he had left: she took the power of the Dravethis seal and became the seal herself. All his parts then gather at the cave in the [[Frostscale Range]] on [[Navaerith]], far from the battle, and there he gets a true physical form. Play the moment as the real end of the battle: the party wins, and what they won against is no longer holding him back. [[Isaveth Aupeth]], who was bound by her mother's oath, is free of it at the same moment.
 
 ## Balance
 

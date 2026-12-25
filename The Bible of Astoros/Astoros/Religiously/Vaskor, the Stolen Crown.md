@@ -39,4 +39,4 @@ With four seals broken, he can already act in the world. He mostly uses that to 
 
 The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding.
 
-Who is opening the last seal is not decided yet.
+[[Vashtera Aupeth III]] is the one opening the last seal. When she breaks it she takes its power into herself, and from then on she is the seal. When she dies there is no seal left, and all his parts gather at the cave in the [[Frostscale Range]] on [[Navaerith]].

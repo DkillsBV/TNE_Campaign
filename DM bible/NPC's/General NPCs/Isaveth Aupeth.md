@@ -36,7 +36,7 @@ The statue in room 7 shows her as she is now, calm and with her eyes open. It is
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
-- Killing [[Vashtera Aupeth III]] makes Isaveth the Empress, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
+- Killing [[Vashtera Aupeth III]] makes Isaveth the Empress, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.
 
