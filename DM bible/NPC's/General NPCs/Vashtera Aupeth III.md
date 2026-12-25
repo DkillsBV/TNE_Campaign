@@ -68,7 +68,8 @@ Medium Humanoid (Human), Lawful Evil
 
 ## Notes
 
-- **Her oath:** she swore it to [[Vaskor, the Stolen Crown]] herself. She wanted power like her mother Maelisse had, and she thought she would stay in control. She did not, and she did not see that coming. [[Isaveth Aupeth]] only knows that something was controlling her mother.
+- **How Maelisse died:** she had served [[Vaskor, the Stolen Crown]] for a short time, saw what he would ask of her people, and wanted to stop. Part of the Motherhouse did not want to lose the power, so they poisoned her tea. The people were told that she went to sleep.
+- **Her oath:** when Maelisse died, she swore it to [[Vaskor, the Stolen Crown]] herself. She wanted power like her mother Maelisse had, and she thought she would stay in control. She did not, and she did not see that coming. [[Isaveth Aupeth]] only knows that something was controlling her mother.
 - **Her death:** her oath to [[Vaskor, the Stolen Crown]] ends when she dies, and it was the last seal on him: she broke the seal in Dravethis, took its power and became the seal herself. All his parts then gather at the cave in the [[Frostscale Range]] on [[Navaerith]], where he gets a true physical form. See [[After the seal - Three quests]].
 
 - She starts the second battle at 75 HP and has not healed since the seal fight. Vaskor's power fuels her and leaves her unable to heal, and she is too focused on conquest to rest. Stolen Life and Stolen Pull still work inside a fight.

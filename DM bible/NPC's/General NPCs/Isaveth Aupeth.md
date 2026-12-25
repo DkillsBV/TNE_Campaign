@@ -19,13 +19,13 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 ## How she is bound
 
-[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] before Isaveth was born, and her word binds her daughter. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
+[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
 
 ## What she knows
 
 - Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for.
 - Her mother is away more and more, and comes back tired and very sure of herself.
-- Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it.
+- Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it. Isaveth does not know the truth (see [[Vashtera Aupeth III]]).
 - A place under the capital where the servants will not go after dark.
 - Who in the capital is loyal to her, and who is only loyal to the crown.
 
