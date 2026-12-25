@@ -47,7 +47,7 @@ She lives. She does not become Vaskor's avatar.
 
 This comes after the party has bonded with her and after she has refused his offer.
 
-- **The snatch.** [[Vaskor, the Stolen Crown]] takes her away. When he does it is not decided.
+- **The snatch.** [[Vaskor, the Stolen Crown]] takes her in front of the party. They see her disappear, with his crown showing, big and goofy, as it happens (the way Bowser takes Peach). When he does it is not decided.
 - **The ritual.** He takes life essence from Isaveth and from himself and makes a new person out of the two. It is magic only: nobody is touched and there is no pregnancy.
 - **The heir.** A baby, brought to life by the ritual itself. She has Isaveth's blood and part of his power, and a real claim to the throne of [[Empire of Am Aupeth]]. She stays: undoing the ritual or waking Isaveth does not cost her life. Nobody hurts or threatens her at the table, and the party is never asked to choose whether she lives. No name yet. She is meant for a later plotline, when she is grown.
 - **What it does to Isaveth.** She is left catatonic, and [[Vaskor, the Stolen Crown]] keeps her with him in a kind of stasis: alive, not ageing and not waking up. She can be brought back. How is not decided.
