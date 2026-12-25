@@ -1,6 +1,6 @@
 ### _The Desert of the Qasari_
 
-Qasrava is a vast desert covering much of the eastern part of Gryndovar. Endless dunes, rocky canyons, salt flats and scattered oases make travel extremely dangerous. The people who live here are the **Qasari**. To outsiders they may look primitive and intimidating, but they have an incredibly deep understanding of the desert.
+Qasrava is a vast desert covering much of the north-western part of Gryndovar. Endless dunes, rocky canyons, salt flats and scattered oases make travel extremely dangerous. The people who live here are the **Qasari**. To outsiders they may look primitive and intimidating, but they have an incredibly deep understanding of the desert.
 
 ### The Great Drying
 
