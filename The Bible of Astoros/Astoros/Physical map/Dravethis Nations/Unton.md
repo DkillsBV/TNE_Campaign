@@ -2,7 +2,7 @@ _The southern marches bordering the Empire of Am Aupeth_
 
 ### A Kingdom That Never Saw It Coming
 
-Unton was, until recently, an unremarkable regional power — old enough to be settled, stable enough to be unbothered, and comfortable enough in its borders that it never seriously planned for losing them. It shares a long southern frontier with what used to be a modest, inward-looking matriarchal kingdom: the Empire of Am Aupeth. For generations that border was simply background noise, a line on old treaties nobody expected to matter.
+Unton was, until recently, an unremarkable regional power — old enough to be settled, stable enough to be unbothered, and comfortable enough in its borders that it never seriously planned for losing them. The southern part of its border runs along what used to be a modest, inward-looking matriarchal kingdom: the Empire of Am Aupeth. For generations that border was simply background noise, a line on old treaties nobody expected to matter.
 
 That changed with terrifying speed. As Am Aupeth's doctrine of "reunification" swept through Cangansov's southern reaches and the smaller territories beyond, Unton assumed — as everyone did — that its own long-standing treaties and marriage-ties to the old Am Aupeth crown would keep it safe. It was wrong. Barely a year ago, a Handmaiden-Governor's "administrative dispute" over a western border province escalated into open annexation almost overnight — engineered debt, a manufactured succession crisis in the province's ruling house, and then Am Aupeth soldiers simply walking in to "restore order." Unton's western territories, along with a sizeable chunk of its population, its farmland, and no small amount of its pride, now answer to the Motherhouse.
 
@@ -18,4 +18,4 @@ Unton is, and has long been, a **dwarf**-majority kingdom — its holds carved i
 
 **Humans** make up a sizeable minority, filling much of the farmland and river valleys and the bulk of the newly raised levies. **Halflings** work the same farming villages, many now displaced north as refugees from the fallen western province. **Gnomes** serve prominently in Unton's engineering corps, increasingly redirected from civil works toward siege-craft, and a scattering of **orcs**, drawn by steady military wages, now fill out the expanded frontier regiments alongside Unton's own hastily trained recruits.
 
-Unton is not yet at war. But it is, for the first time in its history, a nation that has stopped assuming peace is the default — and every fortress going up along its shrinking southern border, hewn from dwarven stone by dwarven hands, says so.
+Unton is not yet at war. But it is, for the first time in its history, a nation that has stopped assuming peace is the default — and every fortress going up along the shrinking southern part of its border, hewn from dwarven stone by dwarven hands, says so.

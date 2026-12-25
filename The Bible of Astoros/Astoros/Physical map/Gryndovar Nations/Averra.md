@@ -20,10 +20,10 @@ Averra has a **medium-sized professional army** supplemented by local militias. 
 
 Averra has some of the most **fertile farmland** in Gryndovar, with rolling farmland and enormous wheat fields at its center.
 
-* **The Grey Hills**: Low mountains along the northern border.
+* **The Grey Hills**: Low mountains along the southern border with [[Elarwyn]].
 * **The River Avel**: A massive river running through the province and supporting much of its agriculture.
 * **The Golden Plains**: The agricultural heartland of Averra.
-* **The Western Coast**: A quiet coastline of fishing villages and small ports.
+* **The Eastern Coast**: A quiet coastline of fishing villages and small ports.
 
 ### A Quiet History
 

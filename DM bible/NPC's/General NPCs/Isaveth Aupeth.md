@@ -19,13 +19,13 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 ## How she is bound
 
-[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] before Isaveth was born, and her word binds her daughter. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
+[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
 
 ## What she knows
 
 - Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for.
 - Her mother is away more and more, and comes back tired and very sure of herself.
-- Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it.
+- Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it. Isaveth does not know the truth (see [[Vashtera Aupeth III]]).
 - A place under the capital where the servants will not go after dark.
 - Who in the capital is loyal to her, and who is only loyal to the crown.
 
@@ -33,10 +33,31 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she is not afraid of him, and he has not noticed that this is a problem for him.
 
+## What happens to her
+
+She lives. She does not become Vaskor's avatar.
+
+1. **The attempt on her life.** The party talks with her, and a member of the Motherguard tries to kill her in the middle of it. This is a normal fight that the party can win, and a character who is paying attention can notice a sign beforehand. If the party fails, she is badly hurt but survives. Who sent the guard is not decided. It was not [[Vashtera Aupeth III]], because Isaveth is her only heir.
+2. **Her mother dies.** The oath ends, Isaveth is free, and she takes the throne (see [[After the seal - Three quests]]).
+3. **She turns it around.** She rules as queen, not as Empress. The killing stops, the blood records are burned, and everyone inside the borders is a citizen again.
+4. **Vaskor's offer.** He offers her everything, where the party can hear it. For a moment they don't know what she will say. She says no.
+5. **An ally with a problem.** In adventure 2 Am Aupeth is on the party's side, but part of the Motherhouse still believes her mother was right, so she has enemies in her own house.
+
+## Idea: Vaskor takes her (not final)
+
+This comes after the party has bonded with her and after she has refused his offer.
+
+- **How she takes the news.** When the party tells her that her mother is dead, she is relieved, sad and understandably angry, all at once. The relief is for her mother, who is finally free of whatever was controlling her. The anger is at the situation, not at the party, but the party thinks it is at them.
+- **The snatch.** [[Vaskor, the Stolen Crown]] takes her in front of the party. She is just offering them tea, and in the middle of it she disappears, with his crown showing, big and goofy, as it happens (the way Bowser takes Peach). It does not happen right after the battle: first the armies march to the capital of [[Empire of Am Aupeth]], the party tells Isaveth themselves what happened to her mother, and she gets some time as queen. There is no roll. The party can try anything, but nothing stops it.
+- **The ritual.** He takes life essence from Isaveth and from himself and makes a new person out of the two. It is magic only: nobody is touched and there is no pregnancy.
+- **The heir.** A baby, brought to life by the ritual itself. She has Isaveth's blood and part of his power, and a real claim to the throne of [[Empire of Am Aupeth]]. She stays: undoing the ritual or waking Isaveth does not cost her life. Nobody hurts or threatens her at the table, and the party is never asked to choose whether she lives. No name yet. She is meant for a later plotline, when she is grown.
+- **What it does to Isaveth.** She is left catatonic, and [[Vaskor, the Stolen Crown]] keeps her with him in a kind of stasis: alive, not ageing and not waking up. She can be brought back. How is not decided.
+- **The throne.** It is empty while she is gone, and part of the Motherhouse wants it.
+
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
-- Killing [[Vashtera Aupeth III]] makes Isaveth the Empress, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
+- Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.
 

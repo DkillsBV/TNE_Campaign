@@ -1,4 +1,4 @@
-_The restless coast west of Cangansov_
+_The restless coast north of Cangansov_
 
 Manorn Nore is an orcish nation built on a simple, brutal principle: the throne belongs to whoever is strong enough to take it and hold it. Unlike its neighbors, it has no royal bloodline and no council of nobles — only the **Warlord-King**, whoever that currently is, and the standing law that any challenger may claim the crown by defeating its holder in single combat. It sounds chaotic to outsiders. In practice, Manorn Nore is surprisingly stable, run by whoever has most recently proven they're the strongest person in the nation, and by a government built specifically to survive that person changing.
 

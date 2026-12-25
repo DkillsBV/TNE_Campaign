@@ -19,7 +19,7 @@ She uses it on her first turn. The fight is meant to be lost.
 
 ## Why she spares them
 
-She captures the party and lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no use for them. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
+She captures the party and lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
 
 What the party learns: she is far stronger than they are, she knows who they are (the Vaskor power she already carries tells her), and she lets them walk away.
 
@@ -68,7 +68,9 @@ Medium Humanoid (Human), Lawful Evil
 
 ## Notes
 
-- **Her death:** her oath to [[Vaskor, the Stolen Crown]] ends when she dies, and it was the last seal on him. He gets a true physical form. See [[After the seal - Three quests]].
+- **How Maelisse died:** she served [[Vaskor, the Stolen Crown]] and was no longer in control of herself. Part of the Motherhouse saw an Empress who had become weak and wanted a stronger one on the throne, so they poisoned her tea. The people were told that she went to sleep.
+- **Her oath:** when Maelisse died, she swore it to [[Vaskor, the Stolen Crown]] herself. She wanted power like her mother Maelisse had, and she thought she would stay in control. She did not, and she did not see that coming. [[Isaveth Aupeth]] only knows that something was controlling her mother.
+- **Her death:** her oath to [[Vaskor, the Stolen Crown]] ends when she dies, and it was the last seal on him: she broke the seal in Dravethis, took its power and became the seal herself. All his parts then gather at the cave in the [[Frostscale Range]] on [[Navaerith]], where he gets a true physical form. See [[After the seal - Three quests]].
 
 - She starts the second battle at 75 HP and has not healed since the seal fight. Vaskor's power fuels her and leaves her unable to heal, and she is too focused on conquest to rest. Stolen Life and Stolen Pull still work inside a fight.
 - Check against [[Massive damage]]: her level-5 Decree deals 6d10 (average 33). A healthy level-5 character has about 40 HP, so half is about 20, and a failed save will usually knock them out instantly. A successful save (average 16) usually does not. This is intended: if her Decree can cause massive damage, it can.
