@@ -64,6 +64,7 @@ For any moment:
 
 - **Meeting someone:** hand on the chest. "MANAMAJEFF."
 - **Pushing off from the bank:** "Whooooahmabouttamakeanamefamaself OUTTAHERE!"
+- **When somebody doesn't pay:** "Yagivemebupkis! BUPKIS!" Then he takes them across anyway.
 - **When Hild translates:** he nods, very pleased, as if that was exactly what he said.
 
 For the warnings:
@@ -88,6 +89,15 @@ The party is disarmed when they are captured, so put the coin with their gear in
 He always has an old, damp deck of cards on him. During a crossing he deals everyone in without asking. Nobody knows what game it is, and he doesn't explain, because he thinks he just did. He throws his last card on the table with a big flick of the wrist, and he always wins. Hild has never seen him lose either.
 
 If you want a roll, a character can try a DC 15 Wisdom (Insight) check to work out the rules. On a success they understand exactly one rule, and it doesn't help.
+
+## The flag
+
+At the front of the ferry, where other boats have a flag, hangs a tiny pair of underpants covered in silver sequins. In the sun it throws little lights over the whole river, and you see it long before you see the boat.
+
+- He used to be a dancer. He is very proud of it, and tells the story with moves. Nobody follows the story, but everybody understands the moves.
+- Hild, if they ask: "He was very good."
+- If someone borrows it, steals it or gets it as a present, he shouts after them, and this is the second thing he ever says that is almost clear: "AHMAGONNA NEED DAT BACK!"
+- It is worth nothing. Let the party find that out after they have tried to sell it.
 
 ## What he wants from the party
 
