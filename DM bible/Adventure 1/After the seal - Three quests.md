@@ -24,7 +24,7 @@ A muster camp where the army is gathering.
 - **Stealth or disguise:** get in without being noticed.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
 - **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part.
-- **When it leaves:** in six months. It has to come together from all over the empire first.
+- **When it leaves:** in six months. It has to come together from all over the empire first. [[Vashtera Aupeth III]] has no allies, so she has to do it all with her own soldiers. That is why she can't strike while the others are finding each other.
 - **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
 - **Success:** all three answers.
@@ -63,7 +63,7 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
 
-**The purple beam:** until now you could only see the beam from the seal from close by. From the moment they fight [[Vashtera Aupeth III]] here, the entire world can see it.
+**The purple beam:** until now you could only see the beam from the seal from close by. From the moment they fight [[Vashtera Aupeth III]] here, the entire world can see it. It is the same beam from the same place, only much bigger, as if [[Vaskor, the Stolen Crown]] can finally use all his power.
 
 **When Vashtera dies:** her oath to [[Vaskor, the Stolen Crown]] ends the moment she does, and it was the only seal he had left: she took the power of the Dravethis seal and became the seal herself. All his parts then gather at the cave in the [[Frostscale Range]] on [[Navaerith]], far from the battle, and there he gets a true physical form. Play the moment as the real end of the battle: the party wins, and what they won against is no longer holding him back. [[Isaveth Aupeth]], who was bound by her mother's oath, is free of it at the same moment. She takes the throne as queen and turns the empire around (see her page, *What happens to her*).
 

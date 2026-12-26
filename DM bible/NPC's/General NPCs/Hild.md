@@ -71,7 +71,7 @@ If someone laughs *at* him and not with him, she stops the ferry in the middle o
 
 She almost never fights. In both battles of Anvilford she carries people onto the ferry, two at a time, and soldiers from either side who look at her decide to be somewhere else.
 
-**The one exception:** in the first battle of Anvilford she and [[Old Lepont]] unleash their real power for one round. See [[Encounter - Vashtera's finishing blow]].
+**The one exception:** in the first battle of Anvilford she and [[Old Lepont]] unleash their real power for one round, and afterwards they keep the Empire out of the town. See [[Encounter - Vashtera's finishing blow]].
 
 ## Idea: her oath (not final)
 

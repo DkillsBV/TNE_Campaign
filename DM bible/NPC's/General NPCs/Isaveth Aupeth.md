@@ -33,7 +33,7 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 - Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for.
 - Her mother is away more and more, and comes back tired and very sure of herself.
 - Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it. Isaveth does not know the truth (see [[Vashtera Aupeth III]]).
-- A place under the capital where the servants will not go after dark.
+- A place under the capital where the servants will not go after dark. It is where the stolen lives flow from the scar to the seal, and you can hear them there. Isaveth only knows the place, not what it is.
 - Who in the capital is loyal to her, and who is only loyal to the crown.
 
 ## Why she is the third statue
