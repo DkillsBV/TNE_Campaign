@@ -40,6 +40,8 @@ Very fast, all in one breath, with the words stuck together. Play it completely 
 
 **The voice:** Channing Tatum as Gambit in *Deadpool & Wolverine*. Low, smooth and far too confident for a man in a straw hat. He thinks he is the coolest person on the river, and he leans on his pole as if somebody is painting him.
 
+**The mix:** he is part Gambit, part Deadpool. The cards and the swagger come from Gambit. The jokes at the worst possible moment, and acting as if he knows this is a story, come from Deadpool.
+
 1. **One word per speech is clear**, and it is always the most worrying one. Say it slowly and look at one player. Then laugh and go on.
 2. **It is always true.** The party only finds out later.
 3. **If they ask him to repeat it,** say exactly the same thing, but faster.
@@ -139,7 +141,7 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 
 - **One meeting per part of the story**, about 5 to 10 minutes. If he shows up every session, the joke wears out.
 - Write down his clear words. When one comes true, wait and let the players find it themselves.
-- He never solves anything for them. He only warned them.
+- He never solves anything for them. He warns them, and in a bad fight he helps a little.
 - Don't kill him. He is the one the players are happy to see again.
 
 ## When they are about to lose
@@ -148,7 +150,24 @@ When the party is on the brink of losing, he comes. He doesn't save them. He giv
 
 - **When:** fights they can still win, such as the final fight against [[Vashtera Aupeth III]], or a mini boss that got out of hand (a tarrasque, for example). Not the first battle of Anvilford, because they are meant to lose that one.
 - **How often:** once per adventure, or when it really, really matters.
-- **Any other time:** roll 1d100 to see if he shows up.
+
+### When it isn't a big moment
+
+If the party needs him outside of those moments, or he has already shown up and they need him again, roll 1d100 to see if he comes.
+
+- **He heals them a little:** 1d4 each at level 5, for example.
+- **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
+
+**Idea (not final): he does it with his cards.** He flicks a card at every character, and that is the healing. Then he throws one more. Roll 1d4 or pick:
+
+| 1d4 | Card | What it does |
+|---|---|---|
+| 1 | Hearts | One character can stand up without using movement |
+| 2 | Spades | The next attack against one enemy has advantage |
+| 3 | Clubs | One enemy can't take reactions until its next turn |
+| 4 | Diamonds | It explodes in glitter. One enemy has disadvantage on its next attack |
+
+### Another big moment
 
 **Idea (not final):** the first time they see him after [[Isaveth Aupeth]] is taken could be a moment that really matters. One short sentence, no laugh and no waving:
 
