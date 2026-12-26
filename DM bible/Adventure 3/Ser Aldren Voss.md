@@ -46,6 +46,13 @@ Tall, grey at the temples, a calm and tired face. Heavy dark-blue plate with pal
 
 He speaks softly, asks people their names and remembers them. He never boasts. He gets angry about one thing only: someone telling him the gods had a reason.
 
+## How to voice him
+
+- **Voice:** soft, warm and tired, like a good doctor with bad news. No villain voice, he means everything he says.
+- **Speed:** calm. He asks a name, repeats it once and uses it for the rest of the fight. Only when somebody says the gods had a reason does it get quicker and harder.
+- **Body:** hands folded, and look at the player and not at the table.
+- **Try it:** "What's your name? ... I'll remember it. Somebody should."
+
 ## Stat block
 
 **Ser Aldren Voss, the Thirteenth Oath**

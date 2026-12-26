@@ -24,6 +24,13 @@ He wears dented dark steel plate that has been mended with mismatched rivets, ov
 
 Short, flat sentences. He trusts people who show him something and not people who promise something. He has stopped being surprised by Am Aupeth and is not hopeful either. He speaks of the Motherhouse's soldiers as drilled and brave and wrong.
 
+## How to voice him
+
+- **Voice:** low, tired and flat. No growling dwarf, he doesn't have the energy for it.
+- **Speed:** short sentences, with a full stop after every one.
+- **Body:** back straight, two fingers of your left hand stiff, and don't blink.
+- **Try it:** "I can't order you. So I'm asking. It's a favour. It's a bad one."
+
 ## What he wants from the party
 
 - Information on what they have seen and heard. He needs anyone who has been inside the border.

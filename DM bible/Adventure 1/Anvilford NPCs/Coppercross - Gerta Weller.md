@@ -8,6 +8,13 @@ A human woman in her forties who has had the same stall for twenty years. She re
 
 Calm and practical. She calls everyone 'love'.
 
+## How to voice her
+
+- **Voice:** warm and a bit low, like an aunt who has seen it all.
+- **Speed:** calm and even. She doesn't rush for anybody.
+- **Body:** keep folding cloth with your hands while you talk.
+- **Try it:** "Twenty years I've stood here, love. I'm not packing up for a rumour."
+
 ## What they want from the party
 
 Help getting a payment out of a soldier who took cloth and never came back.

@@ -13,6 +13,13 @@ A human woman of about 23, old enough to lead the empire if she had to. She is t
 
 Quiet, exact and very correct. She weighs every word because she has been taught that every word will be repeated. She says "the Empress" about her own mother in front of others and "Mother" only when she thinks nobody important is listening. She is never afraid of anyone, and not of [[Vaskor, the Stolen Crown]] either. When she disagrees she says so politely, and then waits.
 
+## How to voice her
+
+- **Voice:** soft, clear and correct. Use your own voice, just neater.
+- **Speed:** careful, with a small pause before every answer. She disagrees politely, and then she simply waits.
+- **Body:** sit very straight, hands in your lap or around a cup of tea.
+- **Try it:** "The Empress believes that is necessary. ... I do not. More tea?"
+
 ## What she wants
 
 To become a just queen, not an Empress. She wants to end the killing, protect everyone inside the empire's borders, and rule in a way that doesn't need Vaskor. She would do anything in her power to save them, but she is bound.
@@ -37,11 +44,10 @@ The statue in room 7 shows her as she is now, calm and with her eyes open. It is
 
 She lives. She does not become Vaskor's avatar.
 
-1. **The attempt on her life.** The party talks with her, and a member of the Motherguard tries to kill her in the middle of it. This is a normal fight that the party can win, and a character who is paying attention can notice a sign beforehand. If the party fails, she is badly hurt but survives. Who sent the guard is not decided. It was not [[Vashtera Aupeth III]], because Isaveth is her only heir.
-2. **Her mother dies.** The oath ends, Isaveth is free, and she takes the throne (see [[After the seal - Three quests]]).
-3. **She turns it around.** She rules as queen, not as Empress. The killing stops, the blood records are burned, and everyone inside the borders is a citizen again.
-4. **Vaskor's offer.** He offers her everything, where the party can hear it. For a moment they don't know what she will say. She says no.
-5. **An ally with a problem.** In adventure 2 Am Aupeth is on the party's side, but part of the Motherhouse still believes her mother was right, so she has enemies in her own house.
+1. **Her mother dies.** The oath ends, Isaveth is free, and she takes the throne (see [[After the seal - Three quests]]).
+2. **She turns it around.** She rules as queen, not as Empress. The killing stops, the blood records are burned, and everyone inside the borders is a citizen again.
+3. **Vaskor's offer.** He offers her everything, where the party can hear it. For a moment they don't know what she will say. She says no.
+4. **An ally with a problem.** In adventure 2 Am Aupeth is on the party's side, but part of the Motherhouse still believes her mother was right, so she has enemies in her own house.
 
 ## Idea: Vaskor takes her (not final)
 

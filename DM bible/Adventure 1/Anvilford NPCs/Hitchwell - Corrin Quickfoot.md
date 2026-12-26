@@ -8,6 +8,13 @@ A male halfling who knows everyone and owes about half of them. He arranges thin
 
 Cheerful, never gives a straight price the first time.
 
+## How to voice him
+
+- **Voice:** friendly and smooth, with a smile you can hear.
+- **Speed:** quick and easy, until somebody says a price. Then a long pause.
+- **Body:** rub your hands together and never look at the thing you're selling.
+- **Try it:** "For you? Ten gold. ... For your friend there, eight. I like his face."
+
 ## What they want from the party
 
 A discreet errand: recover a crate that went missing between the north road and the Hitching Well.

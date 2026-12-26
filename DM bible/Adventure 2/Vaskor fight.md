@@ -4,11 +4,20 @@ Party: 5 players, around level 10 (give or take). Built as a solo boss, roughly 
 
 ## The setup
 
-He is not free. The party fights a **fragment of him** pushing through the weakening Dravethis seal, inside a ring of runes at the scar in [[Empire of Am Aupeth]]. This keeps him dangerous and beatable without killing a being the Senate needed five seals to hold. See [[The Price of the First Crown]] for his link to [[Vashtera Aupeth III]].
+The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [[Vashtera Aupeth III]] died there was no seal left, all his parts gathered at the cave in the [[Frostscale Range]], and there he got a true physical form. See [[After the seal - Three quests]] for that moment and [[The Price of the First Crown]] for his link to her.
 
-Two ways to win:
-1. **Re-bind him:** at the end of each round, a character can use an action to make a DC 17 Arcana or Religion check on the seal. Four successes in total bind the fragment again.
-2. **Break the fragment:** reduce him to 0 HP and the fragment collapses. The seal is still weakened afterwards, so this delays the problem and does not solve it.
+**How it ends:** they can't simply kill him. The fight ends when the patron of Kairos merges with him and the two become one again. What happens after that is not decided yet.
+
+**Old Lepont:** he and [[Hild]] are there for the merge, at the edge of it. He finally understands who he has been dealing an extra card to all this time. See [[Old Lepont]], *Why he hates Vaskor*.
+
+**Still to rework:** the stat block below was written for a fragment of him behind a seal, not for his real body.
+
+## How to voice him
+
+- **Voice:** low and quiet, nearly a whisper, and very sure. He never asks for anything, he tells you what you are going to do. Keep him smoother than [[Vashtera Aupeth III]]: she is polite, he is close.
+- **Speed:** slow, without any hurry. Leave a silence after every order, as if you're waiting for them to do it.
+- **Body:** sit completely still, and slowly lower your hand when somebody has to kneel.
+- **Try it:** "You're tired of choosing. I know. Give it to me."
 
 ## Stat block
 

@@ -8,6 +8,13 @@ A human farmer in his sixties whose harvest is almost ready. Soldiers keep cutti
 
 Grumbling, stubborn and kinder than he sounds.
 
+## How to voice him
+
+- **Voice:** low and grumbling, with half of it in his beard.
+- **Speed:** slow, with a sigh first. The kind part comes last, and quickly, so nobody notices.
+- **Body:** arms crossed, look at the field and not at them.
+- **Try it:** "Hmpf. You're standing on my barley. ... There's soup, if you're hungry."
+
 ## What they want from the party
 
 Help getting the harvest in, or getting the soldiers off it.

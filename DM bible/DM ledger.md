@@ -1,4 +1,6 @@
 ## Whole campaign
+[[Open threads]]
+[[Voice cheat sheet]]
 [[The Price of the First Crown]]
 [[Vaskor, the Stolen Crown]]
 [[Vashtera Aupeth III]]

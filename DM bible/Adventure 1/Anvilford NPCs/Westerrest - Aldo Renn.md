@@ -8,6 +8,13 @@ An older human man who kept records in the western province. He saw it go from a
 
 Careful and detailed. He still talks like he is reading from a ledger.
 
+## How to voice him
+
+- **Voice:** thin and dry, all on one tone.
+- **Speed:** even, like reading a list. He only stops when it gets too close to him.
+- **Body:** hold a paper that isn't there and follow the lines with your finger.
+- **Try it:** "Item four. Soldiers in the street, forty. Item five. ... My street."
+
 ## What they want from the party
 
 Someone to take his written account to the council in Dunmarch Hold.

@@ -49,7 +49,30 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 1. **Rounds 1 to 2:** the first group closes in. The party kills many quickly and should feel they can win.
 2. **Rounds 3 to 4:** a second group pushes in from the flanks. Press the Line starts to hurt, since the party cannot kill them faster than they arrive. Show the party the Unton line fighting and slowly giving ground.
-3. **Vashtera arrives:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round.
+3. **[[Old Lepont]] and [[Hild]]:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round. They unleash their power for one round, see below.
+4. **Vashtera arrives:** right after that round, whatever the party's HP.
+
+## Old Lepont and Hild unleash their power
+
+The party is surrounded and losing. Then the ferryman nobody understands walks onto the battlefield, with his daughter behind him, and for the first time he isn't laughing. This lasts one round. Don't roll for it, just describe it.
+
+> It starts with one conscript. He goes straight up into the air, screaming, and he doesn't come down where he started. Then ten. Then a hundred. Between the soldiers walks a very old gnome in a straw hat, and with every flick of his wrist another row of the Empire leaves the ground. On the other side, the goliath woman does the same with her bare hands. It is raining soldiers.
+
+- **They throw hundreds of [[Imperial Conscript|Imperial Conscripts]] into the air,** in the party's sector and far beyond it. He does it with a flick of a card, she does it by hand.
+- **He is furious.** He wants [[Vashtera Aupeth III]], because she is opening the last seal (see [[Old Lepont]], *Why he hates Vaskor*), and he shouts it over the whole battlefield.
+
+| What you say | What it actually is |
+|---|---|
+| "Zat WEETCH 'as to suf-FAIR, 'Eeld! She 'as to suf-FAIR!" | That witch has to suffer, Hild! She has to suffer! |
+| "Let me GO, 'Eeld! I am CALM! I am vair-EE CALM!" (he throws forty more) | Let me go, Hild! I am calm! I am very calm! |
+
+- **[[Hild]] tries to hold him back.** She has both arms around him and her heels in the ground, and he simply drags her along, a goliath behind a gnome. She keeps throwing soldiers with her free hand. "Lepont. No. Not us. You know that."
+
+Then it is quiet. For the first time there is nobody left in front of the party. Give the players a moment here and let them believe they have won.
+
+**Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. She doesn't even slow down. She raises one hand, and he falls. This is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Lepont]], *He dies. A lot.*). Only after that does she look at the party.
+
+**Why Hild holds him back:** they are the will of the gods, and this is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
 
 ## Vashtera's entrance
 

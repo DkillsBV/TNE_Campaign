@@ -8,6 +8,13 @@ An elderly male gnome who looks after the records and old banners from the time 
 
 Eager and wandering. Any question can turn into a history lesson, and he is delighted when someone actually listens.
 
+## How to voice him
+
+- **Voice:** light and a little shaky, and it goes up when he gets excited.
+- **Speed:** starts slow and gets faster. He loses his sentence halfway and starts a better one.
+- **Body:** push up glasses that aren't there and point at things nobody else can see.
+- **Try it:** "Now this banner, this one is... oh, no, wait, first you have to know about the roof!"
+
 ## What they want from the party
 
 Help carrying the oldest records and banners somewhere safe, away from the officers' crates.

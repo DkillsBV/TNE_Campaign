@@ -8,6 +8,13 @@ An elderly female dwarf who has sat on the council for longer than most of the o
 
 Formal and precise, with a dry joke when nobody expects one.
 
+## How to voice her
+
+- **Voice:** old, dry and clear. Finish every word, down to the last letter.
+- **Speed:** slow, with every sentence planned. Say the joke in exactly the same tone as the rest.
+- **Body:** chin up, hands folded, and look down your nose at them.
+- **Try it:** "This hall has held kings, treaties and one very good funeral. Now it holds socks."
+
 ## What they want from the party
 
 Someone neutral to take a list of townsfolk complaints about the army to [[Commander Torgrim Ashvein]].

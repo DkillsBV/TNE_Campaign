@@ -29,3 +29,28 @@ The Twin Seats have 18 seats: one man and one woman for each of the 9 races. A r
 | **Lucan Emberly** | Tiefling | M | ❌ No | If Grael loses, tieflings are hunted first. | A safe way out for tiefling families, arranged with Taginumn, before the army leaves. | 17 |
 | **Vyraxa Emberscale** | Dragonborn | F | ❌ No | Her people have only just found a home. | The dragonborn stay to guard Antwin, and their seats are guaranteed even if their numbers drop below 100. | 15 |
 | **Rhazan Duskhorn** | Dragonborn | M | ✅ Yes | | |  |
+
+## How to voice them
+
+Don't do all 18. Pick the 3 or 4 the party really talks to, and give each of them one thing. The rest can nod, mumble or bang on the table.
+
+| Name | Voice and one habit |
+|---|---|
+| **Hrolda Veinwright** | Deep and proud, knocks on the table to agree |
+| **Bram Oskelund** | Slow and careful, counts on his fingers |
+| **Maren Holt** | Clear and quick, already on her feet |
+| **Edric Sallow** | Bored and nasal, one eyebrow up |
+| **Wenna Tinderby** | Fast and worried, wrings her hands |
+| **Orrin Fizzlemark** | Dry and sharp, writes down everything you say |
+| **Kaela Stoneshoulder** | Deep and calm, looks at Vorun before she answers |
+| **Vorun Highmantle** | Very deep, very few words, nods slowly |
+| **Posy Amberfoot** | Soft and motherly, but she doesn't move an inch |
+| **Teo Barleycroft** | Cheerful, talks too loud, laughs first |
+| **Urzha Redtally** | Hard and direct, leans over the table |
+| **Dorrak Pitborn** | Rough and warm, finishes other people's sentences |
+| **Saelith Morrow** | Cool and quiet, answers every question with a question |
+| **Caerun Vell** | Slow and tired, as if he has heard this three times before |
+| **Vesna Cole** | Low and sure, with a small smile |
+| **Lucan Emberly** | Quiet and tense, keeps looking at the door |
+| **Vyraxa Emberscale** | Low, with a rumble in it, protects every word |
+| **Rhazan Duskhorn** | Big and formal, stands up to speak |
