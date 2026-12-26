@@ -9,7 +9,7 @@ That is **their will**. It belongs to all twelve and to the [[CONCORD HALL, Seat
 ### What the tellings agree on
 
 - **It walks among us.** Never as a god. The tellings say you would look straight at it and feel sorry for it.
-- **It speaks to everyone, and no one understands it.** Priests have argued for centuries about what that means. Most say it is a metaphor.
+- **It speaks in a manner no wise man can understand.**
 - **It cannot die.** It can only leave, and it is said to be rather proud of how it leaves.
 - **It laughs.** Every telling has that, on every continent, even the grim ones.
 - **It may not win our battles for us.** It can stand beside us, and no more than that. The twelve agreed on that too.
@@ -20,7 +20,7 @@ The twelve were drawn from the First. The child was not drawn from anything. It 
 
 The gods made everything they love on purpose. This is the only thing their will ever chose for itself.
 
-The child is said to understand every word. When the will is about to forget what it may not do, it is the child who holds its sleeve.
+The tellings never call the child wise. When the will is about to forget what it may not do, it is the child who holds its sleeve.
 
 ### The one sad telling
 
