@@ -165,9 +165,10 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **If they ask how he does it:** "'Ow I do WHAT?" (How I do what?)
 
-**When he dies, [[Hild]] only sighs:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
+**When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** she says it very quietly, so only one player hears it. The rest still thinks he is really dead.
+- **The first death:** she acts as if he is really dead. She takes his hat out of the water, holds it against her chest and says nothing for a long time. Then: "He was in the middle of a story." She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask."
+- **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."
 - **Twice on the same day:** "Lepont. We talked about this."
 - **When he is back:** "You're late."
