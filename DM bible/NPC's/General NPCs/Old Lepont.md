@@ -160,10 +160,13 @@ If the party needs him outside of those moments, or he has already shown up and 
 
 What he does:
 
-- **He heals them a little:** 1d4 each at level 5, for example.
 - **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
+- **He deals real cards at the table.** Put an Uno deck on the table. That is the game nobody in the world can work out.
 
-**Idea (not final): he deals real cards at the table.** Put an Uno deck on the table. That is the game nobody in the world can work out. Each player draws 2 cards, keeps 1 and gives the other one back. They can play it once, at any moment in this fight.
+Each player draws 2 cards and chooses which one is which:
+
+1. **The healing.** That card heals 1d4 (at level 5), whatever is on it.
+2. **The side effect.** That card does what the table says, once, at any moment in this fight.
 
 | Card | What it does |
 |---|---|
@@ -172,12 +175,12 @@ What he does:
 | Green number | Heal 1d4 extra |
 | Yellow number | Add 1d4 to one attack roll, check or saving throw |
 | Skip | One enemy can't take reactions until its next turn |
-| Reverse | An enemy that just hit has to roll that attack again |
+| Reverse | Everyone rolls initiative again, enemies too. The new order starts at the top of the next round |
 | +2 | Add 2d6 damage to one hit |
 | +4 | Add 4d6 damage to one hit |
 | Wild | Use it as any other card, except +4 |
 
-The number on the card doesn't matter, only the color. Whoever is down to one card and forgets to shout "UNO!" loses that card to him.
+The number on the card doesn't matter, only the color. Whoever has used one card, has one left and forgets to shout "UNO!" loses that last card to him.
 
 ### Another big moment
 
@@ -190,7 +193,6 @@ Then he picks up his pole, and the next sentence is a mess again.
 ## Not decided
 
 - How he gets from one river to the next.
-- Whether the cards are an Uno deck or a normal deck.
 
 ## Stats
 
