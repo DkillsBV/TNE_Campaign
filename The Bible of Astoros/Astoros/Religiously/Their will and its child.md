@@ -1,31 +1,18 @@
-**Type:** A legend, told on every continent; not one of the twelve  
+**Type:** An old story, told on every continent  
 **Symbol:** An open hand, and a smaller hand inside it  
-**Colors:** None agreed upon  
-**Clergy:** None. Nobody has ever built it a temple, and the story says it would find that very funny  
-When [[The First]] divided itself, each of the twelve was given a domain and a will to tend it. But twelve wills that sit in one room for long enough begin to agree on a few things: that mortals are worth the trouble, that a choice must stay a choice, that somebody ought to go down there and look. The legend says those few things they agreed on got up from the table one day, and left.
 
-That is **their will**. It belongs to all twelve and to the [[CONCORD HALL, Seat of the Senate]] itself, and it has no seat, because it has never once sat still.
+There was once a man who only ever wanted power.
 
-### What the tellings agree on
+He asked for it in every temple, at every altar, to each of the twelve in turn. He did not ask for gold, or for love, or for a long life. The priests laughed at him. Kings sent him away. He kept asking.
 
-- **It walks among us.** Never as a god. The tellings say you would look straight at it and feel sorry for it.
-- **It speaks in a manner no wise man can understand.**
-- **It cannot die.** It can only leave, and it is said to be rather proud of how it leaves.
-- **It laughs.** Every telling has that, on every continent, even the grim ones.
-- **It may not win our battles for us.** It can stand beside us, and no more than that. The twelve agreed on that too.
+Now the twelve were looking for somebody to carry their will into the world, and they could not agree on who. The wise would question it. The good would break under it. The brave would only use it once. So they sat in the [[CONCORD HALL, Seat of the Senate]] for a very long time, and in the end they chose the man who had never asked for anything else.
 
-### Its child
+They gave him all of it.
 
-The twelve were drawn from the First. The child was not drawn from anything. It was mortal, it was small, and it was on its way to somewhere else. The will began to tell it a story, and the child stayed to hear the end.
+From that day he could do whatever he wanted. And because their will was now his own, he found that he no longer wanted any of the things he had asked for. He stood in front of the throne he had dreamed of, looked at it for a while, and walked out of the door.
 
-The gods made everything they love on purpose. This is the only thing their will ever chose for itself.
+Some say it was the greatest gift the gods ever gave. Some say it was the cruelest joke.
 
-The tellings never call the child wise. When the will is about to forget what it may not do, it is the child who holds its sleeve.
+He walked for years, and he wanted nothing. Then one evening a child on the road asked him where he was going. He opened his mouth to answer, and he did not know. So the child took his hand and said: "Then you can come with me."
 
-### The one sad telling
-
-There is a version that is only told late at night, and usually only half. In that one, the will is not laughing. It says that once, long ago, it came too late. No text says for what, and the Ledger of Ages has a line there that has been left empty on purpose.
-
-### What people do with it
-
-In some villages, people still cut a notch in a stick when a stranger leaves without saying goodbye. If you ask them what they are counting, they don't know. Their grandparents did it too.
+It was the first thing he had wanted since.
