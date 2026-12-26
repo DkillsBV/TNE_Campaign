@@ -1,4 +1,5 @@
 ## Whole campaign
+[[Open threads]]
 [[The Price of the First Crown]]
 [[Vaskor, the Stolen Crown]]
 [[Vashtera Aupeth III]]
