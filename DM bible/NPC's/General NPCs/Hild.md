@@ -18,6 +18,19 @@ Tall and broad, with stone-grey skin and darker markings that run over her arms 
 
 Short, dry and calm. She never raises her voice and never jokes on purpose. Count to three in your head before every answer.
 
+**With [[Old Lepont]] she speaks fluent French.** Perfect, fast and without any accent, and just as dry. In the story nobody else knows that language. With everybody else she speaks normally.
+
+| When | What she says to him | What it means |
+|---|---|---|
+| He talks too fast | "Doucement. Ils ne te comprennent pas." | Slowly. They don't understand you. (He: "Mais SI!") |
+| He is about to trip | "Lepont. La corde." | Lepont. The rope. |
+| He tells the story of his dancing again | "Non. Assieds-toi." | No. Sit down. |
+| He wins at cards again | "Tu triches." | You're cheating. |
+| He dies again | "Lepont. Pas encore. C'est la cinquième fois ce mois-ci." | Lepont. Not again. It's the fifth time this month. |
+| He dies in a really stupid way | "Celle-là ne compte pas." | That one doesn't count. |
+| He dies twice on the same day | "Lepont. On en a déjà parlé." | Lepont. We talked about this. |
+| He is back | "Tu es en retard." | You're late. |
+
 ## How she translates
 
 She never lies, but she only passes on what she thinks matters. The longer he talks, the shorter she gets.
