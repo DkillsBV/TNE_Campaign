@@ -10,7 +10,7 @@ He has told everyone his real name. Nobody caught it. People call him Old Lepont
 
 ## What he really is
 
-The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person.
+The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
 ## His name
 
@@ -149,7 +149,7 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 When the party is on the brink of losing, he comes. He doesn't fight and he doesn't save them. He gives them three things, and they still have to win it themselves:
 
 1. **Heroic Inspiration** for every character.
-2. **Healing:** 1d4 each (at level 5), or a Potion of Healing each (2d4 + 2) if it looks really bad. In the story he flicks a card at them for the 1d4. The potions come out of one of his far too many pockets.
+2. **Healing:** 1d4 each (at level 5), or a Potion of Healing each (2d4 + 2) if it looks really bad. Both come from his cards. For the 1d4 he flicks a card at them. For a potion he holds up a card with a bottle on it, reaches into the picture and pulls the bottle out. He doesn't explain it, and he doesn't see what is strange about it.
 3. **A tip for the fight.** One thing about the enemy that is true and that they can use straight away.
 
 ### When he comes
