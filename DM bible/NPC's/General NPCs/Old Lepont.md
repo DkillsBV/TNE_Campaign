@@ -182,7 +182,7 @@ Then she takes his hat out of the water, holds it against her chest and says not
 - **Twice on the same day:** "Lepont. We talked about this."
 - **When he is back:** "You're late."
 
-**The rehearsal:** after his second death, when the party already knows, they can walk in on the two of them practising.
+**His feedback:** once the party knows he can return, he points it out to her, right in front of them.
 
 > **He:** "Zees time, more TEARS, 'Eeld. Last time, eet was... 'ow yoo say... DRY." (This time, more tears, Hild. Last time, it was... how you say... dry.)
 >
