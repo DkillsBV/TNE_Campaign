@@ -2,17 +2,18 @@ ONLY FOR THE DM · Party level 4 · 5 players · After [[The Seal Dungeon]]
 
 ## How it works
 
-The party lands in [[Cangansov]], north of [[Empire of Am Aupeth]], and gets a long rest. [[Vashtera Aupeth III]] is in the capital, but they don't know that. There are three separate quests. Quests 1 and 2 can be done in either order, quest 3 comes last. After that, the **second battle of Anvilford** begins.
+The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] tries to win them over. They get a long rest there, as her guests who can't leave. There are three separate quests, in this order: get out, spy on the army, warn the others. After that, the **second battle of Anvilford** begins.
 
-## 1. Find out where she is and what she is doing
+## 1. Get out of the capital
 
-A town in southern [[Cangansov]] that Am Aupeth has taken, run by a Handmaiden-Governor. Halfling and gnome clerks handle the paperwork there.
+Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side.
 
-- **Roleplay:** win the trust of a clerk who has a lot to lose.
-- **Puzzle:** piece together three clues: a supply order, a courier route and a sermon. Together they point to the capital.
-- **Combat (only if they are exposed):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
-- **Success:** they know she is in the capital and that she is preparing her armies.
-- **Failure:** they only learn that she is alive and giving orders.
+- **Roleplay:** her offer. She doesn't need an answer today, and she doesn't believe that anyone says no.
+- **Meet [[Isaveth Aupeth]]:** this is where the party gets to know her and like her, before the tea. She can't act against her mother's word, so she never says that she is helping. She leaves a door unlocked, a key on a table and a map where they will find it.
+- **Combat (only if they are caught):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
+- **The way out** leads north, to [[Cangansov]].
+- **Success:** they are out, they know that she is preparing her armies, and they carry a paper that proves it.
+- **Failure:** they still get out, but without the paper, and the alarm is raised.
 
 ## 2. Gather info about the army
 

@@ -7,7 +7,7 @@ Daughter of [[Vashtera Aupeth III]] and heir to the throne of [[Empire of Am Aup
 
 ## Who she is
 
-A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks. She is her mother's daughter all the same: an iron will with a gentle nature. She is willing to bring peace no matter what and to end the suffering, and that is why she stands up to anyone, [[Vaskor, the Stolen Crown]] included.
+A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to swear herself to [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks. She is her mother's daughter all the same: an iron will with a gentle nature. She is willing to bring peace no matter what and to end the suffering, and that is why she stands up to anyone, [[Vaskor, the Stolen Crown]] included.
 
 ## How she talks
 
@@ -62,7 +62,7 @@ This comes after the party has bonded with her and after she has refused his off
 
 ## Hooks for later
 
-- She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
+- She can help the party in secret, with a message, a key or information about the capital. The party meets her for the first time in the capital, where she quietly helps them get out (see [[After the seal - Three quests]], quest 1).
 - Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.

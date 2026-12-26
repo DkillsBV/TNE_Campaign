@@ -9,7 +9,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 ## Adventure 1
 
 - [ ] **Where the party wakes up** after the first battle of Anvilford. A keep or something like it, the exact place is open.
-- [ ] **Where the party ends up after the seal.** [[After the seal - Three quests]] says [[Cangansov]]. The newer idea is the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] can try to win them over.
+- [x] **Where the party ends up after the seal.** In the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] tries to win them over. Quest 1 is getting out. See [[After the seal - Three quests]].
 
 ## Adventure 2
 

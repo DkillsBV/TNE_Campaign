@@ -68,7 +68,7 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 
 - **Start of the fight:** [[Vashtera Aupeth III]] breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside.
 - **Combat:** the fight happens outside. Use her stat block, but at level 4 leave out Decree of the Motherhouse, and give her only 1 Legendary Action per round and 1 Legendary Resistance.
-- **Half HP (75):** she teleports herself and the party away. She goes to the capital (**the players don't know this**). The party is sent to [[Cangansov]], north of [[Empire of Am Aupeth]].
+- **Half HP (75):** she teleports herself and the party away, to the capital of [[Empire of Am Aupeth]]. There she tries to win them over.
 
 Continue with [[After the seal - Three quests]].
 
