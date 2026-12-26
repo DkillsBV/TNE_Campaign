@@ -84,6 +84,7 @@ Wherever there is water. He is always already there, with the same boat, and he 
 | **First meeting**, before the battle | The river at Westerrest, [[Anvilford — Border Town of Unton\|Anvilford]] | **BRIDGE** | "Keep that coin, you'll need it to pay at the bridge." See *The coin* |
 | Later that same evening | The Dented Anvil | **WALKING** | "When it all goes quiet, don't watch the soldiers, watch the one who is walking." This is how [[Vashtera Aupeth III]] enters |
 | [[After the seal - Three quests]], before quest 3 | A river crossing in [[Cangansov]] | **LETTERS** | "They open all the letters on the road." |
+| Just before the second battle | The river at Westerrest, Anvilford | **FALLS** | "Every time somebody falls near her, she gets better." This is Stolen Life, from [[Vashtera Aupeth III]]'s stat block |
 | After the second battle | On the way to the capital of [[Empire of Am Aupeth]] | **TEA** | "Enjoy the tea while it's warm." Only if you use the snatch on [[Isaveth Aupeth]]'s page |
 | Adventure 2 | A harbour in [[Launavaria]], his tiny ferry between the sea ships | **CAVE** | "He's in the cave, up where the mountains are white." This is [[Vaskor, the Stolen Crown]] in the [[Frostscale Range]] |
 | Adventure 3 | The lake on the north-eastern edge of [[Listeder]] | **PRAYS** | "Watch the one who prays and never says to whom." This is [[Ser Aldren Voss]] |
@@ -104,6 +105,7 @@ Read them as fast as you can, and slow down only for the word in capitals.
 - **BRIDGE:** "Ahnowyoukeepdat, keepdat, donspendit, yagonnaneedit forda... BRIDGE. Heheh! Yagotniceboots!"
 - **WALKING:** "Wenitallgoquiet, donwatchda sojers, nono, youwatchda wun whosa... WALKING. Heh! Whosgotda soup?"
 - **LETTERS:** "Ahtellya deyopenemall, eryoneofem, allda... LETTERS. Heheheh! Mindda step!"
+- **FALLS:** "Erytime sumbody, anybody, rightnexttoher... FALLS. Shegetsbetta! Heheh! Tieyoshoes!"
 - **TEA:** "Datgirl, shesagoodgirl, youdrinkit wileitswarm, da... TEA." This time he doesn't laugh.
 - **CAVE:** "Hesupdere, hesallupdere, wayupinda wite, inda... CAVE. Hah! Coldonda feet!"
 - **PRAYS:** "Goodboy, politeboy, budyouwatchim wenhe... PRAYS. Heheh! Niceday forit!"
@@ -139,40 +141,26 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 
 ## Keeping him fun
 
-- **One meeting per part of the story**, about 5 to 10 minutes. If he shows up every session, the joke wears out.
+- **They meet him regularly, but keep it short.** The meetings in the table take about 5 to 10 minutes. The others can be two minutes: a wave, a card, one clear word and off he goes. That way the joke doesn't wear out.
 - Write down his clear words. When one comes true, wait and let the players find it themselves.
-- He never solves anything for them. He warns them, and in a bad fight he gives them a little help and a tip.
+- He never solves anything for them. He gives them a little help and a tip before the fight, and the rest is up to them.
 - Don't kill him. He is the one the players are happy to see again.
 
-## When they are about to lose
+## What he gives them
 
-When the party is on the brink of losing, he comes. He doesn't fight and he doesn't save them. He gives them three things, and they still have to win it themselves:
+The party meets him and [[Hild]] regularly, on the road and wherever there is water. He doesn't turn up in the middle of a fight. When they meet, he helps them get ready for what is coming:
 
 1. **Heroic Inspiration** for every character.
-2. **Healing:** 1d4 each (at level 5), or a Potion of Healing each (2d4 + 2) if it looks really bad. Both come from his cards. For the 1d4 he flicks a card at them. For a potion he holds up a card with a bottle on it, reaches into the picture and pulls the bottle out. He doesn't explain it, and he doesn't see what is strange about it.
-3. **A tip for the fight.** One thing about the enemy that is true and that they can use straight away.
+2. **Healing:** 1d4 each (at level 5), or a Potion of Healing each (2d4 + 2) before a big fight. Both come from his cards. For the 1d4 he flicks a card at them. For a potion he holds up a card with a bottle on it, reaches into the picture and pulls the bottle out. He doesn't explain it, and he doesn't see what is strange about it. Hild: "He says drink it."
+3. **A tip for the next fight.** That is his one clear word. It is always true.
 
-### When he comes
+He never says what they should do with the tip, and the party still has to win the fight itself.
 
-- **The big moments:** once per adventure, or when it really, really matters. Only in fights they can still win, such as the final fight against [[Vashtera Aupeth III]], or a mini boss that got out of hand (a tarrasque, for example). Not the first battle of Anvilford, because they are meant to lose that one.
-- **Any other time they need him:** roll 1d100. He comes on 80 or higher. Once he has been summoned in that adventure, it is 95 or higher, or even only on a 100.
+**Finding a tip:** look in the enemy's stat block for what it is weak to, what makes it stronger or what it is about to do, and pick one word for it.
 
-### How he gives the tip
+## Idea: the one time they understand him (not final)
 
-- **In a big moment** it is part of a short pep talk, and they understand every word.
-- **On the 1d100** he talks like he always does: fast, a mess, and one clear word. That word is the tip.
-
-Take the tip from the enemy's stat block: what it is weak to, what makes it stronger, or what it is about to do. Say what is going on, never what they should do about it.
-
-| Fight | The clear word | What he says in a big moment |
-|---|---|---|
-| [[Vashtera Aupeth III]], the final fight | **FALLS** | "Every time somebody falls near her, she gets better. So nobody falls near her, yeah?" This is her Stolen Life |
-| An enemy that is far too strong | **DOOR** | "Who says you gotta kill it? I came in through a door. Still open, by the way." |
-| Anything else | A word from the stat block | Look for a vulnerability, an aura, a recharge or a concentration spell |
-
-### Another big moment
-
-**Idea (not final):** the first time they see him after [[Isaveth Aupeth]] is taken could be a moment that really matters. One short sentence, no laugh and no waving:
+The first time they see him after [[Isaveth Aupeth]] is taken, he says one short sentence slowly, and every word is clear. No laugh and no waving:
 
 > "I am sorry about your friend."
 

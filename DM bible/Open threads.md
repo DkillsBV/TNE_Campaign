@@ -28,10 +28,9 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 ## Characters
 
 - [x] **What [[Old Lepont]] really is.** The answer is on his page.
-- [x] **The one time they understand him.** It is the pep talk when they are about to lose. See his page.
+- [ ] **The one time they understand him.** The idea is after [[Isaveth Aupeth]] is taken, but it is not final.
 - [ ] **How Old Lepont gets from one river to the next.**
-- [x] **Old Lepont's 1d100.** 80 or higher, and 95 or even 100 once he has been summoned in that adventure.
-- [x] **How Old Lepont helps in a fight.** Heroic Inspiration, a little healing and a tip. See his page.
+- [x] **How Old Lepont helps the party.** They meet him regularly, and he gives them Heroic Inspiration, a little healing and a tip before the fight. See his page.
 - [ ] **[[Hild]].** Why she is on a ferry when she swore the Long Oath.
 - [ ] **A Magneto-like character.** Wanted for the world, not written yet.
 - [ ] **Backstory hooks saved for later adventures:** Falomir and Teren, and Miro's Grask and Korr.
