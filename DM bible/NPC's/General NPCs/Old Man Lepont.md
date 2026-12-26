@@ -57,6 +57,7 @@ His full name is **Jean-François Lepont**, Jeff for short. Your players will he
 - In Anvilford they think it is a greeting, and some people politely say it back.
 - [[Dunmarch Hold - Nim Fennwhistle|Nim Fennwhistle]] is sure that Manamajeff is the town he comes from, and has been looking for it on old maps for a month.
 - If a character calls him Jeff, he goes completely quiet, takes off his hat and hugs them. After that, that character crosses for free, forever.
+- [[Hild]] calls him Jean-François, but she swallows half of it. All anybody hears is "Zhfraswah", and it could just as well be a sneeze.
 
 ## Hild
 
@@ -212,7 +213,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **If they ask how he does it:** "'Ow I do WHAT?" (How I do what?)
 
-**When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
+**When he dies, [[Hild]] only sighs** (from the second time on)**:** "Zhfraswah, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
 - **The first death:** it is all an act, and he asked her to do it. They both know they can't die, and he is simply a joker. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
@@ -226,7 +227,7 @@ Then she picks up his hat, holds it against her chest and says nothing for a lon
 
 - **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."
-- **Twice on the same day:** "Lepont. We talked about this."
+- **Twice on the same day:** "Zhfraswah. We talked about this."
 - **When he is back:** "You're late."
 
 **His feedback:** once the party knows he can return, he points it out to her, right in front of them.

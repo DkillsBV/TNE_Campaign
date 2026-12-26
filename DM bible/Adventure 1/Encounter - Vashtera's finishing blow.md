@@ -66,7 +66,7 @@ The party is surrounded and losing. Then the ferryman nobody understands walks o
 | "Zat WEETCH 'as to suf-FAIR, 'Eeld! She 'as to suf-FAIR!" | That witch has to suffer, Hild! She has to suffer! |
 | "Let me GO, 'Eeld! I am CALM! I am vair-EE CALM!" (he throws forty more) | Let me go, Hild! I am calm! I am very calm! |
 
-- **[[Hild]] tries to hold him back.** She has both arms around him and her heels in the ground, and he simply drags her along, a goliath behind a gnome. She keeps throwing soldiers with her free hand. "Lepont. No. Not us. You know that."
+- **[[Hild]] tries to hold him back.** She has both arms around him and her heels in the ground, and he simply drags her along, a goliath behind a gnome. She keeps throwing soldiers with her free hand. "Zhfraswah. No. Not us. You know that."
 
 **Everyone is shocked.** The fighting stops on both sides. Unton's veterans stand there with their mouths open, the soldiers of the Empire look up instead of ahead, and even [[Vashtera Aupeth III]] is shocked. It is the only time in this battle that her face shows anything.
 

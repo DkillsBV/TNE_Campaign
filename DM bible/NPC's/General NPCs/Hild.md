@@ -10,7 +10,7 @@ She has forgiven him. She has never told him that, because then he might finish 
 
 A tiny old gnome with a goliath daughter who is three times his size: he sees nothing strange about it. If somebody asks, he says very proudly: "She 'as my EYES." (She has my eyes.) Everybody laughs. It is true. Hild says nothing.
 
-She calls him Lepont in front of other people, so the party can take her for just his deckhand until he dies for the first time.
+She calls him by his first name, Jean-François, but nobody ever hears it properly. She swallows half of it, so it comes out as one quick **"Zhfraswah"**. If somebody asks what she just said: "His name." She doesn't say it again. She never calls him Dad in front of other people, so the party can take her for just his deckhand until he dies for the first time.
 
 ## What she looks like
 
@@ -31,7 +31,7 @@ Short, dry and calm. She never raises her voice and never jokes on purpose. Coun
 - **Voice:** your own voice, a bit lower, clean and clear. No accent and no roughness. Don't go high to sound like a woman.
 - **Speed:** slow. [[Old Man Lepont]] says twenty words in one breath, she says three and stops. Wait a second first and look at the player: that pause is half of her voice.
 - **Body:** sit up straight, keep still and don't smile.
-- **Try it:** completely flat, like a shopping list: "Huh." / "Lepont, not again. It's the fifth time this month." / "You didn't ask."
+- **Try it:** completely flat, like a shopping list: "Huh." / "Zhfraswah, not again. It's the fifth time this month." / "You didn't ask."
 - **The French, at his first death:** break all of the above. Softer, faster, and let your voice shake a little on "Papa ? Papa, non." When it's over, go straight back to flat.
 
 ## How she translates
