@@ -58,6 +58,8 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 The party is surrounded and losing. Then the ferryman nobody understands walks onto the battlefield, with his daughter behind him, and for the first time he isn't laughing. This lasts one round. Don't roll for it, just describe it.
 
+**Why they fight at all:** soldiers of the Empire attacked them in the town, while they were getting people out with the ferry. So they defend themselves, all the way to the battlefield.
+
 > It starts with one conscript. He goes straight up into the air, screaming, and he doesn't come down where he started. Then ten. Then a hundred. Between the soldiers walks a very old gnome in a straw hat, and with every flick of his wrist another row of the Empire leaves the ground. On the other side, the goliath woman does the same with her bare hands. It is raining soldiers.
 
 - **They throw hundreds of [[Imperial Conscript|Imperial Conscripts]] into the air,** in the party's sector and far beyond it. He does it with a flick of a card, she does it by hand.
@@ -76,7 +78,7 @@ Then it is quiet. For the first time there is nobody left in front of the party.
 
 **Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. By then she has her face under control again, and she doesn't even slow down. She raises one hand, and he falls. The death is an act: he and Hild both know they can't die, and he is a joker who loves a good exit. The party doesn't know that. For them this is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Man Lepont]], *He dies. A lot.*). Then Hild, who is very, very strong, picks up his body and carries it away. Only after that does Vashtera look at the party.
 
-**Why Hild holds him back:** they are the will of the gods, and their rule is not to intervene. This is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
+**Why Hild holds him back:** they are the will of the gods, and their rule is not to intervene. Defending themselves against the soldiers who attacked them is allowed. Going after [[Vashtera Aupeth III]] is not: this is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
 
 ## Vashtera's entrance
 
