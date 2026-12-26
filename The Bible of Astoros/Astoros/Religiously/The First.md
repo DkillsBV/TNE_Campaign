@@ -20,3 +20,5 @@ The First noticed its own failure and chose not to keep trying harder alone. Ins
 What remained of the First became the **[[CONCORD HALL, Seat of the Senate]]**
 
 — a real, physical place where the twelve still meet as equals, belonging to no single seat. This isn't disputed theology; it happened, and the twelve themselves don't deny it. What's lost is only its _location_. No surviving map marks it, no pilgrim route leads there, and the twelve arrive at each equinox without ever describing the way. Whether it was hidden on purpose, buried by time, or simply never needed a fixed address once the First stopped being a single traveling thing, no one now living — mortal or god — can say for certain. What's certain is that it's out there somewhere, and that no mortal power has ever found it to hold leverage over all twelve at once.
+
+Some tellings say that something else got up from that table as well: [[Their will and its child]].

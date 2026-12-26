@@ -12,6 +12,8 @@ He has told everyone his real name. Nobody caught it. People call him Old Lepont
 
 The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
+The players can read an old legend about him and [[Hild]] in the Bible, without their names: [[Their will and its child]].
+
 ## Why he hates Vaskor
 
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself, he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
