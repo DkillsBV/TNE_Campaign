@@ -290,6 +290,7 @@ When the party needs it, he gives them a pep talk: after a lost battle, before a
 | **Somebody wants revenge** | "Yoo are ahn-GREE, and yoo are RIGHT. But ahn-gree, zat eez ze fie-YAIR. Yoo cook weez eet. Yoo do not SLEEP een eet." | You are angry, and you are right. But angry, that is the fire. You cook with it. You do not sleep in it. |
 | **Somebody is ashamed of what they did** | "Yoo do a bad sing. So now yoo do a GOOD sing. And zen an-ohz-ZAIR. One day yoo loose ze COUNT." | You do a bad thing. So now you do a good thing. And then another. One day you lose the count. |
 | **The night before the big day** | "Eat sum-SEENG. Sleep a leetle. And tek off ze BOOTS, mon ah-MEE. No-boh-DEE want to die weez zat SMELL." | Eat something. Sleep a little. And take off the boots, my friend. Nobody want to die with that smell. |
+| **Somebody mentions that [[Grael]] gave land away for free** (he goes quiet after this, and Hild only says "I know.") | "Zey gave eet BACK? ... 'Eeld. Zey gave eet BACK." | They gave it back? ... Hild. They gave it back. |
 | **They ask how old he is** | "'Ow OLD? When I was yong, ze ree-VAIR, she was a PUD-DELL." | How old? When I was young, the river, she was a puddle. |
 | **They ask who he really is** | "Me? I am evree-boh-DEE. A leetle beet. But most-LEE ze moos-TASH." | Me? I am everybody. A little bit. But mostly the moustache. |
 | **He says goodbye** | "I do not say good-BYE. Good-bye eez foor pee-pol 'oo pay ATT-ENTION." | I do not say goodbye. Goodbye is for people who pay attention. |
