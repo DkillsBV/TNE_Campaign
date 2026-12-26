@@ -49,7 +49,26 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 1. **Rounds 1 to 2:** the first group closes in. The party kills many quickly and should feel they can win.
 2. **Rounds 3 to 4:** a second group pushes in from the flanks. Press the Line starts to hurt, since the party cannot kill them faster than they arrive. Show the party the Unton line fighting and slowly giving ground.
-3. **Vashtera arrives:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round.
+3. **[[Old Lepont]] and [[Hild]]:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round. They unleash their power for one round, see below.
+4. **Vashtera arrives:** right after that round, whatever the party's HP.
+
+## Old Lepont and Hild unleash their power
+
+The party is surrounded and losing. Then the ferryman nobody understands walks onto the battlefield, with his daughter behind him. This lasts one round. Don't roll for it, just describe it. It clears the whole sector around the party.
+
+> The fighting around you slows down. Somebody is humming. Between the soldiers walks a very old gnome in a straw hat, shuffling a deck of cards. He looks at you, winks, and throws the whole deck into the air. It doesn't come down.
+
+- **The cards** hang above the field and start to glow. One turns over, and a whole charge runs back the way it came (Reverse). One turns over, and thirty soldiers just stop and stand there (Skip). One turns over, and the ground throws four shieldbearers over the wall (+4).
+- **Hild** puts down her rope, picks up a supply wagon and walks through the shield wall with it. She isn't in a hurry.
+- **What he shouts:** "Evree-boh-DEE... OUT of ze POOL!" (Everybody, out of the pool!)
+
+Then it is quiet. For the first time there is nobody left in front of the party. Give the players a moment here and let them believe they have won.
+
+**Then the line parts.** He sees her first. He puts his hat straight, steps between her and the party and says, very calmly: "Zees wun, she eez not for me. She eez foor YOO." (This one, she is not for me. She is for you.)
+
+She doesn't even slow down. She raises one hand, and he falls. This is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Lepont]], *He dies. A lot.*). Only after that does she look at the party.
+
+**Why he doesn't stop her:** he could. But he is the will of the gods, and this is not a fight that the gods may win for them. He never tells them that.
 
 ## Vashtera's entrance
 

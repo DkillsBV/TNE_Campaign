@@ -141,13 +141,15 @@ Nothing. One coin each for the crossing, and somebody to talk to. If they sit do
 
 ## During the battles
 
-He doesn't fight. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
+He almost never fights. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
+
+**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round.
 
 ## He dies. A lot.
 
 Like Loki, he dies dozens of times during the campaign, and he always comes back. The next time they meet him he is simply there, with the same boat, the same hat and no explanation. He knows very well that he can't die. He just loves a good exit.
 
-- **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river.
+- **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river. This is the first battle of Anvilford.
 - **After that, it gets sillier every time.** By the fifth death nobody should even stand up.
 - **It never helps the party.** He doesn't die to win a fight or to save somebody.
 - **Only he and [[Hild]] come back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
@@ -155,7 +157,8 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 | How he dies | His last words | What it actually is | When he is back |
 |---|---|---|---|
-| A huge wave takes him, standing on the bow (the first one, play it straight) | "Tell zem... I was BEAU-tee-fool." | Tell them... I was beautiful. | "Ze wat-TAIR was wet." (The water was wet.) |
+| **The first one:** [[Vashtera Aupeth III]] strikes him down in the first battle of Anvilford. Play it straight | "Tell zem... I was BEAU-tee-fool." | Tell them... I was beautiful. | "She did not even LOOK at me!" (He is offended.) |
+| A huge wave takes him, standing on the bow | "Eet eez only a leetle WAT-" | It is only a little wat- | "Ze wat-TAIR was wet." (The water was wet.) |
 | A catapult stone, in the middle of a sentence | "And ZAT eez why yoo nev-AIR..." | And that is why you never... | "...weez a GOAT." He finishes the sentence. (...with a goat.) |
 | He tastes a mushroom to see if it is safe | "Eet eez SAFE!" | It is safe! | "Eet was not safe." |
 | A dragon swallows him, hat first | "'Ee 'as bad TEES!" | He has bad teeth! | "I told 'eem. 'Ee was vair-EE em-bah-RASSED." (I told him. He was very embarrassed.) |
@@ -167,7 +170,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** it is all an act, and he asked her to do it. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops the rope, falls on her knees at the edge of the boat and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
+- **The first death:** it is all an act, and he asked her to do it. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
 | What you say | How it sounds | What it means |
 |---|---|---|
@@ -175,7 +178,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 | "Tu n'avais pas fini ton histoire." | Tuu na-VEH pah fee-NEE toh nees-TWAHR. | You hadn't finished your story. |
 | "Reviens. S'il te plaît, reviens." | Ruh-VYEH. Seel tuh PLEH, ruh-VYEH. | Come back. Please, come back. |
 
-Then she takes his hat out of the water, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
+Then she picks up his hat, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
 
 - **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."
