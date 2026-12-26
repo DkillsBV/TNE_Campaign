@@ -4,7 +4,7 @@ ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, le
 
 ## How it works
 
-The entrance is the cave on the small island in the lake on the border between [[Empire of Am Aupeth]] and [[Cangansov]], north-west of the capital. A beam of purple light rises from it, and that is what draws the party there. The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through rooms 1 to 10 and reach **level 4** just before the fight at the seal. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
+The entrance is the cave on the small island in the lake on the border between [[Empire of Am Aupeth]] and [[Cangansov]], north-west of the capital. A beam of purple light rises from it, and that is what draws the party there. For now you can only see it from close by. That changes in the second battle of Anvilford (see [[After the seal - Three quests]]). The soldiers inside row back and forth, so there is a boat on the shore. The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through rooms 1 to 10 and reach **level 4** just before the fight at the seal. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
 
 ## 1. The Gate (puzzle + combat)
 
@@ -14,7 +14,7 @@ The entrance is the cave on the small island in the lake on the border between [
 ## 2. The Stripped Barracks (combat)
 
 - **Combat:** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 6 [[Imperial Conscript]].
-- **Find:** their gear (with [[Old Lepont]]'s coin, if they had it), or new weapons. Letters home that just stop.
+- **Find:** their gear, which was brought here so they would be weak (with [[Old Lepont]]'s coin, if they had it), or new weapons. Letters home that just stop.
 
 ## 3. The Set Table (story)
 
