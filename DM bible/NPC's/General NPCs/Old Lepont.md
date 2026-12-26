@@ -8,6 +8,10 @@ He doesn't know that. As far as he can tell, he is perfectly clear and people ar
 
 He has told everyone his real name. Nobody caught it. People call him Old Lepont.
 
+## What he really is
+
+The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person.
+
 ## His name
 
 Every single time he meets someone, he puts his hand on his chest and says it with great pride: **"MANAMAJEFF."**
@@ -138,9 +142,14 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 - He never solves anything for them. He only warned them.
 - Don't kill him. He is the one the players are happy to see again.
 
-## Idea: the one time they understand him (not final)
+## When they are about to lose
 
-Once in the whole campaign he says one short sentence slowly, and every word is clear. No laugh, no waving. Use it only once. A good moment is the first time they see him after [[Isaveth Aupeth]] is taken:
+When the party is on the brink of losing, he comes. He doesn't save them. He gives them a pep talk, and this time they understand every word. Then every character gets **Heroic Inspiration**.
+
+- **How often:** once per adventure, or when it really, really matters.
+- **Any other time:** roll 1d100 to see if he shows up.
+
+**Idea (not final):** the first time they see him after [[Isaveth Aupeth]] is taken could be a moment that really matters. One short sentence, no laugh and no waving:
 
 > "I am sorry about your friend."
 
@@ -148,7 +157,8 @@ Then he picks up his pole, and the next sentence is a mess again.
 
 ## Not decided
 
-What he really is, and how he gets from one river to the next.
+- How he gets from one river to the next.
+- What the 1d100 has to land on for him to show up.
 
 ## Stats
 
