@@ -167,24 +167,37 @@ When the party needs it, he gives them a pep talk: after a lost battle, before a
 - **In the story** it is completely serious. He means every word, and the characters feel that.
 - **At the table** it is half serious. The accent is allowed to be funny, so let the players laugh.
 
-**How to say it:** slowly, with small words and wrong grammar. The lines are written the way they sound. "Th" becomes "z" or "s", the "h" disappears, "i" becomes a long "ee", and CAPITALS get the weight, usually on the wrong end of the word. When he can't find a word, he stops, snaps his fingers and uses a worse one.
+**How to say it:** slowly, with small words and wrong grammar. The lines are written the way they sound. "Th" becomes "z" or "s", the "h" disappears, "i" becomes a long "ee", and CAPITALS get the weight, usually on the wrong end of the word. Under each line, in italics, is what he is actually saying. When he can't find a word, he stops, snaps his fingers and uses a worse one.
 
 - **After a lost battle:** "Mon ah-MEE. Yoo fohl, yes? Okay. Evree-boh-DEE, zey fohl. Me, I fohl een ze ree-VAIR... evree DAY! But ze floor, 'ee eez not yoor 'OWSE. So. Yoo get UP."
+  - *My friend. You fall, yes? Okay. Everybody, they fall. Me, I fall in the river every day! But the floor, he is not your house. So. You get up.*
 - **Before a big fight:** "She eez beeg. She eez... 'ow yoo say... not NICE. But she eez ah-LOHN, non? And yoo, yoo 'av foor ee-dee-YOHT. FOOR! I poot all mah mo-NAY on ze ee-dee-YOHT."
+  - *She is big. She is... how you say... not nice. But she is alone, no? And you, you have four idiots. Four! I put all my money on the idiots.*
 - **After [[Isaveth Aupeth]] is taken:** "Ze gairl, she mek yoo ze TEE. Now she eez gone, and ze tee, 'ee eez steel 'OT. So why yoo seet 'EER? Go. Go get 'AIR."
+  - *The girl, she make you the tea. Now she is gone, and the tea, he is still hot. So why you sit here? Go. Go get her.*
 
 ### For any moment
 
 - **Somebody keeps missing:** "Yoo MEES. Yoo mees ah-GEN. Okay! Now yoo know all ze plah-SEZ where 'ee eez NOT."
+  - *You miss. You miss again. Okay! Now you know all the places where he is not.*
 - **Bad dice all night:** "Ze leetle stohn weez ze noom-BAIRS, she duz not like yoo too-DAY. So? Yoo do not mah-REE 'air. Yoo srow 'air ah-GEN."
+  - *The little stone with the numbers, she does not like you today. So? You do not marry her. You throw her again.*
 - **Somebody was down and is up again:** "Yoo were ded a leetle beet, non? And? No-boh-DEE 'as to know. Yoor 'AIR eez steel good."
+  - *You were dead a little bit, no? And? Nobody has to know. Your hair is still good.*
 - **They are afraid:** "Yoo are skaird. GOOD! Ze man 'oo eez not skaird, 'ee eez stoo-PEED, and zen 'ee eez SOOP. Bee skaird. And GO."
+  - *You are scared. Good! The man who is not scared, he is stupid, and then he is soup. Be scared. And go.*
 - **They are fighting with each other:** "Yoo are ahn-GREE weez 'eem. Okay. But 'oo cah-REE yoo when yoo fohl? Me? I am OHLD. Eet eez 'EEM."
+  - *You are angry with him. Okay. But who carry you when you fall? Me? I am old. It is him.*
 - **Their plan went wrong:** "Ze plahn was bad. Vair-EE bad! I LOV eet. Now yoo mek a new wun, and zees time, less fie-YAIR."
+  - *The plan was bad. Very bad! I love it. Now you make a new one, and this time, less fire.*
 - **They lost somebody:** "I 'av no good waird foor zees. No-boh-DEE 'as. So yoo say ze nem, yoo dreenk, and too-moh-ROW yoo wohk foor TOO."
+  - *I have no good word for this. Nobody has. So you say the name, you drink, and tomorrow you walk for two.*
 - **They don't know where to go:** "Yoo look at ze map, yoo look at ze map... ze map duz not WOHK, mon ah-MEE. Peek wun. Eef eet eez rohng, zair eez ohl-WAYZ a boht."
+  - *You look at the map, you look at the map... the map does not walk, my friend. Pick one. If it is wrong, there is always a boat.*
 - **Somebody thinks they aren't good enough:** "Yoo seenk ze beeg 'ee-ROHZ, zey know what zey do? NON! Zey just do eet weez a bet-TAIR 'AT."
+  - *You think the big heroes, they know what they do? No! They just do it with a better hat.*
 - **They won:** "Yoo SEE? I sed eet. I sed eet ze 'ohl time! No-boh-DEE oon-dair-STAHN me, but I SED EET!"
+  - *You see? I said it. I said it the whole time! Nobody understand me, but I said it!*
 
 If somebody asks [[Hild]] what he said: "You heard him."
 
