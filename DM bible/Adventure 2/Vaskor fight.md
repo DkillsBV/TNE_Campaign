@@ -35,7 +35,7 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 Medium Fiend (Demon), Lawful Evil
 
 - **AC** 19 (bone-white plate)
-- **HP** 336 (32d8 + 192)
+- **HP** roll **32d8 + 192**
 - **Speed** 30 ft
 - **Initiative** +12 (22)
 
@@ -52,12 +52,12 @@ Medium Fiend (Demon), Lawful Evil
 - **CR** 16 (15,000 XP) · **Proficiency Bonus** +5
 
 **Traits**
-- **The Five Holes.** Five holes in his crown glow red. Every time he has lost another 60 HP (at 276, 216, 156, 96 and 36), one of them goes dark, and he loses what it gave him. See the table below.
+- **The Five Holes.** Five holes in his crown glow red. Count the damage he has taken. At 60, 120, 180, 240 and 300 damage, one of them goes dark, and he loses what it gave him. See the table below.
 - **Legendary Resistance (3/Day).** If he fails a saving throw, he can choose to succeed instead. *(Memory)*
 - **Bleeding Cloak.** The ground within 10 ft of him is covered in red. It is Difficult Terrain for his enemies, and an enemy that starts its turn there takes **2d6** necrotic damage. *(Essence)*
 - **The Calm Breaks.** Once three lights are dark he stops standing still, and he can use Horns.
 - **His Other Half.** The first time in a round that Kairos damages him, his eyes flicker. He can't take reactions until the start of his next turn. He doesn't know why. It is **Alkeides**.
-- **He Can't Be Killed.** At 0 HP he drops to one knee. He can't do anything, and damage does nothing to him. At the start of his next turn he stands up again with 50 HP and all five lights dark. He keeps doing that until Alkeides merges with him.
+- **He Can't Be Killed.** At 0 HP he drops to one knee. He can't do anything, and damage does nothing to him. At the start of his next turn he stands up again with **10d8 + 5** HP and all five lights dark. He keeps doing that until Alkeides merges with him.
 
 **Actions**
 - **Multiattack.** He makes three attacks, using Closed Fist or Red Rag in any combination.
@@ -102,4 +102,4 @@ If one hit takes him past two of those numbers, two lights go dark.
 - **Dominion:** use it in the first round, so everybody sees what he is. After that only when it recharges. Nobody loses a turn without choosing it.
 - **If the party is low,** spread his three attacks over different characters.
 - **HP:** high for CR 16, on purpose. He loses a power every 60 HP, and he has to survive long enough for the party to see them.
-- **Level 9:** lower him to 285 HP and put a light out every 50 HP. **Level 11 or 12:** raise him to 390 HP and put one out every 70 HP.
+- **Level 9:** roll 27d8 + 162 for his HP and put a light out every 50 damage. **Level 11 or 12:** roll 37d8 + 222 and put one out every 70 damage.
