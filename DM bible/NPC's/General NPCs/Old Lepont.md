@@ -175,7 +175,7 @@ Only the players get cards, never the enemies. Each player draws 2. Whoever has 
 | Green number | Heal 1d4 extra |
 | Yellow number | Add 1d4 to one attack roll, check or saving throw |
 | Skip | One enemy can't take reactions until its next turn |
-| Reverse | The players roll initiative again, the enemies keep theirs. The new order starts at the top of the next round |
+| Reverse | The players roll initiative again and each keeps the higher of their two rolls. The enemies keep theirs. The new order starts at the top of the next round |
 | +2 | Add 2d6 damage to one hit |
 | +4 | Add 4d6 damage to one hit |
 | Wild | Use it as any other card, except +4 |
