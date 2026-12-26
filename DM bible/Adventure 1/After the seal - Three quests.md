@@ -8,6 +8,8 @@ The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupe
 
 Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side, because they are defiant and strong-willed. That is what changed her mind: before, they were too weak to matter. Most of them aren't human, and normally that is reason enough for her to get rid of them. But [[Vaskor, the Stolen Crown]] wants them, and what he wants counts for more than her own rules.
 
+**They keep their gear.** They are her guests, and [[Vaskor, the Stolen Crown]] forces her to be nice to them.
+
 **Why they can't just attack her:** she is at half HP, but her army is all around her, and they saw at Anvilford what that army can do. They know they can't take it.
 
 - **Roleplay:** her offer. She doesn't need an answer today, and she doesn't believe that anyone says no.
