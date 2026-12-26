@@ -24,7 +24,7 @@ A muster camp where the army is gathering.
 - **Stealth or disguise:** get in without being noticed.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
 - **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part.
-- **When it leaves:** in three weeks.
+- **When it leaves:** in six months. It has to come together from all over the empire first.
 - **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
 - **Success:** all three answers.
@@ -43,6 +43,8 @@ A muster camp where the army is gathering.
 - **Failure:** Unton gets an incomplete warning. Without a majority, Grael's allies only come once Unton has nearly fallen.
 
 **Milestone: level 5, after quest 3.**
+
+**Time left over:** the army only leaves after six months, so there is room for a dungeon or two between convincing [[Grael]] and the second battle.
 
 ## The second battle of Anvilford
 
