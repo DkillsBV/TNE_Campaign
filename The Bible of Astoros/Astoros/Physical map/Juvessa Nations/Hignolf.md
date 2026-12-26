@@ -1,10 +1,10 @@
 _The eastern mountains of Juvessa_
 
-### Wealth in Everything but Name
+### A Kingdom Built on Gold
 
-Hignolf answers to no kingdom's pact, and it has never particularly needed to. The largest of Juvessa's smaller nations by a wide margin, it stands apart from Starn, Wessyri, and Listeder's careful arithmetic of loyalty and protection for a simple reason: Hignolf doesn't need anyone's banner to feel safe, because it holds something none of its neighbors can easily do without — a near-monopoly on the region's gold, drawn from mines cut deep into its own mountains and refined into a wealth that few kingdoms on the continent can match, crown or no crown.
+Hignolf answers to no kingdom's pact, and it has never particularly needed to. A kingdom in its own right, it stands apart from Starn, Wessyri, and Listeder's careful arithmetic of loyalty and protection for a simple reason: Hignolf doesn't need anyone's banner to feel safe, because it holds something none of its neighbors can easily do without — a near-monopoly on the region's gold, drawn from mines cut deep into its own mountains and refined into a wealth that few kingdoms on the continent can match.
 
-That gold buys Hignolf a status its formal rank has never quite caught up to. It acts, in nearly every practical sense, like a kingdom in its own right — fielding a respectable standing force, hosting envoys from Newin and its allies alike, and making decisions no minor nation should technically have the standing to make. What it can't yet claim by title, it simply buys instead: influence, mercenaries, favorable trade terms, even quiet cooperation from rivals who'd rather profit from Hignolf's mines than provoke the kingdom sitting on top of them.
+That gold is what the crown of Hignolf rests on. The kingdom fields a respectable standing force, hosts envoys from Newin and its allies alike, and makes its own decisions without asking anyone. What it can't win with an army, it simply buys instead: influence, mercenaries, favorable trade terms, even quiet cooperation from rivals who'd rather profit from Hignolf's mines than provoke the kingdom sitting on top of them.
 
 ### Too Valuable to Ignore, Too Independent to Own
 

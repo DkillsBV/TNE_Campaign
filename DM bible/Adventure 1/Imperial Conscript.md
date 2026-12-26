@@ -27,4 +27,4 @@ Medium Humanoid (Human), Lawful Neutral
 ## Notes
 
 - Use them in groups of 15 to 25. Each one dies to a single hit, so the threat is how many attack at once.
-- They were drafted, not trained, so they break easily: if the Sergeant ([[Imperial Sergeant]]) is killed, they may flee.
+- They were drafted and drilled in a hurry, so they break easily: if the Sergeant ([[Imperial Sergeant]]) is killed, they may flee.

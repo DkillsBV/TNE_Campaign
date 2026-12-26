@@ -13,7 +13,7 @@ Vashtera is polite, sure of herself and right in front of them. She offers them 
 **Why they can't just attack her:** she is at half HP, but her army is all around her, and they saw at Anvilford what that army can do. They know they can't take it.
 
 - **Roleplay:** her offer. She doesn't need an answer today, and she doesn't believe that anyone says no.
-- **Meet [[Isaveth Aupeth]]:** this is where the party gets to know her and like her, before the tea. She can't act against her mother's word, so she never says that she is helping. She leaves a door unlocked, a key on a table and a map where they will find it.
+- **Meet [[Isaveth Aupeth]]:** this is where the party gets to know her and like her, before the tea. She can't act against her mother's word, so she never says that she is helping. She leaves a door unlocked, a key on a table and a map where they will find it. The party is also the one that tells her about [[Vaskor, the Stolen Crown]]: until then she only knows that something has a hold on her mother.
 - **Combat (only if they are caught,** because these guests aren't allowed to leave**):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
 - **The way out** leads north, to [[Cangansov]].
 - **Success:** they are out, they know that she is preparing her armies, and they carry a paper that proves it.
