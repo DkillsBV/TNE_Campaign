@@ -35,7 +35,7 @@ A muster camp where the army is gathering.
 
 [[Commander Torgrim Ashvein]] in [[Unton]] and the senate of [[Grael]] both have to know.
 
-- **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses. [[Old Lepont]] can warn them about the letters beforehand, in his own way.
+- **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses. [[Old Man Lepont]] can warn them about the letters beforehand, in his own way.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
 - **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to send their own army to war in another country. They already back the party, but this is a bigger step. The reason to do it: if [[Unton]] falls, [[Vashtera Aupeth III]] can just march on to Grael.
   - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. With proof, the undecided come over without a roll. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].

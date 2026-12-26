@@ -6,7 +6,7 @@
 [[Vashtera Aupeth III]]
 [[Commander Torgrim Ashvein]]
 [[Isaveth Aupeth]]
-[[Old Lepont]]
+[[Old Man Lepont]]
 [[Hild]]
 
 ## Adventure 1

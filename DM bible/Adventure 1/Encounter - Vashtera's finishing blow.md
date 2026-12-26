@@ -49,17 +49,17 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 1. **Rounds 1 to 2:** the first group closes in. The party kills many quickly and should feel they can win.
 2. **Rounds 3 to 4:** a second group pushes in from the flanks. Press the Line starts to hurt, since the party cannot kill them faster than they arrive. Show the party the Unton line fighting and slowly giving ground.
-3. **[[Old Lepont]] and [[Hild]]:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round. They unleash their power for one round, see below.
+3. **[[Old Man Lepont]] and [[Hild]]:** as soon as more than half of the party (3 of the 5 players) is below half HP, whatever the round. They unleash their power for one round, see below.
 4. **Vashtera arrives:** right after that round, whatever the party's HP.
 
-## Old Lepont and Hild unleash their power
+## Old Man Lepont and Hild unleash their power
 
 The party is surrounded and losing. Then the ferryman nobody understands walks onto the battlefield, with his daughter behind him, and for the first time he isn't laughing. This lasts one round. Don't roll for it, just describe it.
 
 > It starts with one conscript. He goes straight up into the air, screaming, and he doesn't come down where he started. Then ten. Then a hundred. Between the soldiers walks a very old gnome in a straw hat, and with every flick of his wrist another row of the Empire leaves the ground. On the other side, the goliath woman does the same with her bare hands. It is raining soldiers.
 
 - **They throw hundreds of [[Imperial Conscript|Imperial Conscripts]] into the air,** in the party's sector and far beyond it. He does it with a flick of a card, she does it by hand.
-- **He is furious.** He wants [[Vashtera Aupeth III]], because she is opening the last seal (see [[Old Lepont]], *Why he hates Vaskor*), and he shouts it over the whole battlefield.
+- **He is furious.** He wants [[Vashtera Aupeth III]], because she is opening the last seal (see [[Old Man Lepont]], *Why he hates Vaskor*), and he shouts it over the whole battlefield.
 
 | What you say | What it actually is |
 |---|---|
@@ -72,7 +72,7 @@ The party is surrounded and losing. Then the ferryman nobody understands walks o
 
 Then it is quiet. For the first time there is nobody left in front of the party. Give the players a moment here and let them believe they have won.
 
-**Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. By then she has her face under control again, and she doesn't even slow down. She raises one hand, and he falls. The death is an act: he and Hild both know they can't die, and he is a joker who loves a good exit. The party doesn't know that. For them this is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Lepont]], *He dies. A lot.*). Only after that does she look at the party.
+**Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. By then she has her face under control again, and she doesn't even slow down. She raises one hand, and he falls. The death is an act: he and Hild both know they can't die, and he is a joker who loves a good exit. The party doesn't know that. For them this is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Man Lepont]], *He dies. A lot.*). Only after that does she look at the party.
 
 **Why Hild holds him back:** they are the will of the gods, and this is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
 
@@ -88,7 +88,7 @@ Then she uses **Decree of the Motherhouse** (first-battle version: no roll and n
 - **Their gear** is in the cave with the seal, where she has people. They took it there so the party would be weak.
 - She lets them go because in her eyes they are too weak to matter (see [[Vashtera Aupeth III]] for her reasons, and [[The Price of the First Crown]] for the larger story). She tells no one, so to her own soldiers and everyone else they are escaped prisoners, and the soldiers try to stop them.
 - **What leads them to the seal:** once they are out, they see a beam of purple light in the north. It comes from the cave on the island, where the seal is being opened (see [[The Seal Dungeon]]). If they don't go there, a patrol drives them towards it.
-- **Why Anvilford still stands afterwards:** [[Old Lepont]]. [[Vashtera Aupeth III]] is gone with the party, he gets up again, and he and [[Hild]] stand in front of what is left of the town. They don't chase anybody and they don't win the war. They just don't let anyone through. The party doesn't see this and only hears about it later.
+- **Why Anvilford still stands afterwards:** [[Old Man Lepont]]. [[Vashtera Aupeth III]] is gone with the party, he gets up again and finishes what the players started: he and [[Hild]] deal with the enemy groups that are still left. The more groups the party defeated, the less there is left to do and the less damage the town takes. The party doesn't see this and only hears about it later.
 - Leave them one clue from the clue ladder in [[The Price of the First Crown]].
 
 ## Notes

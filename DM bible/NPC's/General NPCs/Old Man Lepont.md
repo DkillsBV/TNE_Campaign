@@ -6,7 +6,7 @@ A very old gnome with a small flat ferry and a pole three times as long as he is
 
 He doesn't know that. As far as he can tell, he is perfectly clear and people are just a bit slow.
 
-He has told everyone his real name. Nobody caught it. People call him Old Lepont.
+He has told everyone his real name. Nobody caught it. People call him Old Man Lepont.
 
 ## What he really is
 
@@ -30,7 +30,7 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
-Old Lepont carries the will of the twelve, so he carries what they wished to do that day and couldn't. It comes with their anger, and with their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
+Old Man Lepont carries the will of the twelve, so he carries what they wished to do that day and couldn't. It comes with their anger, and with their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
 
 It is also why he loses himself when he sees [[Vashtera Aupeth III]]: she is breaking open the last seal, so everything they couldn't stop back then is starting again.
 
@@ -42,7 +42,7 @@ He only says it once, and only if somebody asks him why he was so angry. This ti
 
 ### Kairos
 
-The good half isn't dead. It is **Alkeides**, the patron of Kairos. Old Lepont doesn't know that, and neither do the twelve, but he feels something.
+The good half isn't dead. It is **Alkeides**, the patron of Kairos. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
 
 - **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
 - **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.
@@ -52,7 +52,7 @@ The good half isn't dead. It is **Alkeides**, the patron of Kairos. Old Lepont d
 
 Every single time he meets someone, he puts his hand on his chest and says it with great pride: **"MANAMAJEFF."**
 
-His name is Jeff. Your players will hear it straight away, but nobody in the world does:
+His full name is **Jean-François Lepont**, Jeff for short. Your players will hear the "Jeff" straight away, but nobody in the world does:
 
 - In Anvilford they think it is a greeting, and some people politely say it back.
 - [[Dunmarch Hold - Nim Fennwhistle|Nim Fennwhistle]] is sure that Manamajeff is the town he comes from, and has been looking for it on old maps for a month.
@@ -187,7 +187,7 @@ Nothing. One coin each for the crossing, and somebody to talk to. If they sit do
 
 He almost never fights. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
 
-**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round. After it, when the party is already gone, the two of them keep the Empire out of Anvilford. That is why the town is still there for the second battle.
+**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round. After it, when the party is already gone, he gets up again and finishes what the players started: the two of them deal with the soldiers that are still left. That is why the town is still there for the second battle.
 
 ## He dies. A lot.
 
@@ -313,7 +313,7 @@ If somebody asks [[Hild]] what he said: "You heard him."
 
 Only for the odd time that a fight breaks out while he happens to be there. He doesn't join every battle, most of the time he and [[Hild]] are long gone. He is meant to be a casualty, so he goes down fast.
 
-**Old Lepont**
+**Old Man Lepont**
 Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
 
 - **AC** 13

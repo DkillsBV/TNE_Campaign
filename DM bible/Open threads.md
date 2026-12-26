@@ -2,8 +2,8 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 ## The world
 
-- [x] **The frost magic of [[Kingdom of Taginumn]].** It is a blessing from [[Old Lepont]]. See his page. The players and the people of Taginumn don't know this.
-- [x] **The ice-touched ore of [[Grael]].** It comes from [[Old Lepont]]'s blessing too. See his page. Nobody in Grael knows this.
+- [x] **The frost magic of [[Kingdom of Taginumn]].** It is a blessing from [[Old Man Lepont]]. See his page. The players and the people of Taginumn don't know this.
+- [x] **The ice-touched ore of [[Grael]].** It comes from [[Old Man Lepont]]'s blessing too. See his page. Nobody in Grael knows this.
 - [ ] **The demons behind the Frozen Gate** ([[Frostscale Range]]). Who or what they are. This is a separate enemy from [[Vaskor, the Stolen Crown]] and it is not written yet.
 
 ## Adventure 1
@@ -27,9 +27,9 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 ## Characters
 
-- [x] **What [[Old Lepont]] really is.** The answer is on his page.
-- [ ] **How Old Lepont gets from one river to the next.**
-- [x] **How Old Lepont helps the party.** They meet him regularly, and he gives them Heroic Inspiration, a little healing and a tip before the fight. See his page.
+- [x] **What [[Old Man Lepont]] really is.** The answer is on his page.
+- [ ] **How Old Man Lepont gets from one river to the next.**
+- [x] **How Old Man Lepont helps the party.** They meet him regularly, and he gives them Heroic Inspiration, a little healing and a tip before the fight. See his page.
 - [ ] **[[Hild]].** Why she is on a ferry when she swore the Long Oath.
 - [ ] **A Magneto-like character.** Wanted for the world, not written yet.
 - [ ] **Backstory hooks saved for later adventures:** Falomir and Teren, and Miro's Grask and Korr.

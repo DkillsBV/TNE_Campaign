@@ -21,7 +21,7 @@ His power came from those who gave up their say. Where he ruled, people did not 
 
 ### The split
 
-He wanted to become a god, and he tore the good out of himself. That good part is named **Alkeides**. At that moment he was too powerful for the twelve to step in. The split weakened him, and only then could they seal him. The twelve believe that Alkeides died that day. He didn't: he is the patron of Kairos. See [[Old Lepont]] and [[Vaskor fight]].
+He wanted to become a god, and he tore the good out of himself. That good part is named **Alkeides**. At that moment he was too powerful for the twelve to step in. The split weakened him, and only then could they seal him. The twelve believe that Alkeides died that day. He didn't: he is the patron of Kairos. See [[Old Man Lepont]] and [[Vaskor fight]].
 
 ### The sealing
 
