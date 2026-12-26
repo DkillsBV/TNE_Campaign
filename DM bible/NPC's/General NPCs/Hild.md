@@ -69,7 +69,7 @@ She can do what [[Old Lepont]] can, so she comes back too. She just doesn't make
 
 ## Stat block
 
-For when the players get pulled into a fight and she is standing in the middle of it. She lasts longer than he does, but she can go down.
+Only for the odd time that a fight breaks out while she happens to be there. She doesn't join every battle. She lasts longer than he does, but she can go down.
 
 **Hild**
 Medium Humanoid (Goliath, as far as any spell can tell), Neutral Good

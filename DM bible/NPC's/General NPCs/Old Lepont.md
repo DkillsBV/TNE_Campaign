@@ -263,7 +263,7 @@ If somebody asks [[Hild]] what he said: "You heard him."
 
 ## Stat block
 
-For when the players get pulled into a fight and he is standing in the middle of it. He is meant to be a casualty, so he goes down fast.
+Only for the odd time that a fight breaks out while he happens to be there. He doesn't join every battle, most of the time he and [[Hild]] are long gone. He is meant to be a casualty, so he goes down fast.
 
 **Old Lepont**
 Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
