@@ -58,7 +58,7 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 The party is surrounded and losing. Then the ferryman nobody understands walks onto the battlefield, with his daughter behind him, and for the first time he isn't laughing. This lasts one round. Don't roll for it, just describe it.
 
-**Why they fight at all:** soldiers of the Empire attacked them in the town, while they were getting people out with the ferry. So they defend themselves, all the way to the battlefield.
+**Why they fight at all:** a group of soldiers of the Empire slipped past the line and attacked them in the town, while they were getting people out with the ferry. So they defend themselves, all the way to the battlefield.
 
 > It starts with one conscript. He goes straight up into the air, screaming, and he doesn't come down where he started. Then ten. Then a hundred. Between the soldiers walks a very old gnome in a straw hat, and with every flick of his wrist another row of the Empire leaves the ground. On the other side, the goliath woman does the same with her bare hands. It is raining soldiers.
 
