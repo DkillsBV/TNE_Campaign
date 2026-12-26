@@ -2,8 +2,8 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 ## The world
 
-- [ ] **The frost magic of [[Kingdom of Taginumn]].** Where it comes from. It is a mystery for now, and it may get a meaning later.
-- [ ] **The ice-touched ore of [[Grael]].** Whether it is part of the same frost magic. Maybe.
+- [x] **The frost magic of [[Kingdom of Taginumn]].** It is a blessing from [[Old Lepont]]. See his page. The players and the people of Taginumn don't know this.
+- [ ] **The ice-touched ore of [[Grael]].** Whether it is part of [[Old Lepont]]'s blessing. Maybe.
 - [ ] **The demons behind the Frozen Gate** ([[Frostscale Range]]). Who or what they are. This is a separate enemy from [[Vaskor, the Stolen Crown]] and it is not written yet.
 
 ## Adventure 1

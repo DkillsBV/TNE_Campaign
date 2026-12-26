@@ -16,6 +16,10 @@ Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath an
 
 He made himself a tiny old gnome on purpose. He had looked down on people his whole life, and now he has to look up at everybody, his daughter first of all. The only thing he kept from his old face is his eyes. That is why "She 'as my EYES" is simply true. The players can read it in the Bible as an old story, without their names: [[Their will and its child]].
 
+### The frost of Taginumn
+
+The frost magic in [[Kingdom of Taginumn]] is his. When he left with [[Hild]], he blessed the land as an eternal thank you, because it had looked after her when he had not. The cold is that blessing: it keeps every army out, and the people who live there are at home in it. Nobody in Taginumn knows where it comes from.
+
 ## Why he hates Vaskor
 
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself, he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
