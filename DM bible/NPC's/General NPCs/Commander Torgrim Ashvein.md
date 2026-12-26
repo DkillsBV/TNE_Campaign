@@ -60,6 +60,7 @@ The party sees him giving orders from his post and changing the line as it shift
 
 - The party does not wake up in Dunmarch Hold. They wake in captivity south of the seal, so he meets them again later, when they bring him their warning (see [[After the seal - Three quests]]).
 - He says what he saw: an army that held, a woman who walked through it, and a party that fell. He is quiet about it.
+- He also saw a gnome and a goliath throw hundreds of soldiers into the air. He is still shocked, and he has no words for it.
 - He tells them what Unton has lost, and asks what they plan to do next.
 
 ## Hooks for later

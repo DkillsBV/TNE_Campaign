@@ -68,9 +68,11 @@ The party is surrounded and losing. Then the ferryman nobody understands walks o
 
 - **[[Hild]] tries to hold him back.** She has both arms around him and her heels in the ground, and he simply drags her along, a goliath behind a gnome. She keeps throwing soldiers with her free hand. "Lepont. No. Not us. You know that."
 
+**Everyone is shocked.** The fighting stops on both sides. Unton's veterans stand there with their mouths open, the soldiers of the Empire look up instead of ahead, and even [[Vashtera Aupeth III]] is shocked. It is the only time in this battle that her face shows anything.
+
 Then it is quiet. For the first time there is nobody left in front of the party. Give the players a moment here and let them believe they have won.
 
-**Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. She doesn't even slow down. She raises one hand, and he falls. This is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Lepont]], *He dies. A lot.*). Only after that does she look at the party.
+**Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. By then she has her face under control again, and she doesn't even slow down. She raises one hand, and he falls. The death is an act: he and Hild both know they can't die, and he is a joker who loves a good exit. The party doesn't know that. For them this is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Lepont]], *He dies. A lot.*). Only after that does she look at the party.
 
 **Why Hild holds him back:** they are the will of the gods, and this is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
 

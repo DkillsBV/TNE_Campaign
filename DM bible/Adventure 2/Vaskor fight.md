@@ -6,7 +6,7 @@ Party: 5 players, around level 10 (give or take). Built as a solo boss, roughly 
 
 The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [[Vashtera Aupeth III]] died there was no seal left, all his parts gathered at the cave in the [[Frostscale Range]], and there he got a true physical form. See [[After the seal - Three quests]] for that moment and [[The Price of the First Crown]] for his link to her.
 
-**How it ends:** they can't simply kill him. The fight ends when the patron of Kairos merges with him and the two become one again. What happens after that is not decided yet.
+**How it ends:** they can't simply kill him. The fight ends when **Alkeides**, the patron of Kairos and the good part of Vaskor, merges with him and the two become one again. What happens after that is not decided yet.
 
 **Old Lepont:** he and [[Hild]] are there for the merge, at the edge of it. He finally understands who he has been dealing an extra card to all this time. See [[Old Lepont]], *Why he hates Vaskor*.
 

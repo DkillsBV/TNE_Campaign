@@ -7,7 +7,7 @@ Daughter of [[Vashtera Aupeth III]] and heir to the throne of [[Empire of Am Aup
 
 ## Who she is
 
-A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks.
+A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks. She is her mother's daughter all the same: an iron will with a gentle nature. She is willing to bring peace no matter what and to end the suffering, and that is why she stands up to anyone, [[Vaskor, the Stolen Crown]] included.
 
 ## How she talks
 

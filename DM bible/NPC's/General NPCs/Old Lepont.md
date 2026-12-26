@@ -10,9 +10,9 @@ He has told everyone his real name. Nobody caught it. People call him Old Lepont
 
 ## What he really is
 
-The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
+The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
-Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again.
+Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again. Both of them stopped ageing the day he did.
 
 He made himself a tiny old gnome on purpose. He had looked down on people his whole life, and now he has to look up at everybody, his daughter first of all. The only thing he kept from his old face is his eyes. That is why "She 'as my EYES" is simply true. The players can read it in the Bible as an old story, without their names: [[Their will and its child]].
 
@@ -28,9 +28,9 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 
 ## Why he hates Vaskor
 
-[[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself, he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
+[[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
-Old Lepont is the conscience of the twelve, so he doesn't only feel their anger. He feels their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
+Old Lepont carries the will of the twelve, so he carries what they wished to do that day and couldn't. It comes with their anger, and with their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
 
 It is also why he loses himself when he sees [[Vashtera Aupeth III]]: she is breaking open the last seal, so everything they couldn't stop back then is starting again.
 
@@ -42,7 +42,7 @@ He only says it once, and only if somebody asks him why he was so angry. This ti
 
 ### Kairos
 
-The good half isn't dead. It is the patron of Kairos. Old Lepont doesn't know that, and neither do the twelve, but he feels something.
+The good half isn't dead. It is **Alkeides**, the patron of Kairos. Old Lepont doesn't know that, and neither do the twelve, but he feels something.
 
 - **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
 - **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.
@@ -160,7 +160,7 @@ Read them as fast as you can, and slow down only for the word in capitals.
 
 ## The coin
 
-At the first crossing he gives them their change: one old coin with an empty jewel setting. He found it in the mud and has no idea what it is, only that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
+At the first crossing he gives them their change: one old coin with an empty jewel setting. It is [[Vaskor, the Stolen Crown]]'s symbol. He knows exactly what it is, and he wants it out of his boat. All he says is that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
 
 The party is disarmed when they are captured, so put the coin with their gear in room 2. If they gave it away or forgot it, the bridge still works the normal way.
 
@@ -214,7 +214,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** it is all an act, and he asked her to do it. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
+- **The first death:** it is all an act, and he asked her to do it. They both know they can't die, and he is simply a joker. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
 | What you say | How it sounds | What it means |
 |---|---|---|

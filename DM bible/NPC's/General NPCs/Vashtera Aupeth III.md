@@ -23,6 +23,8 @@ She captures the party and lets them go because, in her eyes, they are too weak 
 
 What the party learns: she is far stronger than they are, she knows who they are (the Vaskor power she already carries tells her), and she lets them walk away.
 
+**The one thing that shocks her:** [[Old Lepont]] and [[Hild]] throwing hundreds of her soldiers into the air, right before she arrives. See [[Encounter - Vashtera's finishing blow]].
+
 ## How to voice her
 
 - **Voice:** calm, polite and almost friendly. Never shout. The room gets quiet for her.

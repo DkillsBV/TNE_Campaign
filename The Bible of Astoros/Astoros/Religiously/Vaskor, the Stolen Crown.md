@@ -19,6 +19,10 @@ The oldest tellings say he began as no one. He had no seat, no domain given to h
 
 His power came from those who gave up their say. Where he ruled, people did not choose and did not have to. Order was whatever he said it was. That is the "enforced order" the twelve feared, and why the Senate calls his power usurped and not born.
 
+### The split
+
+He wanted to become a god, and he tore the good out of himself. That good part is named **Alkeides**. At that moment he was too powerful for the twelve to step in. The split weakened him, and only then could they seal him. The twelve believe that Alkeides died that day. He didn't: he is the patron of Kairos. See [[Old Lepont]] and [[Vaskor fight]].
+
 ### The sealing
 
 By the time the Senate acted, his reach had grown past what any single seat could answer. No seat could hold him alone without becoming a ruler of its own, so they did it together. They split his binding into five seals, one on each continent, so that no region holds enough of him to free him. Each seal holds a different part of him, the way points along a body each hold a part of its life: his body, his essence, his mind, his power and his memory.

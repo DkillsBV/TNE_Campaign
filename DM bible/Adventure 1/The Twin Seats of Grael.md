@@ -1,5 +1,9 @@
 ONLY FOR THE DM · Government of [[Grael]] · [[Antwin — Capital of the Grael Republic|Antwin]] · Used in [[After the seal - Three quests]]
 
+## What the party has to convince them of
+
+The Twin Seats already back the party: they gave them their first task. What they have not done is send **their own army** to war in another country. The argument that has to land: [[Vashtera Aupeth III]] can just march over to [[Grael]] if she wants to, so it is better to stop her in [[Unton]].
+
 ## How it works
 
 The Twin Seats have 18 seats: one man and one woman for each of the 9 races. A race gets its two seats the moment its population across [[Grael]] reaches 100. At the start **7 say yes**, **6 are undecided** and **5 say no**. The party needs **10**, a majority. With a majority, [[Grael]]'s allies come **on time** and in **full force**. Without it, they only come once [[Unton]] has **nearly fallen**, in full force but in stages, closer nations first.

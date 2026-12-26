@@ -20,6 +20,7 @@ A muster camp where the army is gathering.
 
 - **Stealth or disguise:** get in without being noticed.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
+- **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
 - **Success:** all three answers.
 - **Failure:** they get out with only what they found.
@@ -30,7 +31,7 @@ A muster camp where the army is gathering.
 
 - **Puzzle:** Am Aupeth reads the messages on the road. The party writes theirs in a code built from something they saw in the dungeon, such as the order of the Empresses. [[Old Lepont]] can warn them about the letters beforehand, in his own way.
 - **Combat:** a tracker team finds them: 2 Spies (official 5.5e stat block), 1 [[Imperial Sergeant]] and 6 [[Imperial Conscript]].
-- **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to help.
+- **Roleplay:** convince the Twin Seats, the government of [[Grael]], in [[Antwin — Capital of the Grael Republic|Antwin]] to send their own army to war in another country. They already back the party, but this is a bigger step. The reason to do it: if [[Unton]] falls, [[Vashtera Aupeth III]] can just march on to Grael.
   - It has 18 seats. At the start 7 say yes, 6 are undecided and 5 say no, and the party needs 10. With proof, the undecided come over without a roll. Everyone who isn't a yes has a reason and a possible solution: see [[The Twin Seats of Grael]].
 - **Success:** Unton is ready. With a majority in the Twin Seats, Grael's allies come to Anvilford on time and in full force.
 - **Failure:** Unton gets an incomplete warning. Without a majority, Grael's allies only come once Unton has nearly fallen.
