@@ -11,7 +11,7 @@ The player tells the kill first. After that they can push it for an extra, once 
 | Lower            | Still a cool kill, no extra                             |
 | Nat 1            | The weapon is stuck and has to be pulled out next turn  |
 
-**Extras:** an enemy close by is scared for one turn, the next player gets advantage, or the player moves 10 feet for free.
+**Extras:** an enemy close by is scared for one turn, the next player gets advantage, or the player moves 3 m for free.
 
 - **Bosses:** no roll. The player with the last hit tells it, then everyone else adds one sentence about their own character.
 - **Mercy:** the player can let the enemy live. The extra is then information, or someone who owes them.
@@ -23,7 +23,7 @@ There is no extra roll, the noise roll from [[Stealth kills]] decides. The playe
 | Noise roll    | When the kill is pushed                 |
 | ------------- | --------------------------------------- |
 | Player higher | Nobody hears it, plus one extra         |
-| Equal         | Heard within 30 feet instead of 10      |
+| Equal         | Heard within 9 m instead of 3 m     |
 | Player lower  | Everyone rolls initiative, as always    |
 
 **Extras:** the body is hidden straight away, the player catches something before it hits the ground, or the next noise roll is without disadvantage.

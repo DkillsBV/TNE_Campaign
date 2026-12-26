@@ -7,7 +7,7 @@ As long as the enemies haven't noticed the party, one hit is enough to kill.
 | Noise roll    | What happens              |
 | ------------- | ------------------------- |
 | Player higher | Nobody hears it           |
-| Equal         | Heard within 10 feet      |
+| Equal         | Heard within 3 m      |
 | Player lower  | Everyone rolls initiative |
 
 - The noise roll is made for every kill.
@@ -18,5 +18,5 @@ As long as the enemies haven't noticed the party, one hit is enough to kill.
 
 The player rolls a second attack as a saving throw.
 
-- **It hits:** the target dies, but everyone within 10 feet is alerted, as if the noise roll was equal.
+- **It hits:** the target dies, but everyone within 3 m is alerted, as if the noise roll was equal.
 - **It misses:** everyone is alerted.

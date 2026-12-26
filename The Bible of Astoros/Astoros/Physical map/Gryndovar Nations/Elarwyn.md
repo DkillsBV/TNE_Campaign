@@ -4,7 +4,7 @@ Elarwyn is an enormous ancient forest stretching across the green region of Gryn
 
 ### The Great Forest
 
-The trees of Elarwyn are enormous, some reaching hundreds of feet into the sky with branches forming a second world above the forest floor. Instead of cutting trees down to build cities, the elves shape the living trees themselves. Their largest settlements hold **thousands of elves** and consist of bridges between trees, houses carved into enormous trunks, platforms hundreds of feet up, hanging gardens, rope and wooden elevators, giant communal halls and watchtowers hidden among the branches. From the ground many of them are almost invisible.
+The trees of Elarwyn are enormous, some reaching a hundred meters or more into the sky with branches forming a second world above the forest floor. Instead of cutting trees down to build cities, the elves shape the living trees themselves. Their largest settlements hold **thousands of elves** and consist of bridges between trees, houses carved into enormous trunks, platforms a hundred meters up, hanging gardens, rope and wooden elevators, giant communal halls and watchtowers hidden among the branches. From the ground many of them are almost invisible.
 
 ### The Forest Elves
 

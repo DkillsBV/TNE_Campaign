@@ -64,7 +64,7 @@ Medium Humanoid (Human), Lawful Evil
 
 - **AC** 20 (prayer-driven plate)
 - **HP** 315 (30d8 + 180)
-- **Speed** 30 ft
+- **Speed** 9 m
 - **Initiative** +13 (23)
 
 | STR | DEX | CON | INT | WIS | CHA |
@@ -81,16 +81,16 @@ Medium Humanoid (Human), Lawful Evil
 
 **Traits**
 - **Legendary Resistance (3/Day).** If he fails a saving throw, he can choose to succeed instead.
-- **Cracked Open.** The first time he drops below 100 HP, the armor splits. For the rest of the fight his AC is 17, his speed is 40 ft, he can't use Prayer Ward, and Oathhammer deals an extra 4 (1d8) radiant damage.
+- **Cracked Open.** The first time he drops below 100 HP, the armor splits. For the rest of the fight his AC is 17, his speed is 12 m, he can't use Prayer Ward, and Oathhammer deals an extra 4 (1d8) radiant damage.
 - **Spellcasting.** Charisma, spell save DC 21, no material components.
   - 3/day: *misty step*
   - 1/day each: *banishment*, *dispel magic*, *wall of force*
 
 **Actions**
 - **Multiattack.** He makes three attacks, using Oathhammer or Bolt Gauntlet in any combination.
-- **Oathhammer.** Melee Attack Roll: +12, reach 5 ft. Hit: 17 (2d10 + 6) bludgeoning damage plus 13 (3d8) radiant damage.
-- **Bolt Gauntlet.** Ranged Attack Roll: +13, range 120 ft. Hit: 25 (4d8 + 7) radiant damage.
-- **Furnace of Faith (Recharge 5-6).** Each creature in a 60-ft cone makes a DC 21 Dexterity save. On a failed save it takes 35 (10d6) radiant damage and can't take reactions until the start of its next turn. On a success it takes half as much damage only.
+- **Oathhammer.** Melee Attack Roll: +12, reach 1.5 m. Hit: 17 (2d10 + 6) bludgeoning damage plus 13 (3d8) radiant damage.
+- **Bolt Gauntlet.** Ranged Attack Roll: +13, range 36 m. Hit: 25 (4d8 + 7) radiant damage.
+- **Furnace of Faith (Recharge 5-6).** Each creature in an 18 m cone makes a DC 21 Dexterity save. On a failed save it takes 35 (10d6) radiant damage and can't take reactions until the start of its next turn. On a success it takes half as much damage only.
 
 **Reactions**
 - **Prayer Ward.** When he takes damage, he reduces it by 20.
@@ -98,7 +98,7 @@ Medium Humanoid (Human), Lawful Evil
 **Legendary Actions** (3 per round, one at the end of another creature's turn)
 - **March.** He moves up to half his speed without provoking opportunity attacks.
 - **Strike.** He makes one Oathhammer attack.
-- **Kneel (once per round).** One creature within 60 ft makes a DC 21 Wisdom save or falls prone.
+- **Kneel (once per round).** One creature within 18 m makes a DC 21 Wisdom save or falls prone.
 
 ## The three prayer engines
 

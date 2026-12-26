@@ -7,7 +7,7 @@ Medium Humanoid (Human), Lawful Neutral
 
 - **AC** 12 (padded gambeson)
 - **HP** 1
-- **Speed** 30 ft
+- **Speed** 9 m
 
 | STR | DEX | CON | INT | WIS | CHA |
 |---|---|---|---|---|---|
@@ -19,10 +19,10 @@ Medium Humanoid (Human), Lawful Neutral
 
 **Traits**
 - **Fodder.** Any damage reduces the Conscript to 0 HP. A missed attack, or a successful save against an effect that deals damage, does nothing to it.
-- **Press the Line.** The Conscript has advantage on an attack roll against a creature if at least one of the Conscript's allies is within 5 ft of that creature and the ally is not incapacitated.
+- **Press the Line.** The Conscript has advantage on an attack roll against a creature if at least one of the Conscript's allies is within 1.5 m of that creature and the ally is not incapacitated.
 
 **Actions**
-- **Cudgel.** Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) bludgeoning damage.
+- **Cudgel.** Melee Attack Roll: +3, reach 1.5 m. Hit: 4 (1d6 + 1) bludgeoning damage.
 
 ## Notes
 

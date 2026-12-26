@@ -7,7 +7,7 @@ Medium Humanoid (Human), Lawful Neutral
 
 - **AC** 14 (scale shirt)
 - **HP** 27 (5d8 + 5)
-- **Speed** 30 ft
+- **Speed** 9 m
 
 | STR | DEX | CON | INT | WIS | CHA |
 |---|---|---|---|---|---|
@@ -19,8 +19,8 @@ Medium Humanoid (Human), Lawful Neutral
 
 **Actions**
 - **Multiattack.** The Sergeant makes two Sword attacks.
-- **Sword.** Melee Attack Roll: +4, reach 5 ft. Hit: 6 (1d8 + 2) slashing damage.
-- **Hold the Line (Recharge 5-6, bonus action).** Up to three allies within 30 ft that can hear the Sergeant each gain 4 temporary hit points.
+- **Sword.** Melee Attack Roll: +4, reach 1.5 m. Hit: 6 (1d8 + 2) slashing damage.
+- **Hold the Line (Recharge 5-6, bonus action).** Up to three allies within 9 m that can hear the Sergeant each gain 4 temporary hit points.
 
 ## Notes
 
