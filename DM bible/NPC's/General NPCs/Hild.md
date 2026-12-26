@@ -4,7 +4,9 @@ Daughter of [[Old Lepont]] and deckhand on his ferry · Recurring NPC, all adven
 
 A goliath woman in her forties from the [[Kingdom of Taginumn]], about 7 feet 6 inches tall. She does all the heavy work on the ferry and most of the thinking. Nothing surprises her any more. She is the only person in the world who understands [[Old Lepont]], and she doesn't think that is special.
 
-She got on his ferry when she was young, to cross one river. He started telling her something, and she wanted to hear the end of it. He isn't finished yet. Somewhere along the way he became her father, and she became his daughter.
+She is his real daughter. When she was a child he was never home, because all he cared about was power. By the time he came back she was grown, and she didn't recognise him. He offered her a story to make up for it, and she let him in to hear the end. He isn't finished yet, and she knows very well why. Her mother was a goliath from [[Kingdom of Taginumn|Taginumn]]. The players can read their story in the Bible without the names: [[Their will and its child]].
+
+She has forgiven him. She has never told him that, because then he might finish the story.
 
 A tiny old gnome with a goliath daughter who is three times his size: he sees nothing strange about it. If somebody asks, he says very proudly: "She 'as my EYES." (She has my eyes.) Hild says nothing.
 

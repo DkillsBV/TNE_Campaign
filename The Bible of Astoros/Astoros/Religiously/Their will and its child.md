@@ -1,9 +1,9 @@
 **Type:** An old story, told on every continent  
 **Symbol:** An open hand, and a smaller hand inside it  
 
-There was once a man who only ever wanted power.
+There was once a man who only ever wanted power. He had a child too, but he was seldom home long enough to remember it.
 
-He asked for it in every temple, at every altar, to each of the twelve in turn. He did not ask for gold, or for love, or for a long life. The priests laughed at him. Kings sent him away. He kept asking.
+He asked for it in every temple, at every altar, to each of the twelve in turn. He did not ask for gold, or for love, or for a long life. The priests laughed at him. Kings sent him away. At home, a small voice asked when he was coming back. "Soon," he said, and he kept asking.
 
 Now the twelve were looking for somebody to carry their will into the world, and they could not agree on who. The wise would question it. The good would break under it. The brave would only use it once. So they sat in the [[CONCORD HALL, Seat of the Senate]] for a very long time, and in the end they chose the man who had never asked for anything else.
 
@@ -13,6 +13,12 @@ From that day he could do whatever he wanted. And because their will was now his
 
 Some say it was the greatest gift the gods ever gave. Some say it was the cruelest joke.
 
-He walked for years, and he wanted nothing. Then one evening a child on the road asked him where he was going. He opened his mouth to answer, and he did not know. So the child took his hand and said: "Then you can come with me."
+Then he remembered that he had said "soon".
 
-It was the first thing he had wanted since.
+He could cross the world in a single step, but he walked the whole way home, because he was afraid. The child who opened the door was not small anymore, and did not know his face. "Who are you?"
+
+He could have answered anything, and it would have been true. He said: "Nobody. But I owe you a great many stories."
+
+The door stayed open for a long time. Then the child stepped aside and said: "One. And then we will see."
+
+They say he has not finished it yet. They say he is making very sure of that.

@@ -12,7 +12,7 @@ He has told everyone his real name. Nobody caught it. People call him Old Lepont
 
 The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
-Long ago he was a mortal man who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]]. The players can read it in the Bible as an old story, without their names: [[Their will and its child]].
+Long ago he was a mortal man who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again. The players can read it in the Bible as an old story, without their names: [[Their will and its child]].
 
 ## Why he hates Vaskor
 
