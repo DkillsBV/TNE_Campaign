@@ -16,6 +16,7 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 
 ![[Vaskor the Stolen Crown.png|400]]
 
+- **His size.** Between a human and a goliath, around 7 ft (2.10 m), and broad in that plate. He is imposing without doing anything: people look up at him, and rooms go quiet when he walks in.
 - **The demon.** Grey skin, pointed ears, two long horns that curl up, and dark red hair in heavy locks. His eyes burn red and he almost never blinks.
 - **The stolen crown.** It sits on his head like half a helmet, down to his eyes, and a piece of it has broken off on one side. It is full of holes where the jewels were pried out. Five of those holes glow red: one for each part of him that was sealed.
 - **The bone-white plate.** Old, cracked and full of dents, and it still holds. The plate on his left shoulder is bigger than his head, and he uses it like a shield.
@@ -44,7 +45,7 @@ Medium Fiend (Demon), Lawful Evil
 | 22 (+6) | 14 (+2) | 22 (+6) | 18 (+4) | 16 (+3) | 22 (+6) |
 
 - **Saving Throws** CON +11, WIS +8, CHA +11
-- **Skills** Insight +8, Perception +8, Persuasion +11
+- **Skills** Insight +8, Intimidation +11, Perception +8, Persuasion +11
 - **Damage Resistances** necrotic, psychic
 - **Condition Immunities** charmed, frightened
 - **Senses** darkvision 60 ft, passive Perception 18
