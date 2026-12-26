@@ -91,7 +91,7 @@ Medium Humanoid (Goliath, as far as any spell can tell), Neutral Good
 **Traits**
 - **Two at a Time.** She can carry two Medium creatures without losing any speed.
 - **No Fuss.** When she drops to 0 HP she dies straight away, without death saving throws.
-- **She Comes Back.** Her body is gone before anyone can bury it. She is alive and well the next time the party meets her.
+- **She Comes Back.** Her body is gone before anyone can bury it. She is alive and well the next time the party meets her. It doesn't count as a death, so nothing that feeds on one works on her.
 
 **Actions**
 - **Multiattack.** She makes two Boathook attacks.

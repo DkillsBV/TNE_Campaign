@@ -294,4 +294,4 @@ Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
 **Bonus Actions**
 - **Deal a Card (3/Day).** One creature within 60 ft regains 1d4 HP.
 
-**Watch out near [[Vashtera Aupeth III]]:** her Stolen Life works on him too. If he dies within 60 ft of her, she regains 10 HP, exactly what he warned them about.
+**It doesn't count.** He doesn't really die, so nothing that feeds on a death works on him. [[Vashtera Aupeth III]] gets no HP from her Stolen Life when he goes down. The same goes for [[Hild]].
