@@ -8,6 +8,13 @@ An adult female tiefling who runs a house that looks like any other. She is care
 
 Soft voice, direct words. She notices when someone is lying.
 
+## How to voice her
+
+- **Voice:** soft, just above a whisper, so that they have to lean in.
+- **Speed:** slow and short. She doesn't fill silences.
+- **Body:** hold eye contact a second too long, and tilt your head when somebody lies.
+- **Try it:** "That's not true. Try again."
+
 ## What they want from the party
 
 Help dealing with a drunk soldier who keeps causing trouble at her door.

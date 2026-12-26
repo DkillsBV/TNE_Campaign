@@ -13,6 +13,13 @@ A human woman of about 23, old enough to lead the empire if she had to. She is t
 
 Quiet, exact and very correct. She weighs every word because she has been taught that every word will be repeated. She says "the Empress" about her own mother in front of others and "Mother" only when she thinks nobody important is listening. She is never afraid of anyone, and not of [[Vaskor, the Stolen Crown]] either. When she disagrees she says so politely, and then waits.
 
+## How to voice her
+
+- **Voice:** soft, clear and correct. Use your own voice, just neater.
+- **Speed:** careful, with a small pause before every answer. She disagrees politely, and then she simply waits.
+- **Body:** sit very straight, hands in your lap or around a cup of tea.
+- **Try it:** "The Empress believes that is necessary. ... I do not. More tea?"
+
 ## What she wants
 
 To become a just queen, not an Empress. She wants to end the killing, protect everyone inside the empire's borders, and rule in a way that doesn't need Vaskor. She would do anything in her power to save them, but she is bound.

@@ -8,6 +8,13 @@ A young adult male orc who carries coal and iron for the forges. Gentle, strong 
 
 Slow and friendly. He asks honest questions that are hard to dodge.
 
+## How to voice him
+
+- **Voice:** deep but soft, like he is careful not to break anything.
+- **Speed:** slow. He thinks first, and you can see it.
+- **Body:** shoulders a bit forward, open face, and look at them until they answer.
+- **Try it:** "You kill people for money. Is it good money?"
+
 ## What they want from the party
 
 Advice on whether he should join the frontier regiments for the better pay.

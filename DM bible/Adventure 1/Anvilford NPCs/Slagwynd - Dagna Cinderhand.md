@@ -8,6 +8,13 @@ A female dwarf smith with burn scars on both arms. She has been working nearly w
 
 Few words, often while hammering. She respects people who wait until she is done.
 
+## How to voice her
+
+- **Voice:** low and flat, a little too loud, because she is half deaf from the hammer.
+- **Speed:** one or two words at a time.
+- **Body:** hit the table with your fist between the words. Let them wait until you're done.
+- **Try it:** "No. *(bang)* Tomorrow. *(bang)* Maybe. *(bang)* Hold this."
+
 ## What they want from the party
 
 Someone to fetch a late load of coal, or to hold the bellows for an evening.

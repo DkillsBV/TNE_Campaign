@@ -26,6 +26,14 @@ Short, dry and calm. She never raises her voice and never jokes on purpose. Coun
 
 **Only once** she sounds completely different: the first time [[Old Lepont]] dies. See his page, *He dies. A lot.*
 
+## How to voice her
+
+- **Voice:** your own voice, a bit lower, clean and clear. No accent and no roughness. Don't go high to sound like a woman.
+- **Speed:** slow. [[Old Lepont]] says twenty words in one breath, she says three and stops. Wait a second first and look at the player: that pause is half of her voice.
+- **Body:** sit up straight, keep still and don't smile.
+- **Try it:** completely flat, like a shopping list: "Huh." / "Lepont, not again. It's the fifth time this month." / "You didn't ask."
+- **The French, at his first death:** break all of the above. Softer, faster, and let your voice shake a little on "Papa ? Papa, non." When it's over, go straight back to flat.
+
 ## How she translates
 
 She never lies, but she only passes on what she thinks matters. The longer he talks, the shorter she gets.

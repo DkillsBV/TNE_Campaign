@@ -8,6 +8,13 @@ A female dwarf widow who runs The Dented Anvil. She saves a table by the hearth 
 
 Warm and bossy. Nobody leaves her table hungry or argues about it.
 
+## How to voice her
+
+- **Voice:** big, warm and from the chest. The whole room is allowed to hear it.
+- **Speed:** steady, and it leaves no room for a no.
+- **Body:** hands on your hips, and point at the chair before you say a word.
+- **Try it:** "Sit. Eat. Then you can tell me how you're going to die."
+
 ## What they want from the party
 
 Guests who pay, don't fight indoors and eat what is put in front of them.

@@ -8,6 +8,13 @@ A female halfling who came from the west and now works one of the newer fields.
 
 Bright and busy, talks while working.
 
+## How to voice her
+
+- **Voice:** bright and cheerful, a bit out of breath.
+- **Speed:** quick, with small breaks because she is lifting something.
+- **Body:** keep your hands busy and only look up at the important word.
+- **Try it:** "Hold this. No, the other end. So he says I took his water, his WATER, as if I carried it off in a bucket!"
+
 ## What they want from the party
 
 Peace with her older neighbours, starting with [[Sheafwick - Wendel Marsh|Wendel Marsh]].

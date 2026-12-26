@@ -8,6 +8,13 @@ A female halfling mother from the lost western province. Every evening she sets 
 
 Quiet and polite. She changes the subject when asked who the plate is for.
 
+## How to voice her
+
+- **Voice:** quiet and very polite, with a smile that stops too early.
+- **Speed:** normal, until somebody asks about the plate. Then a pause, and suddenly she talks about something else.
+- **Body:** keep putting things straight on the table.
+- **Try it:** "Oh, that one's just... Do you take salt? I'll get the salt."
+
 ## What they want from the party
 
 News of anyone from her old village.

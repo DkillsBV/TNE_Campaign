@@ -74,7 +74,7 @@ Small and brown from the sun, with a white moustache that moves before the words
 
 Very fast, all in one breath, with the words stuck together. Play it completely seriously.
 
-**The voice:** Channing Tatum as Gambit in *Deadpool & Wolverine*. Low, smooth and far too confident for a man in a straw hat. He thinks he is the coolest person on the river, and he leans on his pole as if somebody is painting him.
+**The voice:** Channing Tatum as Gambit in *Deadpool & Wolverine*. Rough, breathy and far too confident for a man in a straw hat. He thinks he is the coolest person on the river, and he leans on his pole as if somebody is painting him.
 
 **The accent:** a very heavy French accent, everywhere, as if he barely speaks the language. "Th" becomes "z" and the "h" disappears. Only MANAMAJEFF and his OUTTAHERE stay exactly as they are.
 
@@ -86,6 +86,14 @@ Very fast, all in one breath, with the words stuck together. Play it completely 
 4. **He speaks Common.** Comprehend Languages works perfectly, and changes nothing. If someone reads his thoughts, he thinks the same way he talks.
 
 An Insight check never gives the meaning, only the feeling: he means it, and he is worried about them.
+
+## How to voice him
+
+- **Voice:** rough and breathy, with the heavy French accent on top. Let the breath do most of the work, because a rough voice can wreck your throat over a whole session. Keep some water next to you.
+- **Speed:** all in one breath, except for the one clear word.
+- **Body:** hunch over and wave your hands all the time. When he goes quiet, the hands stop too.
+- **Try it:** "Me, I fohl een ze ree-VAIR... evree DAY!"
+- **Switching to [[Hild]]:** change your posture first (sit up, hands still), breathe, and then talk. The voice follows.
 
 ## Teaser for the players
 

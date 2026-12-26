@@ -23,6 +23,13 @@ She captures the party and lets them go because, in her eyes, they are too weak 
 
 What the party learns: she is far stronger than they are, she knows who they are (the Vaskor power she already carries tells her), and she lets them walk away.
 
+## How to voice her
+
+- **Voice:** calm, polite and almost friendly. Never shout. The room gets quiet for her.
+- **Speed:** very slow. Nobody has ever interrupted her, so she doesn't expect it.
+- **Body:** chin up, move as little as you can, and look just over their heads. Look straight at one player only when it's that player's turn to fall.
+- **Try it:** "You did your best. I could tell. That is what makes it so sad."
+
 ## Later fight (party level 5): full stat block
 
 Homebrew. Built for 5 level-5 players as a solo boss, roughly CR 9. Her power comes from [[Vaskor, the Stolen Crown]]; see [[The Price of the First Crown]].

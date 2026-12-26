@@ -8,6 +8,13 @@ A human woman who commands a group of new levies and a few veterans.
 
 Clipped and tired. She softens when talking about her recruits.
 
+## How to voice her
+
+- **Voice:** hard and a bit hoarse from shouting all day.
+- **Speed:** short bits, half sentences. When she talks about her recruits it gets slower and softer.
+- **Body:** stand straight and rub your eyes when you think nobody is looking.
+- **Try it:** "Shields up. Again. No. Again. ... He's seventeen, that one. Told me he was twenty."
+
 ## What they want from the party
 
 Someone to spar with her recruits, or carry a message to [[Commander Torgrim Ashvein]].

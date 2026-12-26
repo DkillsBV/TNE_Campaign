@@ -12,6 +12,13 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 
 **Still to rework:** the stat block below was written for a fragment of him behind a seal, not for his real body.
 
+## How to voice him
+
+- **Voice:** low and quiet, nearly a whisper, and very sure. He never asks for anything, he tells you what you are going to do. Keep him smoother than [[Vashtera Aupeth III]]: she is polite, he is close.
+- **Speed:** slow, without any hurry. Leave a silence after every order, as if you're waiting for them to do it.
+- **Body:** sit completely still, and slowly lower your hand when somebody has to kneel.
+- **Try it:** "You're tired of choosing. I know. Give it to me."
+
 ## Stat block
 
 **Vaskor, Fragment of the Stolen Crown**

@@ -8,6 +8,13 @@ A dwarf child who lives at The Dented Anvil and has decided that the party are h
 
 Endless questions, and very serious about all of them.
 
+## How to voice Pip
+
+- **Voice:** your own voice, just lighter. No squeaky child voice, because Pip is dead serious.
+- **Speed:** one question after the other, without waiting for the answer.
+- **Body:** look up at them, even when you're sitting, and nod very seriously at everything.
+- **Try it:** "Does it hurt when you do magic? Does it hurt HIM? Can it hurt a goose?"
+
 ## What they want from the party
 
 To see a real spell or a real sword, and to be allowed to come along.

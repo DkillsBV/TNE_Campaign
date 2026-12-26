@@ -8,6 +8,13 @@ An older male orc in the frontier regiments who joined for the wages and stayed 
 
 Slow, amused and blunt.
 
+## How to voice him
+
+- **Voice:** deep, from the belly, with a laugh that never fully comes out.
+- **Speed:** slow. He has time.
+- **Body:** sit back, legs wide, and roll a die in your hand while you talk.
+- **Try it:** "You're holding your sword like it owes you money. Sit. Roll."
+
 ## What they want from the party
 
 A game of dice, and a promise to look out for the young ones.
