@@ -21,6 +21,8 @@ She uses it on her first turn. The fight is meant to be lost.
 
 She captures the party and lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
 
+**What changes her mind:** after the fight at the seal she tries to win them over, because they are defiant and strong-willed. See [[After the seal - Three quests]].
+
 What the party learns: she is far stronger than they are, she knows who they are (the Vaskor power she already carries tells her), and she lets them walk away.
 
 **The one thing that shocks her:** [[Old Lepont]] and [[Hild]] throwing hundreds of her soldiers into the air, right before she arrives. See [[Encounter - Vashtera's finishing blow]].

@@ -4,7 +4,7 @@ ONLY FOR THE DM · 11 rooms · About 3 sessions plus the finale · 5 players, le
 
 ## How it works
 
-The entrance is the cave on the small island in the lake on the border between [[Empire of Am Aupeth]] and [[Cangansov]], north-west of the capital. The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through rooms 1 to 10 and reach **level 4** just before the fight at the seal. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
+The entrance is the cave on the small island in the lake on the border between [[Empire of Am Aupeth]] and [[Cangansov]], north-west of the capital. A beam of purple light rises from it, and that is what draws the party there. The dungeon leads down to the seal. Rooms 5, 6 and 7 form a loop, so the players choose their route. The party uses milestone leveling: they stay **level 3** through rooms 1 to 10 and reach **level 4** just before the fight at the seal. They get a long rest after room 4 and after room 8. Enemies other than the Imperial soldiers use official 5.5e (2024) stat blocks.
 
 ## 1. The Gate (puzzle + combat)
 
@@ -69,6 +69,7 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 - **Start of the fight:** [[Vashtera Aupeth III]] breaks the seal so that Vaskor can power her up. For a moment she looks scared. She then uses magic to teleport the party outside.
 - **Combat:** the fight happens outside. Use her stat block, but at level 4 leave out Decree of the Motherhouse, and give her only 1 Legendary Action per round and 1 Legendary Resistance.
 - **Half HP (75):** she teleports herself and the party away, to the capital of [[Empire of Am Aupeth]]. There she tries to win them over.
+- **Why she doesn't knock them all out again:** they hurt her and would have killed her. Knocking them out the way she did in the first battle takes too much time, so she gets out instead.
 
 Continue with [[After the seal - Three quests]].
 

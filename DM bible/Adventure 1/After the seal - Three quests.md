@@ -6,7 +6,9 @@ The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupe
 
 ## 1. Get out of the capital
 
-Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side.
+Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side, because they are defiant and strong-willed. That is what changed her mind: before, they were too weak to matter.
+
+**Why they can't just attack her:** she is at half HP, but her army is all around her, and they saw at Anvilford what that army can do. They know they can't take it.
 
 - **Roleplay:** her offer. She doesn't need an answer today, and she doesn't believe that anyone says no.
 - **Meet [[Isaveth Aupeth]]:** this is where the party gets to know her and like her, before the tea. She can't act against her mother's word, so she never says that she is helping. She leaves a door unlocked, a key on a table and a map where they will find it.
@@ -21,10 +23,13 @@ A muster camp where the army is gathering.
 
 - **Stealth or disguise:** get in without being noticed.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
+- **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part.
+- **When it leaves:** in three weeks.
 - **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
 - **Success:** all three answers.
 - **Failure:** they get out with only what they found.
+- **On the way through:** the party warns [[Cangansov]] too. That is why it fights along in the second battle.
 
 ## 3. Relay it to Unton and Grael
 
