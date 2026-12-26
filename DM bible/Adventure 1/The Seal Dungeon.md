@@ -51,6 +51,8 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 
 [[Vaskor, the Stolen Crown]] speaks. He offers each character something and repeats things they said earlier. Pass notes, so the others don't know who accepts.
 
+**When he gets to Kairos,** he goes quiet for a moment. "You smell familiar." He doesn't know why. It is **Alkeides**, his own other half and the patron of Kairos (see [[Vaskor fight]]).
+
 **Vaskor's Favour.** Whatever he offers, accepting is not dangerous. Anyone who accepts gets the Favour:
 
 - **Now:** **+3 to every damage roll** (weapons and spells). It lasts through rooms 10 and 11 and until the party chooses to fight [[Vashtera Aupeth III]] at Anvilford.

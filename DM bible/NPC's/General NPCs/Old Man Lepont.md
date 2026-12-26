@@ -42,7 +42,7 @@ He only says it once, and only if somebody asks him why he was so angry. This ti
 
 ### Kairos
 
-The good half isn't dead. It is **Alkeides**, the patron of Kairos. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
+The good half isn't dead. It is **Alkeides**, the patron of Kairos. Alkeides is a demonic being, just like Kairos thinks, but not every demon is bad. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
 
 - **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
 - **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.

@@ -6,7 +6,7 @@ The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupe
 
 ## 1. Get out of the capital
 
-Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side, because they are defiant and strong-willed. That is what changed her mind: before, they were too weak to matter.
+Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side, because they are defiant and strong-willed. That is what changed her mind: before, they were too weak to matter. Most of them aren't human, and normally that is reason enough for her to get rid of them. But [[Vaskor, the Stolen Crown]] wants them, and what he wants counts for more than her own rules.
 
 **Why they can't just attack her:** she is at half HP, but her army is all around her, and they saw at Anvilford what that army can do. They know they can't take it.
 
@@ -52,12 +52,14 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 
 **Vaskor's Favour:** every character who accepted his offer in room 9 of [[The Seal Dungeon]] deals **-3 damage on every damage roll** (minimum 0) for this whole battle. Those who refused are unaffected.
 
-- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent, with the [[Kingdom of Taginumn]] leading the way.
+- **Fighting on their side:** [[Unton]], [[Cangansov]], [[Grael]] and all of Grael's allies. Grael is on good terms with almost every nation, so convincing the senate brings in most of the continent.
+- **[[Kingdom of Taginumn]] always comes on time** and leads the way, whatever the senate decides. It offered [[Unton]] an alliance long ago. The vote is about Grael and the others.
+- **Not everybody has an army,** so each nation helps in its own way: [[Ins]] brings food and siege engineers, [[Lansoomeshiz]] scouts and traps, [[Everg]] weapons and smiths, and [[Firk]] supplies.
 - Without a majority, Grael and its allies only come once [[Unton]] has nearly fallen. They come in **full force**, but in **stages**, closer nations first:
 
 | Stage | Who arrives |
 |---|---|
-| 1 | [[Kingdom of Taginumn]], [[Firk]], [[Wesch]] |
+| 1 | [[Firk]], [[Wesch]] |
 | 2 | [[Grael]], [[Baval pen]], [[Ins]], [[Virk]] |
 | 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]], [[Tuis]] |
 
