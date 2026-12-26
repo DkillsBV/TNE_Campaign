@@ -4,7 +4,9 @@ Party: 5 players, around level 10 (give or take). Built as a solo boss, roughly 
 
 ## The setup
 
-He is not free. The party fights a **fragment of him** pushing through the weakening Dravethis seal, inside a ring of runes at the scar in [[Empire of Am Aupeth]]. This keeps him dangerous and beatable without killing a being the Senate needed five seals to hold. See [[The Price of the First Crown]] for his link to [[Vashtera Aupeth III]].
+The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [[Vashtera Aupeth III]] died there was no seal left, all his parts gathered at the cave in the [[Frostscale Range]], and there he got a true physical form. See [[After the seal - Three quests]] for that moment and [[The Price of the First Crown]] for his link to her.
+
+**Still to rework:** the two ways to win and the stat block below were written for a fragment of him behind a seal, not for his real body.
 
 Two ways to win:
 1. **Re-bind him:** at the end of each round, a character can use an action to make a DC 17 Arcana or Religion check on the seal. Four successes in total bind the fragment again.
