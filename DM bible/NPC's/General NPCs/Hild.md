@@ -71,7 +71,7 @@ If someone laughs *at* him and not with him, she stops the ferry in the middle o
 
 She almost never fights. In both battles of Anvilford she carries people onto the ferry, two at a time, and soldiers from either side who look at her decide to be somewhere else.
 
-**The one exception:** in the first battle of Anvilford she and [[Old Man Lepont]] unleash their real power for one round. He dies, she doesn't. She carries his body away, and after the party is captured her power scares away everyone who is left. That is how she saves the town. See [[Encounter - Vashtera's finishing blow]].
+**The one exception:** in the first battle of Anvilford she and [[Old Man Lepont]] unleash their real power for one round. He dies, she doesn't. She carries his body away, and after the party is captured the soldiers who are left attack her. The rule is not to intervene, but this is self-defence, so her power scares all of them away. That is how she saves the town. In the second battle nobody attacks her, so she doesn't intervene. See [[Encounter - Vashtera's finishing blow]].
 
 ## Idea: her oath (not final)
 

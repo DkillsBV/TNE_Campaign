@@ -76,7 +76,7 @@ Then it is quiet. For the first time there is nobody left in front of the party.
 
 **Then the line parts, and he sees her.** He tears himself loose from Hild and runs straight at her with his pole. By then she has her face under control again, and she doesn't even slow down. She raises one hand, and he falls. The death is an act: he and Hild both know they can't die, and he is a joker who loves a good exit. The party doesn't know that. For them this is his first death, so play it completely straight: his last words, and then Hild's act (see [[Old Man Lepont]], *He dies. A lot.*). Then Hild, who is very, very strong, picks up his body and carries it away. Only after that does Vashtera look at the party.
 
-**Why Hild holds him back:** they are the will of the gods, and this is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
+**Why Hild holds him back:** they are the will of the gods, and their rule is not to intervene. This is not a fight that the gods may win for the party. He knows that. For one round he doesn't care.
 
 ## Vashtera's entrance
 
@@ -90,7 +90,7 @@ Then she uses **Decree of the Motherhouse** (first-battle version: no roll and n
 - **Their gear** is in the cave with the seal, where she has people. They took it there so the party would be weak.
 - After the questioning she lets them go, because in her eyes they are too weak to matter (see [[Vashtera Aupeth III]] for her reasons, and [[The Price of the First Crown]] for the larger story). She tells no one, so to her own soldiers and everyone else they are escaped prisoners, and the soldiers try to stop them.
 - **What leads them to the seal:** once they are out, they see a beam of purple light in the north. It comes from the cave on the island, where the seal is being opened (see [[The Seal Dungeon]]). If they don't go there, a patrol drives them towards it.
-- **Why Anvilford still stands afterwards:** [[Hild]]. [[Vashtera Aupeth III]] is gone with the party, because she thinks the town is already hers and her soldiers can do the rest. But [[Old Man Lepont]] is the only one who died. Hild is still there, and her power scares away every enemy group that is left. She finishes what the players started. The more groups the party defeated, the less there is left to do and the less damage the town takes. The party doesn't see this and only hears about it later.
+- **Why Anvilford still stands afterwards:** [[Hild]]. [[Vashtera Aupeth III]] is gone with the party, because she thinks the town is already hers and her soldiers can do the rest. But [[Old Man Lepont]] is the only one who died. Hild is still there, and the soldiers make the mistake of attacking her. The rule is not to intervene, but this is self-defence: her power scares away every enemy group that is left. She finishes what the players started. The more groups the party defeated, the less there is left to do and the less damage the town takes. The party doesn't see this and only hears about it later.
 - Leave them one clue from the clue ladder in [[The Price of the First Crown]].
 
 ## Notes
