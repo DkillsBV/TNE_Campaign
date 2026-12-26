@@ -145,7 +145,7 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 
 ## He dies. A lot.
 
-Like Loki, he dies dozens of times during the campaign, and he always comes back. The next time they meet him he is simply there, with the same boat, the same hat and no explanation. As far as he knows, everybody does this.
+Like Loki, he dies dozens of times during the campaign, and he always comes back. The next time they meet him he is simply there, with the same boat, the same hat and no explanation. He knows very well that he can't die. He just loves a good exit.
 
 - **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river.
 - **After that, it gets sillier every time.** By the fifth death nobody should even stand up.
@@ -167,7 +167,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** it is all an act. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops the rope, falls on her knees at the edge of the boat and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
+- **The first death:** it is all an act, and he asked her to do it. He may be a deity, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops the rope, falls on her knees at the edge of the boat and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
 | What you say | How it sounds | What it means |
 |---|---|---|
@@ -175,7 +175,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 | "Tu n'avais pas fini ton histoire." | Tuu na-VEH pah fee-NEE toh nees-TWAHR. | You hadn't finished your story. |
 | "Reviens. S'il te plaît, reviens." | Ruh-VYEH. Seel tuh PLEH, ruh-VYEH. | Come back. Please, come back. |
 
-Then she takes his hat out of the water, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "It was his first time with you. He likes it when I make an effort."
+Then she takes his hat out of the water, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
 
 - **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."
