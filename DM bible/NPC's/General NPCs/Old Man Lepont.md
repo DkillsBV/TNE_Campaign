@@ -194,7 +194,7 @@ Nothing. One coin each for the crossing, and somebody to talk to. If they sit do
 
 He almost never fights. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
 
-**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round. After it, when the party is already gone, he gets up again and finishes what the players started: the two of them deal with the soldiers that are still left. That is why the town is still there for the second battle.
+**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round. He stays dead until the party meets him again. [[Hild]] doesn't die: when the party is already captured, her power scares away the soldiers that are still left. That is why the town is still there for the second battle.
 
 ## He dies. A lot.
 
