@@ -15,7 +15,7 @@ The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]]
 
 ## Before the battle: Anvilford
 
-- The party spends about an hour of real time roleplaying in Anvilford, gathering information. Use the adventure 1 clues from [[The Price of the First Crown]] as rumours: empty border villages with tables still set, good harvests in annexed land, officials who speak of the Empress as if her word were already law.
+- The party spends about an hour of real time roleplaying in Anvilford, gathering information. Use the level 1 to 3 clues from [[The Price of the First Crown]] as rumours: empty border villages with tables still set, good harvests in annexed land, officials who speak of the Empress as if her word were already law.
 - Unton is arming against Am Aupeth (see [[Unton]]), so locals will be nervous, and refugees from the lost western province can tell stories.
 - The Ironfield holds a large army of Unton soldiers, mostly dwarves, with human levies and a few orcs in the frontier regiments.
 - The Unton army fights. The enemy army crosses the border and the Unton soldiers hold the line against it, so the party fights alongside them, not alone. Unton's veterans handle most of the army and take real losses, which keeps the 100 enemies in the party's sector from being joined by the rest.

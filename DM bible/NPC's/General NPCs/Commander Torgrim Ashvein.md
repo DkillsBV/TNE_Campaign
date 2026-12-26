@@ -39,7 +39,7 @@ Short, flat sentences. He trusts people who show him something and not people wh
 
 ## What he knows
 
-Use the adventure 1 clues from [[The Price of the First Crown]] as his rumours, and let him confirm the party's own findings:
+Use the level 1 to 3 clues from [[The Price of the First Crown]] as his rumours, and let him confirm the party's own findings:
 - Villages across the border are empty with the tables still set.
 - The fields in annexed land have never been this good.
 - Am Aupeth soldiers fight harder than any conscript should.

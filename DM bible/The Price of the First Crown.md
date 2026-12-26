@@ -1,4 +1,4 @@
-ONLY FOR THE DM · Secret lore behind [[Vashtera Aupeth III]] · Covers adventures 1 and 2
+ONLY FOR THE DM · Secret lore behind [[Vashtera Aupeth III]]
 
 This is a proposal. Change anything that doesn't fit your world.
 
@@ -20,14 +20,14 @@ She presents as a priestess of the Motherhouse and casts as a cleric, but her sp
 
 To keep growing the empire, so that Vaskor is always fed and her line is never cut off. She spares the level-3 party because they are too weak to be worth feeding to it or fearing.
 
-## Clues, adventure 1 (party level 1 to 3)
+## Clues (party level 1 to 3)
 
 1. A refugee or trader says the border villages are not burning. They are simply empty, with tables set.
 2. The harvest in annexed lands is the best in years, even where the people are gone.
 3. A Handmaiden-Governor's officials speak of the Empress as if her word were already law, even before it is spoken.
 4. Meeting Vashtera: she wins without effort, spares them, and says nothing about the source of her power.
 
-## Clues, adventure 2 (party level 3 to 5)
+## Clues (party level 3 to 5)
 
 1. The party finds the crown with the empty jewel settings in old paintings and carvings.
 2. A defector or hidden record from the Motherhouse names "the price of the first crown" and the year of the vanishing.
