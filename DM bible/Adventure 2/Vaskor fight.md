@@ -35,7 +35,7 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 Medium Fiend (Demon), Lawful Evil
 
 - **AC** 19 (bone-white plate)
-- **HP** roll **32d8 + 192**
+- **HP** roll **32d8 + 192** (avg 336)
 - **Speed** 30 ft
 - **Initiative** +12 (22)
 
@@ -54,18 +54,18 @@ Medium Fiend (Demon), Lawful Evil
 **Traits**
 - **The Five Holes.** Five holes in his crown glow red. Count the damage he has taken. At 60, 120, 180, 240 and 300 damage, one of them goes dark, and he loses what it gave him. See the table below.
 - **Legendary Resistance (3/Day).** If he fails a saving throw, he can choose to succeed instead. *(Memory)*
-- **Bleeding Cloak.** The ground within 10 ft of him is covered in red. It is Difficult Terrain for his enemies, and an enemy that starts its turn there takes **2d6** necrotic damage. *(Essence)*
+- **Bleeding Cloak.** The ground within 10 ft of him is covered in red. It is Difficult Terrain for his enemies, and an enemy that starts its turn there takes **2d6** (avg 7) necrotic damage. *(Essence)*
 - **The Calm Breaks.** Once three lights are dark he stops standing still, and he can use Horns.
 - **His Other Half.** The first time in a round that Kairos damages him, his eyes flicker. He can't take reactions until the start of his next turn. He doesn't know why. It is **Alkeides**.
-- **He Can't Be Killed.** At 0 HP he drops to one knee. He can't do anything, and damage does nothing to him. At the start of his next turn he stands up again with **10d8 + 5** HP and all five lights dark. He keeps doing that until Alkeides merges with him.
+- **He Can't Be Killed.** At 0 HP he drops to one knee. He can't do anything, and damage does nothing to him. At the start of his next turn he stands up again with **10d8 + 5** (avg 50) HP and all five lights dark. He keeps doing that until Alkeides merges with him.
 
 **Actions**
 - **Multiattack.** He makes three attacks, using Closed Fist or Red Rag in any combination.
-- **Closed Fist.** Melee Attack Roll: +11, reach 5 ft. Hit: **2d8 + 6** bludgeoning damage plus **2d6** necrotic damage.
-- **Red Rag.** A strip of his cloak shoots out. Ranged Attack Roll: +11, range 60 ft. Hit: **2d10 + 6** necrotic damage, and he can pull the target up to 20 ft straight towards him.
+- **Closed Fist.** Melee Attack Roll: +11, reach 5 ft. Hit: **2d8 + 6** (avg 15) bludgeoning damage plus **2d6** (avg 7) necrotic damage.
+- **Red Rag.** A strip of his cloak shoots out. Ranged Attack Roll: +11, range 60 ft. Hit: **2d10 + 6** (avg 17) necrotic damage, and he can pull the target up to 20 ft straight towards him.
 - **Dominion (Recharge 5-6).** He opens one fist and slowly lowers his hand. Each creature of his choice within 30 ft makes a DC 19 Wisdom save. On a failed save, the player chooses: *(Mind)*
   - **Kneel:** the character is prone and can't make attacks until the end of its next turn.
-  - **Bleed:** the character stays standing and takes **4d10** psychic damage.
+  - **Bleed:** the character stays standing and takes **4d10** (avg 22) psychic damage.
 
 **Reactions**
 - **The Big Shoulder.** When an attack hits him, he turns his left shoulder into it and reduces the damage by 15. *(Body)*
@@ -73,8 +73,8 @@ Medium Fiend (Demon), Lawful Evil
 **Legendary Actions** (3 per round, one at the end of another creature's turn)
 - **Stand Still (1 action).** He looks at one creature within 60 ft. It makes a DC 19 Wisdom save or has speed 0 and can't take reactions until the start of its next turn.
 - **Out of the Red (1 action).** He sinks into the red under his cloak and rises somewhere else, in a free space he can see within 30 ft.
-- **Horns (1 action, once per round, only after The Calm Breaks).** He moves up to 30 ft in a straight line. The first creature he reaches makes a DC 19 Strength save or takes **2d8 + 6** piercing damage and is prone.
-- **Burning Eyes (2 actions).** The red in his eyes bursts out in a 30-ft cone. Each creature in it makes a DC 19 Dexterity save, taking **6d8** fire damage on a failed save, or half as much on a success. *(Power)*
+- **Horns (1 action, once per round, only after The Calm Breaks).** He moves up to 30 ft in a straight line. The first creature he reaches makes a DC 19 Strength save or takes **2d8 + 6** (avg 15) piercing damage and is prone.
+- **Burning Eyes (2 actions).** The red in his eyes bursts out in a 30-ft cone. Each creature in it makes a DC 19 Dexterity save, taking **6d8** (avg 27) fire damage on a failed save, or half as much on a success. *(Power)*
 
 ## The five lights
 
@@ -102,4 +102,4 @@ If one hit takes him past two of those numbers, two lights go dark.
 - **Dominion:** use it in the first round, so everybody sees what he is. After that only when it recharges. Nobody loses a turn without choosing it.
 - **If the party is low,** spread his three attacks over different characters.
 - **HP:** high for CR 16, on purpose. He loses a power every 60 HP, and he has to survive long enough for the party to see them.
-- **Level 9:** roll 27d8 + 162 for his HP and put a light out every 50 damage. **Level 11 or 12:** roll 37d8 + 222 and put one out every 70 damage.
+- **Level 9:** roll 27d8 + 162 (avg 283) for his HP and put a light out every 50 damage. **Level 11 or 12:** roll 37d8 + 222 (avg 388) and put one out every 70 damage.
