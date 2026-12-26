@@ -27,6 +27,8 @@ They don't say his name. The place where it should be is scratched out from the 
 
 **What he made of it.** The gods worked together once, so they can act when they want to. They built this, it broke, and they never came back to look. For him that was the proof: they aren't refusing to answer, they aren't even watching. He copied the last panel by hand and gave the drawings to his engineers as his own design. They don't know where it comes from.
 
+**What he couldn't know.** Somebody did come to look: [[Old Man Lepont]], who carries the will of the twelve, checked the seal. Nobody saw him do it, so Voss has no way of knowing that he is wrong.
+
 He does not serve Vaskor and never did. What he misses is that he is doing the same thing: living off people who give up their say.
 
 **For the party:** the engravings are the best clue in the adventure. They show what the armor is, how it can be broken, and that Voss has known the truth about the gods all along.

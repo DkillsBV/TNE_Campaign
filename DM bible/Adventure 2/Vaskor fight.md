@@ -8,6 +8,8 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 
 **How it ends:** they can't simply kill him. The fight ends when **Alkeides**, the patron of Kairos and the good part of Vaskor, merges with him and the two become one again. What happens after that is not decided yet.
 
+**Why the gods don't seal him again:** they can't. [[Old Man Lepont]] carries their will now. The first time they sealed Vaskor, he didn't have it yet.
+
 **Old Man Lepont:** he and [[Hild]] are there for the merge, at the edge of it. He finally understands who he has been dealing an extra card to all this time. See [[Old Man Lepont]], *Why he hates Vaskor*.
 
 **Still to rework:** the stat block below was written for a fragment of him behind a seal, not for his real body.
@@ -22,7 +24,7 @@ The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [
 ## Stat block
 
 **Vaskor, Fragment of the Stolen Crown**
-Medium Fiend (origin unknown), Lawful Evil
+Medium Fiend (Demon), Lawful Evil
 
 - **AC** 18 (bone-white plate, pale as the crown)
 - **HP** 285 (30d8 + 150)

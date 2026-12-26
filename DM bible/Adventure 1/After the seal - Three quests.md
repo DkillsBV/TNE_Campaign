@@ -23,7 +23,7 @@ A muster camp where the army is gathering.
 
 - **Stealth or disguise:** get in without being noticed.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
-- **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part.
+- **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part. This time the orcs are there too: [[Empire of Am Aupeth]] forces them to fight as shock troops.
 - **When it leaves:** in six months. It has to come together from all over the empire first. [[Vashtera Aupeth III]] has no allies, so she has to do it all with her own soldiers. That is why she can't strike while the others are finding each other.
 - **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
@@ -64,6 +64,8 @@ Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **
 | 3 | [[Everg]], [[Lansoomeshiz]], [[Walingand]], [[Untore]], [[Tuis]] |
 
 [[Manorn nore]] only comes if [[Cangansov]] falls.
+
+**The orcs:** the army of the first battle was all human. In this one the orcs of [[Empire of Am Aupeth]] come along, forced to the front as shock troops. They get nothing for it, not even citizenship, so the party can talk them into changing sides.
 
 **The purple beam:** until now you could only see the beam from the seal from close by. From the moment they fight [[Vashtera Aupeth III]] here, the entire world can see it. It is the same beam from the same place, only much bigger, as if [[Vaskor, the Stolen Crown]] can finally use all his power.
 

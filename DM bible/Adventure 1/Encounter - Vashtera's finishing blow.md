@@ -24,7 +24,7 @@ The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]]
 
 ## The forces
 
-All human, all melee only, no ranged attacks. About 100 soldiers on the battlefield in total:
+All human (the orcs only come with the big army, in the second battle), all melee only, no ranged attacks. About 100 soldiers on the battlefield in total:
 
 - 70 [[Imperial Conscript]] (1 HP each)
 - 25 [[Imperial Shieldbearer]] (1 HP each)

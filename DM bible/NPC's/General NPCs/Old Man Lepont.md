@@ -10,7 +10,7 @@ He has told everyone his real name. Nobody caught it. People call him Old Man Le
 
 ## What he really is
 
-The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
+The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. He went to check the seals himself. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
 Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again. Both of them stopped ageing the day he did.
 
@@ -30,6 +30,10 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
+Back then the twelve still had their will themselves, because he didn't carry it yet. Now he does, and that is why they can't seal Vaskor a second time.
+
+It is also the big difference between the two of them. Divine power can only be given by the One, never gained. Old Man Lepont was given it. Vaskor tried to gain it, and that made him a demon.
+
 Old Man Lepont carries the will of the twelve, so he carries what they wished to do that day and couldn't. It comes with their anger, and with their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
 
 It is also why he loses himself when he sees [[Vashtera Aupeth III]]: she is breaking open the last seal, so everything they couldn't stop back then is starting again.
@@ -42,7 +46,7 @@ He only says it once, and only if somebody asks him why he was so angry. This ti
 
 ### Kairos
 
-The good half isn't dead. It is **Alkeides**, the patron of Kairos. Alkeides is a demonic being, just like Kairos thinks, but not every demon is bad. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
+The good half isn't dead. It is **Alkeides**, the patron of Kairos. Alkeides is a demonic being, just like Kairos thinks, because he became a demon together with Vaskor. But not every demon is bad. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
 
 - **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
 - **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.
@@ -163,7 +167,7 @@ Read them as fast as you can, and slow down only for the word in capitals.
 
 At the first crossing he gives them their change: one old coin with an empty jewel setting. It is [[Vaskor, the Stolen Crown]]'s symbol. He knows exactly what it is, and he wants it out of his boat. All he says is that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
 
-The party is disarmed when they are captured, so put the coin with their gear in room 2. If they gave it away or forgot it, the bridge still works the normal way.
+The party is disarmed when they are captured, so put the coin with their gear in room 1. If they gave it away or forgot it, the bridge still works the normal way.
 
 ## His cards
 
