@@ -40,6 +40,8 @@ Very fast, all in one breath, with the words stuck together. Play it completely 
 
 **The voice:** Channing Tatum as Gambit in *Deadpool & Wolverine*. Low, smooth and far too confident for a man in a straw hat. He thinks he is the coolest person on the river, and he leans on his pole as if somebody is painting him.
 
+**The accent:** a very heavy French accent, everywhere, as if he barely speaks the language. "Th" becomes "z" and the "h" disappears. Only MANAMAJEFF and his OUTTAHERE stay exactly as they are.
+
 **The mix:** he is part Gambit, part Deadpool. The cards and the swagger come from Gambit. The jokes at the worst possible moment, and acting as if he knows this is a story, come from Deadpool.
 
 1. **One word per speech is clear**, and it is always the most worrying one. Say it slowly and look at one player. Then laugh and go on.
@@ -95,20 +97,20 @@ For any moment:
 
 - **Meeting someone:** hand on the chest. "MANAMAJEFF."
 - **Pushing off from the bank:** "Whooooahmabouttamakeanamefamaself OUTTAHERE!"
-- **When somebody doesn't pay:** "Yagivemebupkis! BUPKIS!" Then he takes them across anyway.
+- **When somebody doesn't pay:** "Yougiveme nussing! NUSSING!" Then he takes them across anyway.
 - **When Hild translates:** he nods, very pleased, as if that was exactly what he said.
 
 For the warnings:
 
 Read them as fast as you can, and slow down only for the word in capitals.
 
-- **BRIDGE:** "Ahnowyoukeepdat, keepdat, donspendit, yagonnaneedit forda... BRIDGE. Heheh! Yagotniceboots!"
-- **WALKING:** "Wenitallgoquiet, donwatchda sojers, nono, youwatchda wun whosa... WALKING. Heh! Whosgotda soup?"
-- **LETTERS:** "Ahtellya deyopenemall, eryoneofem, allda... LETTERS. Heheheh! Mindda step!"
-- **FALLS:** "Erytime sumbody, anybody, rightnexttoher... FALLS. Shegetsbetta! Heheh! Tieyoshoes!"
-- **TEA:** "Datgirl, shesagoodgirl, youdrinkit wileitswarm, da... TEA." This time he doesn't laugh.
-- **CAVE:** "Hesupdere, hesallupdere, wayupinda wite, inda... CAVE. Hah! Coldonda feet!"
-- **PRAYS:** "Goodboy, politeboy, budyouwatchim wenhe... PRAYS. Heheh! Niceday forit!"
+- **BRIDGE:** "Zatwun youkeepeet, keepeet, non non donspendeet, eetiz forze... BRIDGE. Ohoho! Nizeboots!"
+- **WALKING:** "Wenitgo allquiet, donlook atze soldats, non, youlook atze wun 'ooiz... WALKING. Ohoho! 'Ooaz ze soup?"
+- **LETTERS:** "Zeyopen zemall, evrywun, tout, allze... LETTERS. Ohohoho! Attention, zestep!"
+- **FALLS:** "Evrytime sumwun, anywun, rightnext to 'er... FALLS. Shegetbettair! Ohoho! Tieyourshoes!"
+- **TEA:** "Zatgirl, sheeza goodgirl, youdrinkeet wileitiz 'ot, ze... TEA." This time he doesn't laugh.
+- **CAVE:** "'Eezupzere, 'eezall upzere, wayup inze white, inze... CAVE. 'Ah! Coldfor zefeet!"
+- **PRAYS:** "Goodboy, politeboy, butyou watch'im wen'ee... PRAYS. Ohoho! Goodday foreet!"
 
 ## The coin
 
@@ -170,6 +172,19 @@ When the party needs it, he gives them a pep talk: after a lost battle, before a
 - **After a lost battle:** "Mon ami. You fall, yes? Okay. Everybody, zey fall. Me, I fall in ze river... every day! But ze floor, 'e is not your 'ouse. So. You get up."
 - **Before a big fight:** "She is big. She is... 'ow you say... not nice. But she is alone, non? And you, you 'ave four idiots. Four! I put all my money on ze idiots."
 - **After [[Isaveth Aupeth]] is taken:** "Ze girl, she make you ze tea. Now she is gone, and ze tea, 'e is still 'ot. So why you sit 'ere? Go. Go get 'er."
+
+### For any moment
+
+- **Somebody keeps missing:** "You miss. You miss again. Okay! Now you know all ze places where 'e is not."
+- **Bad dice all night:** "Ze little stone wiz ze numbers, she does not like you today. So? You do not marry 'er. You srow 'er again."
+- **Somebody was down and is up again:** "You were dead a little bit, non? And? Nobody 'as to know. Your 'air is still good."
+- **They are afraid:** "You are scared. Good! Ze man who is not scared, 'e is stupid, and zen 'e is soup. Be scared. And go."
+- **They are fighting with each other:** "You are angry wiz 'im. Okay. But who carry you when you fall? Me? I am old. It is 'im."
+- **Their plan went wrong:** "Ze plan was bad. Very bad! I love it. Now you make a new one, and zis time, less fire."
+- **They lost somebody:** "I 'ave no good word for zis. Nobody 'as. So you say ze name, you drink, and tomorrow you walk for two."
+- **They don't know where to go:** "You look at ze map, you look at ze map... ze map does not walk, mon ami. Pick one. If it is wrong, zere is always a boat."
+- **Somebody thinks they aren't good enough:** "You sink ze big 'eroes, zey know what zey do? Non! Zey just do it wiz a better 'at."
+- **They won:** "You see? I said it. I said it ze 'ole time! Nobody understand me, but I SAID it."
 
 If somebody asks [[Hild]] what he said: "You heard him."
 
