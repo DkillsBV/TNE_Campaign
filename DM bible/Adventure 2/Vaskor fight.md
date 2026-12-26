@@ -6,11 +6,9 @@ Party: 5 players, around level 10 (give or take). Built as a solo boss, roughly 
 
 The fight takes place on [[Navaerith]]. Exactly where is not decided yet. When [[Vashtera Aupeth III]] died there was no seal left, all his parts gathered at the cave in the [[Frostscale Range]], and there he got a true physical form. See [[After the seal - Three quests]] for that moment and [[The Price of the First Crown]] for his link to her.
 
-**Still to rework:** the two ways to win and the stat block below were written for a fragment of him behind a seal, not for his real body.
+**How they win:** they can't simply kill him. The patron of Kairos has to merge with him, so the two become one again. That is the only way to "kill" him.
 
-Two ways to win:
-1. **Re-bind him:** at the end of each round, a character can use an action to make a DC 17 Arcana or Religion check on the seal. Four successes in total bind the fragment again.
-2. **Break the fragment:** reduce him to 0 HP and the fragment collapses. The seal is still weakened afterwards, so this delays the problem and does not solve it.
+**Still to rework:** the stat block below was written for a fragment of him behind a seal, not for his real body.
 
 ## Stat block
 
