@@ -229,7 +229,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 | "Tu n'avais pas fini ton histoire." | Tuu na-VEH pah fee-NEE toh nees-TWAHR. | You hadn't finished your story. |
 | "Reviens. S'il te plaît, reviens." | Ruh-VYEH. Seel tuh PLEH, ruh-VYEH. | Come back. Please, come back. |
 
-Then she picks up his hat, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
+Then she picks up his hat, holds it against her chest and says nothing for a long time. After that she lifts him up as if he weighs nothing and carries him away. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
 
 - **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."

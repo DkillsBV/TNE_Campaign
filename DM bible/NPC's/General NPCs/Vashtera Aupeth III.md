@@ -19,13 +19,13 @@ She uses it on her first turn. The fight is meant to be lost.
 
 ## Why she spares them
 
-She captures the party to question them. She wants to know who the old gnome and the goliath are who threw hundreds of her soldiers into the air ([[Old Man Lepont]] and [[Hild]]). The party doesn't know either, so they are no use to her. After that she lets them go because, in her eyes, they are simply weak, like most humans in Dragon Ball: not worth the effort. She is not afraid of them and has no more use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
+She came to take [[Anvilford — Border Town of Unton|Anvilford]], and the party is just an extra. She captures them to question them. She wants to know who the old gnome and the goliath are who threw hundreds of her soldiers into the air ([[Old Man Lepont]] and [[Hild]]). The party doesn't know either, so they are no use to her. After that she lets them go because, in her eyes, they are simply weak, like most humans in Dragon Ball: not worth the effort. She is not afraid of them and has no more use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
 
 **What changes her mind:** after the fight at the seal she tries to win them over, because they are defiant and strong-willed, and because [[Vaskor, the Stolen Crown]] wants them. See [[After the seal - Three quests]].
 
 What the party learns: she is far stronger than they are, she knows who they are (the Vaskor power she already carries tells her), and she lets them walk away.
 
-**The one thing that shocks her:** [[Old Man Lepont]] and [[Hild]] throwing hundreds of her soldiers into the air, right before she arrives. See [[Encounter - Vashtera's finishing blow]].
+**The one thing that shocks her:** [[Old Man Lepont]] and [[Hild]] throwing hundreds of her soldiers into the air, right before she arrives. Vaskor's power tells her who the party is, but it sees nothing when it looks at those two, because they carry the will of the twelve. See [[Encounter - Vashtera's finishing blow]].
 
 ## How to voice her
 
