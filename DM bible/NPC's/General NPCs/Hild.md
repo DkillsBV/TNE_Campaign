@@ -1,4 +1,4 @@
-Daughter of [[Old Lepont]] and deckhand on his ferry · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
+Daughter of [[Old Lepont]] and deckhand on his ferry · Recurring NPC, all adventures · Avoids fights, but can die in them · Homebrew (new NPC)
 
 ## Who she is
 
@@ -59,6 +59,44 @@ She doesn't fight. In both battles of Anvilford she carries people onto the ferr
 
 Warriors in Taginumn swear the **Long Oath**, a vow for life to the crown and the cold. Hild swore it too, and still she is on a ferry in the south. If someone asks her about it, she says: "I am still keeping it." Why is not decided. It could be a way to bring Taginumn into the story later.
 
-## Stats
+## When she dies
 
-She does not fight, so she has no stat block. If she ever needs one, use an official 5.5e (2024) stat block such as Warrior Veteran.
+She can do what [[Old Lepont]] can, so she comes back too. She just doesn't make a show of it.
+
+- **Her last words:** "Huh."
+- **What he does:** he claps very slowly, disappointed. "Too FAST! Where eez ze DRAH-ma?" (Too fast! Where is the drama?)
+- **When she is back:** she picks up the rope where she left it. "Where were we."
+
+## Stat block
+
+For when the players get pulled into a fight and she is standing in the middle of it. She lasts longer than he does, but she can go down.
+
+**Hild**
+Medium Humanoid (Goliath, as far as any spell can tell), Neutral Good
+
+- **AC** 12 (leather vest)
+- **HP** 52 (7d8 + 21)
+- **Speed** 35 ft
+- **Initiative** +1 (11)
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 20 (+5) | 12 (+1) | 16 (+3) | 11 (+0) | 14 (+2) | 10 (+0) |
+
+- **Skills** Athletics +7, Insight +4
+- **Senses** passive Perception 12
+- **Languages** Common, fluent French, and whatever [[Old Lepont]] speaks
+- **CR** 2 (450 XP) · **Proficiency Bonus** +2
+
+**Traits**
+- **Two at a Time.** She can carry two Medium creatures without losing any speed.
+- **No Fuss.** When she drops to 0 HP she dies straight away, without death saving throws.
+- **She Comes Back.** Her body is gone before anyone can bury it. She is alive and well the next time the party meets her.
+
+**Actions**
+- **Multiattack.** She makes two Boathook attacks.
+- **Boathook.** Melee Attack Roll: +7, reach 10 ft. Hit: 10 (1d10 + 5) piercing damage.
+- **Rope.** One Large or smaller creature within 20 ft makes a DC 15 Strength save. On a failed save it is pulled up to 15 ft toward her and falls prone.
+
+**Bonus Actions**
+- **Deal a Card (3/Day).** One creature within 60 ft regains 1d4 HP. She does it without looking.

@@ -1,4 +1,4 @@
-Ferryman · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
+Ferryman · Recurring NPC, all adventures · Avoids fights, but dies in them · Homebrew (new NPC)
 
 ## Who he is
 
@@ -150,7 +150,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 - **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river.
 - **After that, it gets sillier every time.** By the fifth death nobody should even stand up.
 - **It never helps the party.** He doesn't die to win a fight or to save somebody.
-- **Only he comes back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
+- **Only he and [[Hild]] come back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
 - **[[Hild]] keeps count.** She cuts a notch in his pole every time. If they look at the pole closely, it is almost all notches.
 
 | How he dies | His last words | What it actually is | When he is back |
@@ -261,6 +261,37 @@ If somebody asks [[Hild]] what he said: "You heard him."
 
 - How he gets from one river to the next.
 
-## Stats
+## Stat block
 
-He does not fight, so he has no stat block. If he ever needs one, use an official 5.5e (2024) stat block such as Commoner.
+For when the players get pulled into a fight and he is standing in the middle of it. He is meant to be a casualty, so he goes down fast.
+
+**Old Lepont**
+Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
+
+- **AC** 13
+- **HP** 22 (5d6 + 5)
+- **Speed** 30 ft, Swim 30 ft
+- **Initiative** +3 (13)
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| 8 (-1) | 16 (+3) | 12 (+1) | 14 (+2) | 18 (+4) | 20 (+5) |
+
+- **Skills** Insight +6, Performance +7, Sleight of Hand +5
+- **Senses** passive Perception 14
+- **Languages** Common, but nobody can tell
+- **CR** 1/2 (100 XP) · **Proficiency Bonus** +2
+
+**Traits**
+- **Beautiful Exit.** When he drops to 0 HP he dies straight away, without death saving throws. He always has time for his last words.
+- **He Comes Back.** His body is gone before anyone can bury it. He is alive and well the next time the party meets him.
+
+**Actions**
+- **Multiattack.** He makes two Flicked Card attacks.
+- **Flicked Card.** Ranged Attack Roll: +5, range 60 ft. Hit: 5 (1d4 + 3) force damage.
+- **Pole.** Melee Attack Roll: +5, reach 10 ft. Hit: 6 (1d6 + 3) bludgeoning damage.
+
+**Bonus Actions**
+- **Deal a Card (3/Day).** One creature within 60 ft regains 1d4 HP.
+
+**Watch out near [[Vashtera Aupeth III]]:** her Stolen Life works on him too. If he dies within 60 ft of her, she regains 10 HP, exactly what he warned them about.
