@@ -155,17 +155,29 @@ When the party is on the brink of losing, he comes. He doesn't save them. He giv
 
 If the party needs him outside of those moments, or he has already shown up and they need him again, roll 1d100 to see if he comes.
 
+- **He hasn't been summoned in this adventure yet:** 80 or higher.
+- **He has already been summoned in this adventure:** 95 or higher, or even only on a 100.
+
+What he does:
+
 - **He heals them a little:** 1d4 each at level 5, for example.
 - **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
 
-**Idea (not final): he does it with his cards.** He flicks a card at every character, and that is the healing. Then he throws one more. Roll 1d4 or pick:
+**Idea (not final): he deals real cards at the table.** Put an Uno deck on the table. That is the game nobody in the world can work out. Each player draws 2 cards, keeps 1 and gives the other one back. They can play it once, at any moment in this fight.
 
-| 1d4 | Card | What it does |
-|---|---|---|
-| 1 | Hearts | One character can stand up without using movement |
-| 2 | Spades | The next attack against one enemy has advantage |
-| 3 | Clubs | One enemy can't take reactions until its next turn |
-| 4 | Diamonds | It explodes in glitter. One enemy has disadvantage on its next attack |
+| Card | What it does |
+|---|---|
+| Red number | Add 1d4 damage to one hit |
+| Blue number | Add 1d4 to your AC against one attack |
+| Green number | Heal 1d4 extra |
+| Yellow number | Add 1d4 to one attack roll, check or saving throw |
+| Skip | One enemy can't take reactions until its next turn |
+| Reverse | An enemy that just hit has to roll that attack again |
+| +2 | Add 2d6 damage to one hit |
+| +4 | Add 4d6 damage to one hit |
+| Wild | Use it as any other card, except +4 |
+
+The number on the card doesn't matter, only the color. Whoever is down to one card and forgets to shout "UNO!" loses that card to him.
 
 ### Another big moment
 
@@ -178,7 +190,7 @@ Then he picks up his pole, and the next sentence is a mess again.
 ## Not decided
 
 - How he gets from one river to the next.
-- What the 1d100 has to land on for him to show up.
+- Whether the cards are an Uno deck or a normal deck.
 
 ## Stats
 
