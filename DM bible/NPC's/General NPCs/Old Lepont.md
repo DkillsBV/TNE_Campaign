@@ -160,16 +160,16 @@ He never says what they should do with the tip, and the party still has to win t
 
 ## His pep talks
 
-When the party needs it, he gives them a pep talk: after a lost battle, before a big fight, or when one of them has given up. It comes out in a very, very heavy accent, but this is the one thing he says that everybody understands completely.
+When the party needs it, he gives them a pep talk: after a lost battle, before a big fight, or when one of them has given up. He sounds like someone who barely speaks the language, with a very, very heavy French accent. Still, this is the one thing he says that everybody understands completely.
 
 - **In the story** it is completely serious. He means every word, and the characters feel that.
 - **At the table** it is half serious. The accent is allowed to be funny, so let the players laugh.
 
-Say it slower than his normal talking, so they can follow every word.
+**How to say it:** slowly, with small words and wrong grammar. "Th" becomes "z", the "h" disappears, and the end of a word gets the weight. When he can't find a word, he stops, snaps his fingers and uses a worse one.
 
-- **After a lost battle:** "Lissen t'me, cher. Y'all got knock' down, dass all. Dem floor don' want ya. So whatcha doin' onnit, hahn? Git UP."
-- **Before a big fight:** "She big, she mean, she gotta fancy hat. An' you? You got dem four idjits nexta ya. Ah'd bet on dem idjits. Ah DID bet on dem idjits."
-- **After [[Isaveth Aupeth]] is taken:** "Dat girl, she pour ya tea, non? Den she waitin' on ya. Tea don' stay warm fo'ever, cher. Go git 'er."
+- **After a lost battle:** "Mon ami. You fall, yes? Okay. Everybody, zey fall. Me, I fall in ze river... every day! But ze floor, 'e is not your 'ouse. So. You get up."
+- **Before a big fight:** "She is big. She is... 'ow you say... not nice. But she is alone, non? And you, you 'ave four idiots. Four! I put all my money on ze idiots."
+- **After [[Isaveth Aupeth]] is taken:** "Ze girl, she make you ze tea. Now she is gone, and ze tea, 'e is still 'ot. So why you sit 'ere? Go. Go get 'er."
 
 If somebody asks [[Hild]] what he said: "You heard him."
 
