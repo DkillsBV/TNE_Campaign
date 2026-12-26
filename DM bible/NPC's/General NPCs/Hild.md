@@ -39,6 +39,12 @@ She never lies, but she only passes on what she thinks matters. The longer he ta
 - **If the players are truly stuck,** use her. She can say one warning in plain words. Do this at most once per adventure.
 - **If they ask how she understands him:** "I listened." Pause. "The first two years were hard."
 
+## Why she hates Vaskor
+
+She keeps it simple: [[Vaskor, the Stolen Crown]] is the only one who can make her father stop laughing. The rest of the reasons are on [[Old Lepont]]'s page.
+
+If somebody asks her: "He made him sad." She doesn't say anything else about it.
+
 ## What she wants from the party
 
 That they are nice to him. She doesn't say so. Whoever sits down and listens to him gets the dry seat and the good blanket.

@@ -12,6 +12,28 @@ He has told everyone his real name. Nobody caught it. People call him Old Lepont
 
 The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
 
+## Why he hates Vaskor
+
+[[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself, he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
+
+Old Lepont is the conscience of the twelve, so he doesn't only feel their anger. He feels their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
+
+It is also why he loses himself when he sees [[Vashtera Aupeth III]]: she is breaking open the last seal, so everything they couldn't stop back then is starting again.
+
+| What you say | What it actually is |
+|---|---|
+| "We were TWELVE. And we were too LATE." | We were twelve. And we were too late. |
+
+He only says it once, and only if somebody asks him why he was so angry. This time there is no joke after it.
+
+### Kairos
+
+The good half isn't dead. It is the patron of Kairos. Old Lepont doesn't know that, and neither do the twelve, but he feels something.
+
+- **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
+- **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.
+- **At the end of the [[Vaskor fight]],** when the two halves become one again, he finally understands. It is the only time the party sees him cry for real, and [[Hild]] doesn't make fun of it.
+
 ## His name
 
 Every single time he meets someone, he puts his hand on his chest and says it with great pride: **"MANAMAJEFF."**

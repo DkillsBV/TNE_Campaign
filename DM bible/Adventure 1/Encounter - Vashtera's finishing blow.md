@@ -59,7 +59,7 @@ The party is surrounded and losing. Then the ferryman nobody understands walks o
 > It starts with one conscript. He goes straight up into the air, screaming, and he doesn't come down where he started. Then ten. Then a hundred. Between the soldiers walks a very old gnome in a straw hat, and with every flick of his wrist another row of the Empire leaves the ground. On the other side, the goliath woman does the same with her bare hands. It is raining soldiers.
 
 - **They throw hundreds of [[Imperial Conscript|Imperial Conscripts]] into the air,** in the party's sector and far beyond it. He does it with a flick of a card, she does it by hand.
-- **He is furious.** He wants [[Vashtera Aupeth III]], and he shouts it over the whole battlefield.
+- **He is furious.** He wants [[Vashtera Aupeth III]], because she is opening the last seal (see [[Old Lepont]], *Why he hates Vaskor*), and he shouts it over the whole battlefield.
 
 | What you say | What it actually is |
 |---|---|
