@@ -141,42 +141,34 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 
 - **One meeting per part of the story**, about 5 to 10 minutes. If he shows up every session, the joke wears out.
 - Write down his clear words. When one comes true, wait and let the players find it themselves.
-- He never solves anything for them. He warns them, and in a bad fight he helps a little.
+- He never solves anything for them. He warns them, and in a bad fight he gives them a little help and a tip.
 - Don't kill him. He is the one the players are happy to see again.
 
 ## When they are about to lose
 
-When the party is on the brink of losing, he comes. He doesn't save them. He gives them a pep talk, and this time they understand every word. Then every character gets **Heroic Inspiration**.
+When the party is on the brink of losing, he comes. He doesn't fight and he doesn't save them. He gives them three things, and they still have to win it themselves:
 
-- **When:** fights they can still win, such as the final fight against [[Vashtera Aupeth III]], or a mini boss that got out of hand (a tarrasque, for example). Not the first battle of Anvilford, because they are meant to lose that one.
-- **How often:** once per adventure, or when it really, really matters.
+1. **Heroic Inspiration** for every character.
+2. **Healing:** 1d4 each (at level 5), or a Potion of Healing each (2d4 + 2) if it looks really bad. In the story he flicks a card at them for the 1d4. The potions come out of one of his far too many pockets.
+3. **A tip for the fight.** One thing about the enemy that is true and that they can use straight away.
 
-### When it isn't a big moment
+### When he comes
 
-If the party needs him outside of those moments, or he has already shown up and they need him again, roll 1d100 to see if he comes.
+- **The big moments:** once per adventure, or when it really, really matters. Only in fights they can still win, such as the final fight against [[Vashtera Aupeth III]], or a mini boss that got out of hand (a tarrasque, for example). Not the first battle of Anvilford, because they are meant to lose that one.
+- **Any other time they need him:** roll 1d100. He comes on 80 or higher. Once he has been summoned in that adventure, it is 95 or higher, or even only on a 100.
 
-- **He hasn't been summoned in this adventure yet:** 80 or higher.
-- **He has already been summoned in this adventure:** 95 or higher, or even only on a 100.
+### How he gives the tip
 
-What he does:
+- **In a big moment** it is part of a short pep talk, and they understand every word.
+- **On the 1d100** he talks like he always does: fast, a mess, and one clear word. That word is the tip.
 
-- **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
-- **He throws his cards.** This happens in the story only: you describe the cards, and the players roll dice. They are Uno cards, but nobody in the world knows the game.
+Take the tip from the enemy's stat block: what it is weak to, what makes it stronger, or what it is about to do. Say what is going on, never what they should do about it.
 
-He flicks a card at every character. The enemies never get one. Each player rolls:
-
-1. **1d4 for the healing** (at level 5).
-2. **1d10 for the card.** The player can use its effect once, at any moment in this fight.
-
-| 1d10 | The card he throws | What it does |
+| Fight | The clear word | What he says in a big moment |
 |---|---|---|
-| 1-2 | Red | Add 1d4 damage to one hit |
-| 3-4 | Blue | Add 1d4 to your AC against one attack |
-| 5-6 | Green | Heal 1d4 extra |
-| 7 | Yellow | Add 1d4 to one attack roll, check or saving throw |
-| 8 | Skip | One enemy can't take reactions until its next turn |
-| 9 | Reverse | The players roll initiative again and each keeps the higher of their two rolls. The enemies keep theirs. The new order starts at the top of the next round |
-| 10 | +2 | Add 2d6 damage to one hit |
+| [[Vashtera Aupeth III]], the final fight | **FALLS** | "Every time somebody falls near her, she gets better. So nobody falls near her, yeah?" This is her Stolen Life |
+| An enemy that is far too strong | **DOOR** | "Who says you gotta kill it? I came in through a door. Still open, by the way." |
+| Anything else | A word from the stat block | Look for a vulnerability, an aura, a recharge or a concentration spell |
 
 ### Another big moment
 
