@@ -30,6 +30,8 @@ The forest is full of wildlife, some of it ordinary and some of it anything but.
 
 Elarwyn has no massive standing army and does not need one. Its warriors are trained to fight **within the forest**. The Forest Guard are expert archers, scouts, trackers, hunters and ambushers who can move through the forest almost completely silently. An invading army might not even realize it is being watched, until the arrows start falling.
 
+The **Gloamguard**, a secretive unit of scouts and infiltrators, was part of the Forest Guard too.
+
 ### The Law of the Forest
 
 Elarwyn has one rule that outsiders learn very quickly: **do not enter without permission**. The elves do not care whether you are a merchant, soldier, noble, explorer or wandering traveler. Crossing the border without announcing yourself is trespassing, and the response depends on how far you go. At the outer edges the elves might simply escort you out. Deeper in, things become considerably less friendly, and anyone who reaches the sacred inner forests without permission may never leave.
