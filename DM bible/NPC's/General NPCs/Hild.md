@@ -1,10 +1,14 @@
-Deckhand on [[Old Lepont]]'s ferry · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
+Daughter of [[Old Lepont]] and deckhand on his ferry · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
 
 ## Who she is
 
 A goliath woman in her forties from the [[Kingdom of Taginumn]], about 7 feet 6 inches tall. She does all the heavy work on the ferry and most of the thinking. Nothing surprises her any more. She is the only person in the world who understands [[Old Lepont]], and she doesn't think that is special.
 
-She got on his ferry years ago to cross one river. He started telling her something, and she wanted to hear the end of it. He isn't finished yet.
+She got on his ferry when she was young, to cross one river. He started telling her something, and she wanted to hear the end of it. He isn't finished yet. Somewhere along the way he became her father, and she became his daughter.
+
+A tiny old gnome with a goliath daughter who is three times his size: he sees nothing strange about it. If somebody asks, he says very proudly: "She 'as my EYES." (She has my eyes.) Hild says nothing.
+
+She calls him Lepont in front of other people, so the party can take her for just his deckhand until he dies for the first time.
 
 ## What she looks like
 
@@ -18,18 +22,7 @@ Tall and broad, with stone-grey skin and darker markings that run over her arms 
 
 Short, dry and calm. She never raises her voice and never jokes on purpose. Count to three in your head before every answer.
 
-**With [[Old Lepont]] she speaks fluent French.** Perfect, fast and without any accent, and just as dry. In the story nobody else knows that language. With everybody else she speaks normally.
-
-| When | What she says to him | What it means |
-|---|---|---|
-| He talks too fast | "Doucement. Ils ne te comprennent pas." | Slowly. They don't understand you. (He: "Mais SI!") |
-| He is about to trip | "Lepont. La corde." | Lepont. The rope. |
-| He tells the story of his dancing again | "Non. Assieds-toi." | No. Sit down. |
-| He wins at cards again | "Tu triches." | You're cheating. |
-| He dies again | "Lepont. Pas encore. C'est la cinquième fois ce mois-ci." | Lepont. Not again. It's the fifth time this month. |
-| He dies in a really stupid way | "Celle-là ne compte pas." | That one doesn't count. |
-| He dies twice on the same day | "Lepont. On en a déjà parlé." | Lepont. We talked about this. |
-| He is back | "Tu es en retard." | You're late. |
+**Only once** she sounds completely different: the first time [[Old Lepont]] dies. See his page, *He dies. A lot.*
 
 ## How she translates
 
