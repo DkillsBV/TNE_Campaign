@@ -160,9 +160,12 @@ He never says what they should do with the tip, and the party still has to win t
 
 ## His pep talks
 
-When the party needs it, he gives them a pep talk: after a lost battle, before a big fight, or when one of them has given up. He means every word of it, and it comes out in a very, very heavy accent. If they listen well they catch about half of it, and that half is enough.
+When the party needs it, he gives them a pep talk: after a lost battle, before a big fight, or when one of them has given up. It comes out in a very, very heavy accent, but this is the one thing he says that everybody understands completely.
 
-Say it slower than his normal talking, low and dead serious. Nobody laughs at the table until he is finished.
+- **In the story** it is completely serious. He means every word, and the characters feel that.
+- **At the table** it is half serious. The accent is allowed to be funny, so let the players laugh.
+
+Say it slower than his normal talking, so they can follow every word.
 
 - **After a lost battle:** "Lissen t'me, cher. Y'all got knock' down, dass all. Dem floor don' want ya. So whatcha doin' onnit, hahn? Git UP."
 - **Before a big fight:** "She big, she mean, she gotta fancy hat. An' you? You got dem four idjits nexta ya. Ah'd bet on dem idjits. Ah DID bet on dem idjits."
