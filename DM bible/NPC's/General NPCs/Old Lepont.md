@@ -165,7 +165,12 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **If they ask how he does it:** "'Ow I do WHAT?" (How I do what?)
 
-**If they ask Hild:** "He was dead." Pause. "Now he isn't." If they keep asking: "Tuesdays are the worst."
+**When he dies, [[Hild]] only sighs:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
+
+- **The first death:** she says it very quietly, so only one player hears it. The rest still thinks he is really dead.
+- **A really stupid one:** "That one doesn't count."
+- **Twice on the same day:** "Lepont. We talked about this."
+- **When he is back:** "You're late."
 
 **What is really going on:** he is the will of the gods. As long as the twelve exist, he can't stay dead.
 
