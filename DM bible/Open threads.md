@@ -15,7 +15,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 - [ ] **Where the [[Vaskor fight]] happens.** Somewhere on [[Navaerith]].
 - [ ] **What happens after the merge** at the end of that fight.
-- [ ] **Vaskor's stat block.** It was written for a fragment behind a seal and has to be reworked for his real body.
+- [x] **Vaskor's stat block.** Reworked for his real body, based on how he looks. See [[Vaskor fight]].
 - [ ] **Vaskor taking [[Isaveth Aupeth]].** The idea is there, but it is not final.
 - [ ] **How Isaveth can be brought back.**
 - [ ] **The name of the heir.**
