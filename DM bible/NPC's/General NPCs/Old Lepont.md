@@ -167,7 +167,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** it is all an act, and he asked her to do it. He may be a deity, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops the rope, falls on her knees at the edge of the boat and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
+- **The first death:** it is all an act, and he asked her to do it. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops the rope, falls on her knees at the edge of the boat and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
 | What you say | How it sounds | What it means |
 |---|---|---|
@@ -181,6 +181,12 @@ Then she takes his hat out of the water, holds it against her chest and says not
 - **A really stupid one:** "That one doesn't count."
 - **Twice on the same day:** "Lepont. We talked about this."
 - **When he is back:** "You're late."
+
+**The rehearsal:** after his second death, when the party already knows, they can walk in on the two of them practising.
+
+> **He:** "Zees time, more TEARS, 'Eeld. Last time, eet was... 'ow yoo say... DRY." (This time, more tears, Hild. Last time, it was... how you say... dry.)
+>
+> **She:** "No."
 
 **What is really going on:** he is the will of the gods. As long as the twelve exist, he can't stay dead.
 
