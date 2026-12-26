@@ -19,7 +19,7 @@ She uses it on her first turn. The fight is meant to be lost.
 
 ## Why she spares them
 
-She captures the party to question them. After that she lets them go because, in her eyes, they are too weak to matter. She is not afraid of them and has no more use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
+She captures the party to question them. She wants to know who the old gnome and the goliath are who threw hundreds of her soldiers into the air ([[Old Man Lepont]] and [[Hild]]). The party doesn't know either, so they are no use to her. After that she lets them go because, in her eyes, they are simply weak, like most humans in Dragon Ball: not worth the effort. She is not afraid of them and has no more use for them. She tells no one that she lets them go, not even her own soldiers, so everyone else sees escaped prisoners. She holds back on purpose in this fight and treats it as a lesson, not a battle. Compare it to Frieza in Dragon Ball Z: overwhelming, polite, and sure of herself. That arrogance is how she talks and carries herself. It is not a weakness in the stat block, and the later fight is a straight fight.
 
 **What changes her mind:** after the fight at the seal she tries to win them over, because they are defiant and strong-willed, and because [[Vaskor, the Stolen Crown]] wants them. See [[After the seal - Three quests]].
 
