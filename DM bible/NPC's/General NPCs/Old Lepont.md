@@ -194,6 +194,8 @@ When the party needs it, he gives them a pep talk: after a lost battle, before a
 | **Somebody rolls a natural 20** | "Oh la LAH! Yoo see zat? ZAT eez my boy! I teach 'eem no-SEENG!" | Oh la la! You see that? That is my boy! I teach him nothing! |
 | **Somebody rolls a natural 1** | "Okay. Okay. We nev-AIR speak of zees. I tell only 'EELD. And ze feesh." | Okay. Okay. We never speak of this. I tell only Hild. And the fish. |
 | **They keep planning forever** | "Yoo tohk, yoo tohk, yoo tohk... ze DRAH-gon, 'ee eez dead of old AGE." | You talk, you talk, you talk... the dragon, he is dead of old age. |
+| **They are still planning** | "'Ees SON eez dead too." | His son is dead too. |
+| **They are STILL planning** (slowly take off your hat) | "Beau-tee-fool FYOO-ne-ral." | Beautiful funeral. |
 | **They want to split up** | "Yoo go lef, 'ee go right. Beau-tee-FOOL. I deeg two 'OLES." | You go left, he go right. Beautiful. I dig two holes. |
 | **They walked into a trap** | "Eet say DAN-JAIR. Een beeg let-TAIRS. And yoo sink: ah, zees eez foor ozzair PEE-POL." | It say danger. In big letters. And you think: ah, this is for other people. |
 | **They have no money left** | "Mo-NAY, she come, she go. Like my first wife. And my SEC-OND wife. Same wo-MAHN." | Money, she come, she go. Like my first wife. And my second wife. Same woman. |
