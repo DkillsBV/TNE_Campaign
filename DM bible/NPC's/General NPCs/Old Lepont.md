@@ -22,6 +22,8 @@ The frost magic in [[Kingdom of Taginumn]] is his. When he left with [[Hild]], h
 
 The blessing also went into the rock. The ice crystals in the ore of [[Grael]], just north of Taginumn, come from it too: that is the **ice-touched ore** that made Grael rich.
 
+Later Grael gave Taginumn a piece of its own land for free ("The Southern Gift" on the page of [[Grael]]). So Grael got rich from his thank you to Taginumn, and gave some of it back without knowing.
+
 Nobody in Taginumn or Grael knows where any of this comes from.
 
 ## Why he hates Vaskor
