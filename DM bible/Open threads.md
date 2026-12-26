@@ -11,7 +11,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 - [ ] **Where the party wakes up** after the first battle of Anvilford. A keep or something like it, the exact place is open.
 - [ ] **Where the party ends up after the seal.** [[After the seal - Three quests]] says [[Cangansov]]. The newer idea is the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] can try to win them over.
-- [ ] **Who sent the guard** that tries to kill [[Isaveth Aupeth]]. Not her mother.
+- [ ] **The failed attempt on [[Isaveth Aupeth]]'s life.** She survives it, and [[Vaskor, the Stolen Crown]] only takes her later. Who sent the guard is open. Not her mother.
 
 ## Adventure 2
 
