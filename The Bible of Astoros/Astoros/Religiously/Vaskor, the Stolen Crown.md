@@ -39,7 +39,7 @@ By the time the Senate acted, his reach had grown past what any single seat coul
 
 ### Today
 
-Four of the five parts of him have been free for longer than any record shows, and nobody noticed. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
+Four of the five parts of him have been free for longer than any record shows, and nobody noticed. [[Old Man Lepont]] did check the seals, but at that moment they still held. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
 
 With four seals broken, he can already act in the world. He mostly uses that to spread chaos. Part of that chaos is cracking the demon seal in [[Navaerith]], the **Frozen Gate** in the cave under the [[Frostscale Range]]: it is not broken yet, but it is weakening. About a year ago a few demons slipped out and attacked what is left of the Crimson Forest near the [[Dragonspire Mountains]], and with it Kairos' village.
 
