@@ -161,26 +161,22 @@ If the party needs him outside of those moments, or he has already shown up and 
 What he does:
 
 - **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
-- **He deals real cards at the table.** Put an Uno deck on the table. That is the game nobody in the world can work out.
+- **He throws his cards.** This happens in the story only: you describe the cards, and the players roll dice. They are Uno cards, but nobody in the world knows the game.
 
-Only the players get cards, never the enemies. Each player draws 2. Whoever has 2 cards that aren't number cards can redraw one of them. Then they choose which one is which:
+He flicks a card at every character. The enemies never get one. Each player rolls:
 
-1. **The healing.** That card heals 1d4 (at level 5), whatever is on it.
-2. **The side effect.** That card does what the table says, once, at any moment in this fight.
+1. **1d4 for the healing** (at level 5).
+2. **1d10 for the card.** The player can use its effect once, at any moment in this fight.
 
-| Card | What it does |
-|---|---|
-| Red number | Add 1d4 damage to one hit |
-| Blue number | Add 1d4 to your AC against one attack |
-| Green number | Heal 1d4 extra |
-| Yellow number | Add 1d4 to one attack roll, check or saving throw |
-| Skip | One enemy can't take reactions until its next turn |
-| Reverse | The players roll initiative again and each keeps the higher of their two rolls. The enemies keep theirs. The new order starts at the top of the next round |
-| +2 | Add 2d6 damage to one hit |
-| +4 | Add 4d6 damage to one hit |
-| Wild | Use it as any other card, except +4 |
-
-The number on the card doesn't matter, only the color. Whoever has used one card, has one left and forgets to shout "UNO!" loses that last card to him.
+| 1d10 | The card he throws | What it does |
+|---|---|---|
+| 1-2 | Red | Add 1d4 damage to one hit |
+| 3-4 | Blue | Add 1d4 to your AC against one attack |
+| 5-6 | Green | Heal 1d4 extra |
+| 7 | Yellow | Add 1d4 to one attack roll, check or saving throw |
+| 8 | Skip | One enemy can't take reactions until its next turn |
+| 9 | Reverse | The players roll initiative again and each keeps the higher of their two rolls. The enemies keep theirs. The new order starts at the top of the next round |
+| 10 | +2 | Add 2d6 damage to one hit |
 
 ### Another big moment
 

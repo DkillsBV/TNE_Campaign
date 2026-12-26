@@ -31,7 +31,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 - [x] **The one time they understand him.** It is the pep talk when they are about to lose. See his page.
 - [ ] **How Old Lepont gets from one river to the next.**
 - [x] **Old Lepont's 1d100.** 80 or higher, and 95 or even 100 once he has been summoned in that adventure.
-- [x] **Old Lepont's cards.** An Uno deck. See his page.
+- [x] **Old Lepont's cards.** Uno cards in the story, dice at the table. See his page.
 - [ ] **[[Hild]].** Why she is on a ferry when she swore the Long Oath.
 - [ ] **A Magneto-like character.** Wanted for the world, not written yet.
 - [ ] **Backstory hooks saved for later adventures:** Falomir and Teren, and Miro's Grask and Korr.
