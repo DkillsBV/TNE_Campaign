@@ -43,6 +43,6 @@ Four of the five parts of him have been free for longer than any record shows, a
 
 With four seals broken, he can already act in the world. He mostly uses that to spread chaos. Part of that chaos is cracking the demon seal in [[Navaerith]], the **Frozen Gate** in the cave under the [[Frostscale Range]]: it is not broken yet, but it is weakening. About a year ago a few demons slipped out and attacked what is left of the Crimson Forest near the [[Dragonspire Mountains]], and with it Kairos' village.
 
-The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding. The twelve can't seal him a second time either: [[Old Man Lepont]] carries their will now. The first time he didn't have it yet.
+The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding. The twelve can't seal him a second time either: [[Old Man Lepont]] carries their will now. The first time he didn't have it yet. He can't do it alone, because only the twelve domains have the power to seal, and he doesn't control those.
 
 [[Vashtera Aupeth III]] is the one opening the last seal. When she breaks it she takes its power into herself, and from then on she is the seal. When she dies there is no seal left, and all his parts gather at the cave in the [[Frostscale Range]] on [[Navaerith]].

@@ -10,7 +10,7 @@ He has told everyone his real name. Nobody caught it. People call him Old Man Le
 
 ## What he really is
 
-The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. He went to check the seals himself. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
+The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. He went to check the seals himself. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants with it, but he doesn't control the twelve domains.
 
 Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again. Both of them stopped ageing the day he did.
 
@@ -31,6 +31,8 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
 Back then the twelve still had their will themselves, because he didn't carry it yet. Now he does, and that is why they can't seal Vaskor a second time.
+
+He can't do it himself either. He only has magic, he doesn't control the twelve domains, and it is the domains that have the power to seal.
 
 It is also the big difference between the two of them. Divine power can only be given by the One, never gained. Old Man Lepont was given it. Vaskor tried to gain it, and that made him a demon.
 
