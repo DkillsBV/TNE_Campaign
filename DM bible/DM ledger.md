@@ -1,15 +1,15 @@
 ## Whole campaign
 [[Open threads]]
 [[Voice cheat sheet]]
-[[The Price of the First Crown]]
 [[Vaskor, the Stolen Crown]]
 [[Vashtera Aupeth III]]
 [[Commander Torgrim Ashvein]]
 [[Isaveth Aupeth]]
-[[Old Lepont]]
+[[Old Man Lepont]]
 [[Hild]]
 
 ## Adventure 1
+[[The Price of the First Crown]]
 [[Bandit camp guideline]]
 [[Anvilford - The hour before the battle]]
 [[Encounter - Vashtera's finishing blow]]

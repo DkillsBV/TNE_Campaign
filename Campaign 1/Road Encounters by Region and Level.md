@@ -150,7 +150,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 
 1. Border deserters turned highwaymen, led by a veteran [fight: Highwaymen and hired blades]
 2. A warband from the Manorn Nore challenges everyone on the road [fight: Warband]
-3. Frost-touched beasts come down from Taginumn and the north [fight: Frost-touched beasts]
+3. Frost-touched beasts come down from Taginumn [fight: Frost-touched beasts]
 4. Restless dead of the old border wars [fight: Undead]
 5. Dry-country hunters near the Untore wells [fight: Dry-country hunters]
 6. Brutes out of the mountain holds [fight: Brutes and giants]
@@ -170,7 +170,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 
 ### Hazards and obstacles
 
-1. Ice on the northern passes: slick road, frostbite, a long way round
+1. Ice on the passes around Taginumn: slick road, frostbite, a long way round
 2. Heat and dry wells in Untore; Survival or exhaustion
 3. Blizzard or thick fog, and they lose the road
 4. Broken axle in the middle of nowhere
@@ -181,7 +181,7 @@ Creatures are shown as Name (CR). The app picks from the list for the party's ti
 
 ### Mystery
 
-1. A great scar in the earth with nothing living near it
+1. A great scar in the earth where everything grows far too well
 2. Milestones that seem to loop the road in circles (fey)
 3. Passenger who isn't who they claim (a doppelganger, or at high levels a rakshasa or a vampire)
 4. Strange symbol carved into a milestone at every leg (the recurring clue)

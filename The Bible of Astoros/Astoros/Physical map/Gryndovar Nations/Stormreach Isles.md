@@ -8,7 +8,7 @@ They are not good people, and they do not pretend to be. But they are **free**, 
 
 Seventy-three years ago, during the Siege of the Gravewall, Nethrakar's navy was ordered to sea again and again. Ships that sank were raised and sent back out. Sailors who had already died twice were told to prepare for a third time.
 
-The southern squadrons refused. Nobody freed them, and no magic did it for them. The dead of Nethrakar are bound to the will of the **Dread Sovereign**, the ancient ruler who commands them all, and these sailors **tore themselves loose** from it, one after another, by saying no until it held. Many did not survive the attempt. The rest cut down their officers, turned their ships around and sailed south.
+The southern squadrons refused. Nobody freed them, and no magic did it for them. The dead of Nethrakar are bound to the will of the **Dread Sovereign**, the ancient ruler who commands them all like a hive mind, and these sailors **tore themselves loose** from it, one after another, by saying no until it held. Many did not survive the attempt. The rest cut down their officers, turned their ships around and sailed south.
 
 The ones who stayed behind still sail for Nethrakar. The world calls them the **Ghost Fleet**.
 
@@ -52,4 +52,4 @@ The nations of the Living Accord see the undead and stop looking, so to them the
 
 ### The Big Question
 
-If a few squadrons could tear themselves free, why has nobody else in Nethrakar done it? The captains argue about it on long nights. Some say the rest are simply not strong enough. Others say that many of them could leave at any moment, and that they stay because they want to.
+If a few squadrons could tear themselves free, why have so few others in Nethrakar done it? The dead there are like a hive mind, and saying no means tearing yourself out of it. The captains argue about it on long nights. Some say the rest are simply not strong enough. Others say that many of them could leave at any moment, and that they stay because they want to.

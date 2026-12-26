@@ -12,6 +12,8 @@ A human officer from [[Listeder]], in his late forties, risen through the Standi
 
 His dwarven engineers built plate that runs on prayer. The faith of everyone who believes in him is caught in it and turned into strength, so every new follower makes him harder to stop. The gods need followers, and each prayer said to him is one the twelve don't get. His goal is to become the thirteenth seat, and then the only one that matters.
 
+**Godlike, not divine.** He has godlike powers, but he doesn't have the following to become divine. That is why he didn't turn into a demon, the way [[Vaskor, the Stolen Crown]] did.
+
 ## What he found under the mountains
 
 [[Vaskor, the Stolen Crown]]'s **mind** was sealed in Juvessa, and that seal broke long ago without anyone noticing. Voss found it alone, in a sealed chamber deep in the southern mountains of Listeder: a prison built by the gods, empty. Nobody else in Juvessa knows the seals exist, and he has told no one.
@@ -26,6 +28,8 @@ His dwarven engineers built plate that runs on prayer. The faith of everyone who
 They don't say his name. The place where it should be is scratched out from the inside.
 
 **What he made of it.** The gods worked together once, so they can act when they want to. They built this, it broke, and they never came back to look. For him that was the proof: they aren't refusing to answer, they aren't even watching. He copied the last panel by hand and gave the drawings to his engineers as his own design. They don't know where it comes from.
+
+**What he couldn't know.** Somebody did come to look: [[Old Man Lepont]], who carries the will of the twelve, checked the seal, and at that moment it still held. It is cartoon timing: the second he turned his back, it broke. Nobody saw him there, so Voss has no way of knowing that he is wrong.
 
 He does not serve Vaskor and never did. What he misses is that he is doing the same thing: living off people who give up their say.
 

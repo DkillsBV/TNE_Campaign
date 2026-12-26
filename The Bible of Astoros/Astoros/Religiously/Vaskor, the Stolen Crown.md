@@ -19,6 +19,12 @@ The oldest tellings say he began as no one. He had no seat, no domain given to h
 
 His power came from those who gave up their say. Where he ruled, people did not choose and did not have to. Order was whatever he said it was. That is the "enforced order" the twelve feared, and why the Senate calls his power usurped and not born.
 
+### The split
+
+He wanted to become a god, and he tore the good out of himself. That good part is named **Alkeides**. At that moment he was too powerful for the twelve to step in. The split weakened him, and only then could they seal him. The twelve believe that Alkeides died that day. He didn't: he is the patron of Kairos.
+
+Divine power can only be given by the One, never gained. Vaskor tried to gain it, and that is why he became a demon, and Alkeides with him. See [[Old Man Lepont]] and [[Vaskor fight]].
+
 ### The sealing
 
 By the time the Senate acted, his reach had grown past what any single seat could answer. No seat could hold him alone without becoming a ruler of its own, so they did it together. They split his binding into five seals, one on each continent, so that no region holds enough of him to free him. Each seal holds a different part of him, the way points along a body each hold a part of its life: his body, his essence, his mind, his power and his memory.
@@ -33,10 +39,10 @@ By the time the Senate acted, his reach had grown past what any single seat coul
 
 ### Today
 
-Four of the five parts of him have been free for longer than any record shows, and nobody noticed. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
+Four of the five parts of him have been free for longer than any record shows, and nobody noticed. [[Old Man Lepont]] did check the seals, but at that moment they still held. Only his body is still held. That seal is now the last one, and it is being opened. What the world feels of him comes through [[Empire of Am Aupeth]], which is why its order keeps growing stricter and larger.
 
 With four seals broken, he can already act in the world. He mostly uses that to spread chaos. Part of that chaos is cracking the demon seal in [[Navaerith]], the **Frozen Gate** in the cave under the [[Frostscale Range]]: it is not broken yet, but it is weakening. About a year ago a few demons slipped out and attacked what is left of the Crimson Forest near the [[Dragonspire Mountains]], and with it Kairos' village.
 
-The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding.
+The Senate does not know the other seals are gone. It is busy keeping the peace, and it still believes every seal is holding. The twelve can't seal him a second time either: [[Old Man Lepont]] carries their will now. The first time he didn't have it yet. He can't do it alone, because only the twelve domains have the power to seal, and he doesn't control those.
 
 [[Vashtera Aupeth III]] is the one opening the last seal. When she breaks it she takes its power into herself, and from then on she is the seal. When she dies there is no seal left, and all his parts gather at the cave in the [[Frostscale Range]] on [[Navaerith]].

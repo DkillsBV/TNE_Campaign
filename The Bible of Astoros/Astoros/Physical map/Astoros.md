@@ -19,7 +19,7 @@ Astoros is a world of many and an experience for everyone. There are five known 
 ### The Five Continents
 
 * **[[Dravethis]]** is called the center, and it is also the largest continent there is. Old realms, republics and refuges share it, all with one eye on the [[Empire of Am Aupeth]].
-* **[[Juvessa]]** lies to the north west of Dravethis, much smaller yet far more active. Three kingdoms and seven smaller nations have been fighting over crowns there for as long as anyone remembers.
+* **[[Juvessa]]** lies to the north west of Dravethis, much smaller yet far more active. Four kingdoms and six smaller nations have been fighting over crowns there for as long as anyone remembers.
 * **[[Navaerith]]** lies south of Juvessa and west of Dravethis. It is the land of the Dragonborn, full of ancient magic, burned forests and frozen peaks, and its oldest stories are the ones its people like least.
 * **[[Malagaerun]]** lies to the north east of Dravethis, a smaller continent in a lot of turmoil. Its borders move through weddings, wills and broken promises more often than through battles.
 * **[[Gryndovar]]** lies in the east, a land of many nations. Humans, halflings, dwarves and elves each built something of their own there, and in the far south the dead did the same.

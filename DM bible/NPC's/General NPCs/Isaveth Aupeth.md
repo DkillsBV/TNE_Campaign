@@ -7,11 +7,11 @@ Daughter of [[Vashtera Aupeth III]] and heir to the throne of [[Empire of Am Aup
 
 ## Who she is
 
-A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to serve [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks.
+A human woman of about 23, old enough to lead the empire if she had to. She is the only child of [[Vashtera Aupeth III]], and the sons of the royal line are barred from the throne, so she is the heir. Her grandmother, Maelisse Aupeth, was the first Empress to swear herself to [[Vaskor, the Stolen Crown]] and died not long after. Isaveth has been raised in the Motherhouse and trained for the throne since childhood. When her mother is away on campaign she holds the capital for her, so the Handmaiden-Governors already answer to her in all but name. She knows the Motherhouse's prayers by heart. She is peaceful and kind, and she does not hide it as well as her mother thinks. She is her mother's daughter all the same: an iron will with a gentle nature. She is willing to bring peace no matter what and to end the suffering, and that is why she stands up to anyone, [[Vaskor, the Stolen Crown]] included.
 
 ## How she talks
 
-Quiet, exact and very correct. She weighs every word because she has been taught that every word will be repeated. She says "the Empress" about her own mother in front of others and "Mother" only when she thinks nobody important is listening. She is never afraid of anyone, and not of [[Vaskor, the Stolen Crown]] either. When she disagrees she says so politely, and then waits.
+Quiet, exact and very correct. She weighs every word because she has been taught that every word will be repeated. She says "the Empress" about her own mother in front of others and "Mother" only when she thinks nobody important is listening. She is never afraid of anyone, and when the party tells her about [[Vaskor, the Stolen Crown]] she isn't afraid of him either. When she disagrees she says so politely, and then waits.
 
 ## How to voice her
 
@@ -22,23 +22,25 @@ Quiet, exact and very correct. She weighs every word because she has been taught
 
 ## What she wants
 
-To become a just queen, not an Empress. She wants to end the killing, protect everyone inside the empire's borders, and rule in a way that doesn't need Vaskor. She would do anything in her power to save them, but she is bound.
+To become a just queen, not an Empress. She wants to end the killing, protect everyone inside the empire's borders, and rule in a better way than her mother does. Once the party has told her about Vaskor, that also means ruling without him. She would do anything in her power to save them, but she is bound.
 
 ## How she is bound
 
-[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
+[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to whatever pulls at her, and she does, but she cannot act against her mother's word.
+
+**Influenced, not seduced.** As long as [[Vashtera Aupeth III]] is Vaskor's vessel, he only influences Isaveth. She feels that something is pulling at her and she pushes back, but she doesn't know what it is until the party tells her about him. He only really tries to win her over once her mother is dead (see *What happens to her*).
 
 ## What she knows
 
-- Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for.
+- Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for. **The party tells her about Vaskor,** when they meet her in the capital (see [[After the seal - Three quests]], quest 1).
 - Her mother is away more and more, and comes back tired and very sure of herself.
 - Her grandmother "went to sleep" when Isaveth was small, and nobody talks about it. Isaveth does not know the truth (see [[Vashtera Aupeth III]]).
-- A place under the capital where the servants will not go after dark.
+- A place under the capital where the servants will not go after dark. It is where the stolen lives flow from the scar to the seal, and you can hear them there. Isaveth only knows the place, not what it is.
 - Who in the capital is loyal to her, and who is only loyal to the crown.
 
 ## Why she is the third statue
 
-The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she is not afraid of him, and he has not noticed that this is a problem for him.
+The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she isn't afraid of what pulls at her, even before she knows that it is him, and he has not noticed that this is a problem for him.
 
 ## What happens to her
 
@@ -62,8 +64,8 @@ This comes after the party has bonded with her and after she has refused his off
 
 ## Hooks for later
 
-- She can help the party in secret, with a message, a key or information about the capital. Every kind of help she gives sends the party to the capital.
-- Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
+- She can help the party in secret, with a message, a key or information about the capital. The party meets her for the first time in the capital, where she quietly helps them get out (see [[After the seal - Three quests]], quest 1).
+- Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has pushed back against him all this time.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.
 

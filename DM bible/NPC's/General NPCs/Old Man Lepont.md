@@ -6,13 +6,13 @@ A very old gnome with a small flat ferry and a pole three times as long as he is
 
 He doesn't know that. As far as he can tell, he is perfectly clear and people are just a bit slow.
 
-He has told everyone his real name. Nobody caught it. People call him Old Lepont.
+He has told everyone his real name. Nobody caught it. People call him Old Man Lepont.
 
 ## What he really is
 
-The party doesn't know this. He is the embodiment of "the One": the combined conscience of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is the will of the gods, so his magic has no rules. He can do whatever he wants.
+The party doesn't know this. He is the embodiment of "the One": the combined will of all twelve gods and of the [[CONCORD HALL, Seat of the Senate]] in one person. He is not their conscience: he carries what they wish to do, not what they know, and what he finds out does not reach them. He did check the seals, and at that moment they all still held. It was cartoon timing: they only broke after he had turned his back. That is why he knows about the last seal while the Senate still believes that every seal holds. He is the will of the gods, so his magic has no rules. He can do whatever he wants with it, but he doesn't control the twelve domains.
 
-Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again.
+Long ago he was a mortal man from [[Kingdom of Taginumn|Taginumn]], a goliath and a giant even among them, who only ever wanted power. The twelve gave it to him by giving him their will, and from then on he didn't want it anymore. The child in the story is [[Hild]], his own daughter, whom he had neglected all those years while he was looking for power. He shares the gift with her, so that he can never come home too late again. Both of them stopped ageing the day he did.
 
 He made himself a tiny old gnome on purpose. He had looked down on people his whole life, and now he has to look up at everybody, his daughter first of all. The only thing he kept from his old face is his eyes. That is why "She 'as my EYES" is simply true. The players can read it in the Bible as an old story, without their names: [[Their will and its child]].
 
@@ -28,9 +28,15 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 
 ## Why he hates Vaskor
 
-[[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself, he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
+[[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
-Old Lepont is the conscience of the twelve, so he doesn't only feel their anger. He feels their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
+Back then the twelve still had their will themselves, because he didn't carry it yet. Now he is the one who mainly embodies it, and that is why they can't seal Vaskor a second time. The twelve still have a little of it left: enough to meet in the [[CONCORD HALL, Seat of the Senate]], decide things and look after their own domains, but not enough for something as big as a seal.
+
+He can't do it himself either. He only has magic, he doesn't control the twelve domains, and it is the domains that have the power to seal.
+
+It is also the big difference between the two of them. Divine power can only be given by the One, never gained. Old Man Lepont was given it. Vaskor tried to gain it, and that made him a demon.
+
+Old Man Lepont carries the will of the twelve, so he carries what they wished to do that day and couldn't. It comes with their anger, and with their guilt. They were too late, and somebody good died because of it. He can laugh about everything except this.
 
 It is also why he loses himself when he sees [[Vashtera Aupeth III]]: she is breaking open the last seal, so everything they couldn't stop back then is starting again.
 
@@ -42,7 +48,7 @@ He only says it once, and only if somebody asks him why he was so angry. This ti
 
 ### Kairos
 
-The good half isn't dead. It is the patron of Kairos. Old Lepont doesn't know that, and neither do the twelve, but he feels something.
+The good half isn't dead. It is **Alkeides**, the patron of Kairos. Alkeides is a demonic being, just like Kairos thinks, because he became a demon together with Vaskor. But not every demon is bad. Old Man Lepont doesn't know that, and neither do the twelve, but he feels something.
 
 - **Every time he sits across from Kairos,** he goes quiet for a second, looks at him a bit too long and deals him one card extra. He doesn't know why himself.
 - **If somebody asks,** he shrugs: "'Ee remind me of sum-boh-DEE." (He reminds me of somebody.) He doesn't know who.
@@ -52,11 +58,12 @@ The good half isn't dead. It is the patron of Kairos. Old Lepont doesn't know th
 
 Every single time he meets someone, he puts his hand on his chest and says it with great pride: **"MANAMAJEFF."**
 
-His name is Jeff. Your players will hear it straight away, but nobody in the world does:
+His full name is **Jean-François Lepont**, Jeff for short. Your players will hear the "Jeff" straight away, but nobody in the world does:
 
 - In Anvilford they think it is a greeting, and some people politely say it back.
 - [[Dunmarch Hold - Nim Fennwhistle|Nim Fennwhistle]] is sure that Manamajeff is the town he comes from, and has been looking for it on old maps for a month.
 - If a character calls him Jeff, he goes completely quiet, takes off his hat and hugs them. After that, that character crosses for free, forever.
+- [[Hild]] calls him Jean-François, but she swallows half of it. All anybody hears is "Zhfraswah", and it could just as well be a sneeze.
 
 ## Hild
 
@@ -160,9 +167,9 @@ Read them as fast as you can, and slow down only for the word in capitals.
 
 ## The coin
 
-At the first crossing he gives them their change: one old coin with an empty jewel setting. He found it in the mud and has no idea what it is, only that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
+At the first crossing he gives them their change: one old coin with an empty jewel setting. It is [[Vaskor, the Stolen Crown]]'s symbol. He knows exactly what it is, and he wants it out of his boat. All he says is that it is for a bridge. It is the coin that pays for everyone at the Toll Bridge, room 8 of [[The Seal Dungeon]].
 
-The party is disarmed when they are captured, so put the coin with their gear in room 2. If they gave it away or forgot it, the bridge still works the normal way.
+The party is disarmed when they are captured, so put the coin with their gear in room 1. If they gave it away or forgot it, the bridge still works the normal way.
 
 ## His cards
 
@@ -187,7 +194,7 @@ Nothing. One coin each for the crossing, and somebody to talk to. If they sit do
 
 He almost never fights. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
 
-**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round.
+**The one exception:** in the first battle of Anvilford he and [[Hild]] unleash their real power for one round, right before [[Vashtera Aupeth III]] arrives, because the soldiers attacked them in the town. It is also where he dies for the first time. See [[Encounter - Vashtera's finishing blow]]. Forget his stat block for that round. He stays dead until the party meets him again. [[Hild]] doesn't die: when the party is already captured, the soldiers that are still left attack her, and her power scares them away. That isn't intervening, it is self-defence. That is why the town is still there for the second battle.
 
 ## He dies. A lot.
 
@@ -212,9 +219,9 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 
 **If they ask how he does it:** "'Ow I do WHAT?" (How I do what?)
 
-**When he dies, [[Hild]] only sighs** (from the second time on)**:** "Lepont, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
+**When he dies, [[Hild]] only sighs** (from the second time on)**:** "Zhfraswah, not again. It's the fifth time this month." She doesn't even look up from her rope. The number goes up every time.
 
-- **The first death:** it is all an act, and he asked her to do it. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
+- **The first death:** it is all an act, and he asked her to do it. They both know they can't die, and he is simply a joker. He may be divine, but he still wants somebody to cry for him. Hild knows perfectly well that he can't die, she has seen it hundreds of times, and she isn't sad for a second. But she sells it. The woman who never raises her voice drops everything, falls on her knees next to him and calls out to him in perfect, fluent French. It is the only time she ever speaks it. It is also how the party finds out that she is his daughter.
 
 | What you say | How it sounds | What it means |
 |---|---|---|
@@ -222,11 +229,11 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 | "Tu n'avais pas fini ton histoire." | Tuu na-VEH pah fee-NEE toh nees-TWAHR. | You hadn't finished your story. |
 | "Reviens. S'il te plaît, reviens." | Ruh-VYEH. Seel tuh PLEH, ruh-VYEH. | Come back. Please, come back. |
 
-Then she picks up his hat, holds it against her chest and says nothing for a long time. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
+Then she picks up his hat, holds it against her chest and says nothing for a long time. After that she lifts him up as if he weighs nothing and carries him away. If somebody is really paying attention, a DC 20 Wisdom (Insight) check shows one thing: one corner of her mouth is going up. She never lies, so everything she says is true. She just doesn't tell them the rest. When they meet him again, she looks at the party and says: "You didn't ask." If they ask about the French: "He asked me to."
 
 - **From the second death on:** the sigh, and "not again". That is when they find out this has been going on for years.
 - **A really stupid one:** "That one doesn't count."
-- **Twice on the same day:** "Lepont. We talked about this."
+- **Twice on the same day:** "Zhfraswah. We talked about this."
 - **When he is back:** "You're late."
 
 **His feedback:** once the party knows he can return, he points it out to her, right in front of them.
@@ -313,7 +320,7 @@ If somebody asks [[Hild]] what he said: "You heard him."
 
 Only for the odd time that a fight breaks out while he happens to be there. He doesn't join every battle, most of the time he and [[Hild]] are long gone. He is meant to be a casualty, so he goes down fast.
 
-**Old Lepont**
+**Old Man Lepont**
 Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
 
 - **AC** 13

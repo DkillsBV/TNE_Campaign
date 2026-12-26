@@ -39,7 +39,7 @@ Short, flat sentences. He trusts people who show him something and not people wh
 
 ## What he knows
 
-Use the adventure 1 clues from [[The Price of the First Crown]] as his rumours, and let him confirm the party's own findings:
+Use the level 1 to 3 clues from [[The Price of the First Crown]] as his rumours, and let him confirm the party's own findings:
 - Villages across the border are empty with the tables still set.
 - The fields in annexed land have never been this good.
 - Am Aupeth soldiers fight harder than any conscript should.
@@ -60,6 +60,7 @@ The party sees him giving orders from his post and changing the line as it shift
 
 - The party does not wake up in Dunmarch Hold. They wake in captivity south of the seal, so he meets them again later, when they bring him their warning (see [[After the seal - Three quests]]).
 - He says what he saw: an army that held, a woman who walked through it, and a party that fell. He is quiet about it.
+- He also saw a gnome and a goliath throw hundreds of soldiers into the air. He is still shocked, and he has no words for it. The gnome died, and the goliath carried him away. After the party was gone she came back alone, and the whole army of the Empire ran from her.
 - He tells them what Unton has lost, and asks what they plan to do next.
 
 ## Hooks for later
