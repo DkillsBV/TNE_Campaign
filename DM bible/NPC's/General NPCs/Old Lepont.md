@@ -143,12 +143,38 @@ Nothing. One coin each for the crossing, and somebody to talk to. If they sit do
 
 He doesn't fight. In both battles of Anvilford he and Hild take people across the river, back and forth, until everyone who wants to leave is on the other side. He heads out the first time with his "OUTTAHERE!", and it is the bravest thing anybody does that day. He talks to them the whole way.
 
+## He dies. A lot.
+
+Like Loki, he dies dozens of times during the campaign, and he always comes back. The next time they meet him he is simply there, with the same boat, the same hat and no explanation. As far as he knows, everybody does this.
+
+- **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river.
+- **After that, it gets sillier every time.** By the fifth death nobody should even stand up.
+- **It never helps the party.** He doesn't die to win a fight or to save somebody.
+- **Only he comes back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
+- **[[Hild]] keeps count.** She cuts a notch in his pole every time. If they look at the pole closely, it is almost all notches.
+
+| How he dies | His last words | What it actually is | When he is back |
+|---|---|---|---|
+| A huge wave takes him, standing on the bow (the first one, play it straight) | "Tell zem... I was BEAU-tee-fool." | Tell them... I was beautiful. | "Ze wat-TAIR was wet." (The water was wet.) |
+| A catapult stone, in the middle of a sentence | "And ZAT eez why yoo nev-AIR..." | And that is why you never... | "...weez a GOAT." He finishes the sentence. (...with a goat.) |
+| He tastes a mushroom to see if it is safe | "Eet eez SAFE!" | It is safe! | "Eet was not safe." |
+| A dragon swallows him, hat first | "'Ee 'as bad TEES!" | He has bad teeth! | "I told 'eem. 'Ee was vair-EE em-bah-RASSED." (I told him. He was very embarrassed.) |
+| He trips over his own rope | "'EELD! Ze ROPE!" | Hild! The rope! | He looks at Hild. "Ze rope." She has moved the rope. |
+| He chokes on a grape while laughing at his own joke | "Zat was a GOOD wun..." | That was a good one... | He tells the same joke again. |
+| Old age, in his chair, very peaceful | "Fi-na-LEE." | Finally. | "Too BOH-ring." (Too boring.) |
+
+**If they ask how he does it:** "'Ow I do WHAT?" (How I do what?)
+
+**If they ask Hild:** "He was dead." Pause. "Now he isn't." If they keep asking: "Tuesdays are the worst."
+
+**What is really going on:** he is the will of the gods. As long as the twelve exist, he can't stay dead.
+
 ## Keeping him fun
 
 - **They meet him regularly, but keep it short.** The meetings in the table take about 5 to 10 minutes. The others can be two minutes: a wave, a card, one clear word and off he goes. That way the joke doesn't wear out.
 - Write down his clear words. When one comes true, wait and let the players find it themselves.
 - He never solves anything for them. He gives them a little help and a tip before the fight, and the rest is up to them.
-- Don't kill him. He is the one the players are happy to see again.
+- Kill him as often as you want. He always comes back (see *He dies. A lot.*).
 
 ## What he gives them
 
