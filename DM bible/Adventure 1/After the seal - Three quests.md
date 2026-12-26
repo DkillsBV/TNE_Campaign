@@ -50,7 +50,7 @@ A muster camp where the army is gathering.
 
 ## The second battle of Anvilford
 
-Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). She has not healed since the seal fight: Vaskor's power fuels her, but it clashes with the power of **Alkeides**, which Kairos used against her there. That is why her wounds don't heal. She is also too focused on conquest to rest. What they found out decides how ready their side is.
+Party level 5. This is where they kill [[Vashtera Aupeth III]]. She starts at **50% HP** (75 of 150). She has not healed since the seal fight: Vaskor's power fuels her, but it clashed with the power of **Alkeides**, which Kairos used against her there. The two powers merged in that fight, and that locks Vaskor's half out of the power to heal her. She is also too focused on conquest to rest. What they found out decides how ready their side is.
 
 **Vaskor's Favour:** every character who accepted his offer in room 9 of [[The Seal Dungeon]] deals **-3 damage on every damage roll** (minimum 0) for this whole battle. Those who refused are unaffected.
 
