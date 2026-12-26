@@ -4,6 +4,8 @@ _The frozen bastion beyond Firk and Unton_
 
 Taginumn is the coldest nation on the continent, sitting at a near-constant chill of around 5°C even at the height of its short summers — a climate few races can call comfortable, but that Taginumn's people have never treated as a hardship. The kingdom's fortress-capital sits behind walls of quarried ice-stone that have never fallen to a besieging army — not because no one has tried, but because no army has ever managed to keep a siege alive through a Taginumn winter. The cold itself is Taginumn's oldest soldier, and its people have simply learned to be its allies rather than its victims.
 
+That cold is more than weather. The land itself is steeped in **frost magic**, which is why Taginumn lies under snow while its neighbors, only a border away, plow their fields and walk through green forests.
+
 This is a kingdom built on old oaths rather than shifting politics. Its great houses swear fealty not merely to the crown but to the land itself, in ceremonies barely changed in centuries, before standing stones older than most of Dravethis's written history. Taginumn does not chase glory or expansion — it has never needed to. It endures, the way it always has, and lets softer nations wear themselves out chasing things Taginumn was never interested in.
 
 ### Its People
