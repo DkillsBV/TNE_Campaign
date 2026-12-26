@@ -28,6 +28,8 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 [[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
 
+**Influenced, not seduced.** As long as [[Vashtera Aupeth III]] is Vaskor's vessel, he only influences Isaveth. She feels that something is pulling at her and she pushes back, but she doesn't know what it is. He only really tries to win her over once her mother is dead (see *What happens to her*).
+
 ## What she knows
 
 - Her mother is killing every other race inside the empire's borders. Isaveth knows this, and she knows it is deliberate. She does not know why, and she knows nothing about the magic or about what the killing pays for.
