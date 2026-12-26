@@ -7,7 +7,7 @@ Medium Humanoid (Human), Lawful Neutral
 
 - **AC** 15 (shield, gambeson)
 - **HP** 1
-- **Speed** 30 ft
+- **Speed** 9 m
 
 | STR | DEX | CON | INT | WIS | CHA |
 |---|---|---|---|---|---|
@@ -19,11 +19,11 @@ Medium Humanoid (Human), Lawful Neutral
 
 **Traits**
 - **Fodder.** Any damage reduces the Shieldbearer to 0 HP. A missed attack, or a successful save against an effect that deals damage, does nothing to it.
-- **Shield Wall.** While the Shieldbearer is within 5 ft of another Shieldbearer, both have +1 AC.
+- **Shield Wall.** While the Shieldbearer is within 1.5 m of another Shieldbearer, both have +1 AC.
 
 **Actions**
-- **Mace.** Melee Attack Roll: +3, reach 5 ft. Hit: 4 (1d6 + 1) bludgeoning damage.
-- **Shield Bash (Recharge 6).** Melee Attack Roll: +3, reach 5 ft. Hit: 3 (1d4 + 1) bludgeoning damage, and the target is pushed 5 ft away from the Shieldbearer.
+- **Mace.** Melee Attack Roll: +3, reach 1.5 m. Hit: 4 (1d6 + 1) bludgeoning damage.
+- **Shield Bash (Recharge 6).** Melee Attack Roll: +3, reach 1.5 m. Hit: 3 (1d4 + 1) bludgeoning damage, and the target is pushed 1.5 m away from the Shieldbearer.
 
 ## Notes
 

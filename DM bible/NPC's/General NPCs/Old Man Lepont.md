@@ -325,7 +325,7 @@ Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
 
 - **AC** 13
 - **HP** 22 (5d6 + 5)
-- **Speed** 30 ft, Swim 30 ft
+- **Speed** 9 m, Swim 9 m
 - **Initiative** +3 (13)
 
 | STR | DEX | CON | INT | WIS | CHA |
@@ -343,10 +343,10 @@ Small Humanoid (Gnome, as far as any spell can tell), Chaotic Good
 
 **Actions**
 - **Multiattack.** He makes two Flicked Card attacks.
-- **Flicked Card.** Ranged Attack Roll: +5, range 60 ft. Hit: 5 (1d4 + 3) force damage.
-- **Pole.** Melee Attack Roll: +5, reach 10 ft. Hit: 6 (1d6 + 3) bludgeoning damage.
+- **Flicked Card.** Ranged Attack Roll: +5, range 18 m. Hit: 5 (1d4 + 3) force damage.
+- **Pole.** Melee Attack Roll: +5, reach 3 m. Hit: 6 (1d6 + 3) bludgeoning damage.
 
 **Bonus Actions**
-- **Deal a Card (3/Day).** One creature within 60 ft regains 1d4 HP.
+- **Deal a Card (3/Day).** One creature within 18 m regains 1d4 HP.
 
 **It doesn't count.** He doesn't really die, so nothing that feeds on a death works on him. [[Vashtera Aupeth III]] gets no HP from her Stolen Life when he goes down. The same goes for [[Hild]].

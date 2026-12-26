@@ -11,7 +11,7 @@ Party: 5 players (Rogue, Sorcerer, Warlock, Paladin, Druid), first-timers. They 
 She appears when the party is already low on HP. Her single attack is meant to end the fight in one shot.
 
 **Decree of the Motherhouse** · Action · no attack roll
-- Every creature she chooses within 60 ft is instantly knocked out. There is no damage roll and no save. This is the [[Massive damage]] rule at its extreme: she is far beyond the half-HP threshold.
+- Every creature she chooses within 18 m is instantly knocked out. There is no damage roll and no save. This is the [[Massive damage]] rule at its extreme: she is far beyond the half-HP threshold.
 - A creature knocked out this way is at 0 HP and unconscious, and rolls death saving throws as normal. In the lore it is not dead: the Empress spares them on purpose, and if a character would die, her priests stabilise them, so the party wakes up captured. This is my suggestion for keeping everyone alive, so change it if you want deaths to be real.
 - This is the first-battle version only. The level-5 fight uses the full damage version in her stat block.
 
@@ -43,7 +43,7 @@ Medium Humanoid (Human), Lawful Evil
 
 - **AC** 18 (ceremonial plate, shield of the Motherhouse)
 - **HP** 150 (20d8 + 60)
-- **Speed** 30 ft
+- **Speed** 9 m
 - **Initiative** +1
 
 | STR | DEX | CON | INT | WIS | CHA |
@@ -60,19 +60,19 @@ Medium Humanoid (Human), Lawful Evil
 
 **Traits**
 - **Legendary Resistance (3/Day).** If she fails a saving throw, she can choose to succeed instead.
-- **Stolen Life.** When a creature within 60 ft of her drops to 0 HP, she regains 10 HP.
+- **Stolen Life.** When a creature within 18 m of her drops to 0 HP, she regains 10 HP.
 - **Spellcasting.** Wisdom, spell save DC 17, +9 to hit with spell attacks.
   - At will: *guidance*, *sacred flame*
   - 3/day each: *spirit guardians*, *bestow curse*, *dispel magic*
 
 **Actions**
 - **Multiattack.** She makes two Sanctified Scepter attacks.
-- **Sanctified Scepter.** Melee Attack Roll: +9, reach 5 ft. Hit: 8 (1d8 + 4) bludgeoning damage plus 9 (2d8) radiant damage.
-- **Decree of the Motherhouse (Recharge 5-6).** Each creature of her choice within 60 ft makes a DC 15 Dexterity save with advantage, taking 33 (6d10) radiant damage on a failed save, or half as much on a success. A creature knocked out by it rolls death saving throws with advantage.
+- **Sanctified Scepter.** Melee Attack Roll: +9, reach 1.5 m. Hit: 8 (1d8 + 4) bludgeoning damage plus 9 (2d8) radiant damage.
+- **Decree of the Motherhouse (Recharge 5-6).** Each creature of her choice within 18 m makes a DC 15 Dexterity save with advantage, taking 33 (6d10) radiant damage on a failed save, or half as much on a success. A creature knocked out by it rolls death saving throws with advantage.
 
 **Legendary Actions** (3 per round, one at the end of another creature's turn)
 - **Sacred Flame.** She casts *sacred flame* (1 action).
-- **Stolen Pull.** One creature within 30 ft makes a DC 17 Constitution save or takes 10 (3d6) necrotic damage and she regains the same number of HP (2 actions).
+- **Stolen Pull.** One creature within 9 m makes a DC 17 Constitution save or takes 10 (3d6) necrotic damage and she regains the same number of HP (2 actions).
 - **Move.** She moves up to half her speed without provoking opportunity attacks (1 action).
 
 **First battle (level 3).** She uses the instant-knockout version of Decree described above. It needs no roll because the party is already low and she does not take the fight seriously.

@@ -2,7 +2,7 @@ Daughter of [[Old Man Lepont]] and deckhand on his ferry · Recurring NPC, all a
 
 ## Who she is
 
-A goliath woman who looks like she is in her forties, from the [[Kingdom of Taginumn]], about 7 feet 6 inches tall. She does all the heavy work on the ferry and most of the thinking. Nothing surprises her any more. She is the only person in the world who understands [[Old Man Lepont]], and she doesn't think that is special.
+A goliath woman who looks like she is in her forties, from the [[Kingdom of Taginumn]], about 2.30 m tall. She does all the heavy work on the ferry and most of the thinking. Nothing surprises her any more. She is the only person in the world who understands [[Old Man Lepont]], and she doesn't think that is special.
 
 She is his real daughter. When she was a child he was never home, because all he cared about was power. By the time he came back she was grown, and she didn't recognise him. He offered her a story to make up for it, and she let him in to hear the end. He isn't finished yet, and she knows very well why. They are both from [[Kingdom of Taginumn|Taginumn]], and back then he was a goliath himself, a giant even among them. The players can read their story in the Bible without the names: [[Their will and its child]].
 
@@ -94,7 +94,7 @@ Medium Humanoid (Goliath, as far as any spell can tell), Neutral Good
 
 - **AC** 12 (leather vest)
 - **HP** 52 (7d8 + 21)
-- **Speed** 35 ft
+- **Speed** 10.5 m
 - **Initiative** +1 (11)
 
 | STR | DEX | CON | INT | WIS | CHA |
@@ -113,8 +113,8 @@ Medium Humanoid (Goliath, as far as any spell can tell), Neutral Good
 
 **Actions**
 - **Multiattack.** She makes two Boathook attacks.
-- **Boathook.** Melee Attack Roll: +7, reach 10 ft. Hit: 10 (1d10 + 5) piercing damage.
-- **Rope.** One Large or smaller creature within 20 ft makes a DC 15 Strength save. On a failed save it is pulled up to 15 ft toward her and falls prone.
+- **Boathook.** Melee Attack Roll: +7, reach 3 m. Hit: 10 (1d10 + 5) piercing damage.
+- **Rope.** One Large or smaller creature within 6 m makes a DC 15 Strength save. On a failed save it is pulled up to 4.5 m toward her and falls prone.
 
 **Bonus Actions**
-- **Deal a Card (3/Day).** One creature within 60 ft regains 1d4 HP. She does it without looking.
+- **Deal a Card (3/Day).** One creature within 18 m regains 1d4 HP. She does it without looking.
