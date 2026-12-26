@@ -18,7 +18,11 @@ He made himself a tiny old gnome on purpose. He had looked down on people his wh
 
 ### The frost of Taginumn
 
-The frost magic in [[Kingdom of Taginumn]] is his. When he left with [[Hild]], he blessed the land as an eternal thank you, because it had looked after her when he had not. The cold is that blessing: it keeps every army out, and the people who live there are at home in it. Nobody in Taginumn knows where it comes from.
+The frost magic in [[Kingdom of Taginumn]] is his. When he left with [[Hild]], he blessed the land as an eternal thank you, because it had looked after her when he had not. It was always cold there, but not this bad. His thanks made it worse: now it keeps every army out, and the people who live there are at home in it.
+
+The blessing also went into the rock. The ice crystals in the ore of [[Grael]], just north of Taginumn, come from it too: that is the **ice-touched ore** that made Grael rich.
+
+Nobody in Taginumn or Grael knows where any of this comes from.
 
 ## Why he hates Vaskor
 
