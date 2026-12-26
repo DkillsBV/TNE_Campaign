@@ -57,6 +57,7 @@ Statues of three women of the Aupeth line who serve him: Maelisse Aupeth (Vashte
 
 - **Now:** **+3 to every damage roll** (weapons and spells). It lasts through rooms 10 and 11 and until the party chooses to fight [[Vashtera Aupeth III]] at Anvilford.
 - **At Anvilford:** the Favour turns. In the second battle everyone who accepted deals **-3 damage on every damage roll** (minimum 0). It lasts the whole battle.
+- **Why he protects her:** when [[Vashtera Aupeth III]] dies, nothing holds him anymore, but he doesn't know if he could survive that. A vessel for his power is better than risking his own death.
 - Note who accepted. Those who refused are unaffected either way. See [[After the seal - Three quests]].
 
 ## 10. The Last Ward (combat + puzzle)

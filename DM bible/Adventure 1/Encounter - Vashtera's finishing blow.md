@@ -36,7 +36,7 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 - A battlefield west of the Ironfield, with a road, a ditch or a low wall running across it. Shieldbearers hold the front, Conscripts press behind and around them, and the Sergeants stay at the back of their groups.
 - Not all 100 are in contact at once. Only a limited number can reach the party, because they need room to stand. Keep about 12 to 16 soldiers in contact with the party at any time, and as each one dies, a new one steps in. The Unton soldiers hold the rest of the army back, so the sea of soldiers around the party is a battle line, with Unton soldiers fighting in it.
-- The soldiers are not trying to kill. They have orders to take the party alive, so they target to wound and avoid killing blows if they can.
+- The soldiers are not trying to kill. They have orders to take the party alive, because [[Vashtera Aupeth III]] wants to question them, so they target to wound and avoid killing blows if they can.
 - Expect the party to take real damage, since the point is that they are low by the time she appears.
 
 ## Running 100 soldiers
@@ -84,9 +84,9 @@ Then she uses **Decree of the Motherhouse** (first-battle version: no roll and n
 
 ## Aftermath
 
-- The party wakes up captured and disarmed, in captivity south of the seal. That is far from Anvilford: [[Vashtera Aupeth III]] teleported them there while they were knocked out.
+- The party wakes up captured and disarmed, in captivity south of the seal. That is far from Anvilford: [[Vashtera Aupeth III]] teleported them there while they were knocked out, to question them.
 - **Their gear** is in the cave with the seal, where she has people. They took it there so the party would be weak.
-- She lets them go because in her eyes they are too weak to matter (see [[Vashtera Aupeth III]] for her reasons, and [[The Price of the First Crown]] for the larger story). She tells no one, so to her own soldiers and everyone else they are escaped prisoners, and the soldiers try to stop them.
+- After the questioning she lets them go, because in her eyes they are too weak to matter (see [[Vashtera Aupeth III]] for her reasons, and [[The Price of the First Crown]] for the larger story). She tells no one, so to her own soldiers and everyone else they are escaped prisoners, and the soldiers try to stop them.
 - **What leads them to the seal:** once they are out, they see a beam of purple light in the north. It comes from the cave on the island, where the seal is being opened (see [[The Seal Dungeon]]). If they don't go there, a patrol drives them towards it.
 - **Why Anvilford still stands afterwards:** [[Old Man Lepont]]. [[Vashtera Aupeth III]] is gone with the party, he gets up again and finishes what the players started: he and [[Hild]] deal with the enemy groups that are still left. The more groups the party defeated, the less there is left to do and the less damage the town takes. The party doesn't see this and only hears about it later.
 - Leave them one clue from the clue ladder in [[The Price of the First Crown]].

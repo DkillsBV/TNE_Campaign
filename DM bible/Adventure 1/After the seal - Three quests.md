@@ -2,19 +2,19 @@ ONLY FOR THE DM · Party level 4 · 5 players · After [[The Seal Dungeon]]
 
 ## How it works
 
-The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] tries to win them over. They get a long rest there, as her guests who can't leave. There are three separate quests, in this order: get out, spy on the army, warn the others. After that, the **second battle of Anvilford** begins.
+The party lands in the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] tries to win them over. They get a long rest there, as her "guests": they aren't there out of free will, and they can't leave. There are three separate quests, in this order: get out, spy on the army, warn the others. After that, the **second battle of Anvilford** begins.
 
 ## 1. Get out of the capital
 
 Vashtera is polite, sure of herself and right in front of them. She offers them a place at her side, because they are defiant and strong-willed. That is what changed her mind: before, they were too weak to matter. Most of them aren't human, and normally that is reason enough for her to get rid of them. But [[Vaskor, the Stolen Crown]] wants them, and what he wants counts for more than her own rules.
 
-**They keep their gear.** They are her guests, and [[Vaskor, the Stolen Crown]] forces her to be nice to them.
+**They keep their gear.** They are her "guests", and [[Vaskor, the Stolen Crown]] forces her to be nice to them.
 
 **Why they can't just attack her:** she is at half HP, but her army is all around her, and they saw at Anvilford what that army can do. They know they can't take it.
 
 - **Roleplay:** her offer. She doesn't need an answer today, and she doesn't believe that anyone says no.
 - **Meet [[Isaveth Aupeth]]:** this is where the party gets to know her and like her, before the tea. She can't act against her mother's word, so she never says that she is helping. She leaves a door unlocked, a key on a table and a map where they will find it.
-- **Combat (only if they are caught):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
+- **Combat (only if they are caught,** because these guests aren't allowed to leave**):** 1 [[Imperial Sergeant]], 3 [[Imperial Shieldbearer]] and 8 [[Imperial Conscript]].
 - **The way out** leads north, to [[Cangansov]].
 - **Success:** they are out, they know that she is preparing her armies, and they carry a paper that proves it.
 - **Failure:** they still get out, but without the paper, and the alarm is raised.
