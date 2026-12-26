@@ -163,7 +163,7 @@ What he does:
 - **He helps them turn the tide,** but he doesn't make it easy. The party still has to win the fight.
 - **He deals real cards at the table.** Put an Uno deck on the table. That is the game nobody in the world can work out.
 
-Each player draws 2 cards and chooses which one is which:
+Only the players get cards, never the enemies. Each player draws 2. Whoever has 2 cards that aren't number cards can redraw one of them. Then they choose which one is which:
 
 1. **The healing.** That card heals 1d4 (at level 5), whatever is on it.
 2. **The side effect.** That card does what the table says, once, at any moment in this fight.
@@ -175,7 +175,7 @@ Each player draws 2 cards and chooses which one is which:
 | Green number | Heal 1d4 extra |
 | Yellow number | Add 1d4 to one attack roll, check or saving throw |
 | Skip | One enemy can't take reactions until its next turn |
-| Reverse | Everyone rolls initiative again, enemies too. The new order starts at the top of the next round |
+| Reverse | The players roll initiative again, the enemies keep theirs. The new order starts at the top of the next round |
 | +2 | Add 2d6 damage to one hit |
 | +4 | Add 4d6 damage to one hit |
 | Wild | Use it as any other card, except +4 |
