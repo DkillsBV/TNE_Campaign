@@ -158,13 +158,17 @@ He never says what they should do with the tip, and the party still has to win t
 
 **Finding a tip:** look in the enemy's stat block for what it is weak to, what makes it stronger or what it is about to do, and pick one word for it.
 
-## Idea: the one time they understand him (not final)
+## His pep talks
 
-The first time they see him after [[Isaveth Aupeth]] is taken, he says one short sentence slowly, and every word is clear. No laugh and no waving:
+When the party needs it, he gives them a pep talk: after a lost battle, before a big fight, or when one of them has given up. He means every word of it, and it comes out in a very, very heavy accent. If they listen well they catch about half of it, and that half is enough.
 
-> "I am sorry about your friend."
+Say it slower than his normal talking, low and dead serious. Nobody laughs at the table until he is finished.
 
-Then he picks up his pole, and the next sentence is a mess again.
+- **After a lost battle:** "Lissen t'me, cher. Y'all got knock' down, dass all. Dem floor don' want ya. So whatcha doin' onnit, hahn? Git UP."
+- **Before a big fight:** "She big, she mean, she gotta fancy hat. An' you? You got dem four idjits nexta ya. Ah'd bet on dem idjits. Ah DID bet on dem idjits."
+- **After [[Isaveth Aupeth]] is taken:** "Dat girl, she pour ya tea, non? Den she waitin' on ya. Tea don' stay warm fo'ever, cher. Go git 'er."
+
+If somebody asks [[Hild]] what he said: "You heard him."
 
 ## Not decided
 

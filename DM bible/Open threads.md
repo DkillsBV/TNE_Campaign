@@ -28,7 +28,6 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 ## Characters
 
 - [x] **What [[Old Lepont]] really is.** The answer is on his page.
-- [ ] **The one time they understand him.** The idea is after [[Isaveth Aupeth]] is taken, but it is not final.
 - [ ] **How Old Lepont gets from one river to the next.**
 - [x] **How Old Lepont helps the party.** They meet him regularly, and he gives them Heroic Inspiration, a little healing and a tip before the fight. See his page.
 - [ ] **[[Hild]].** Why she is on a ferry when she swore the Long Oath.
