@@ -191,6 +191,20 @@ When the party needs it, he gives them a pep talk: after a lost battle, before a
 | **They don't know where to go** | "Yoo look at ze map, yoo look at ze map... ze map duz not WOHK, mon ah-MEE. Peek wun. Eef eet eez rohng, zair eez ohl-WAYZ a boht." | You look at the map, you look at the map... the map does not walk, my friend. Pick one. If it is wrong, there is always a boat. |
 | **Somebody thinks they aren't good enough** | "Yoo seenk ze beeg 'ee-ROHZ, zey know what zey do? NON! Zey just do eet weez a bet-TAIR 'AT." | You think the big heroes, they know what they do? No! They just do it with a better hat. |
 | **They won** | "Yoo SEE? I sed eet. I sed eet ze 'ohl time! No-boh-DEE oon-dair-STAHN me, but I SED EET!" | You see? I said it. I said it the whole time! Nobody understand me, but I said it! |
+| **Somebody rolls a natural 20** | "Oh la LAH! Yoo see zat? ZAT eez my boy! I teach 'eem no-SEENG!" | Oh la la! You see that? That is my boy! I teach him nothing! |
+| **Somebody rolls a natural 1** | "Okay. Okay. We nev-AIR speak of zees. I tell only 'EELD. And ze feesh." | Okay. Okay. We never speak of this. I tell only Hild. And the fish. |
+| **They keep planning forever** | "Yoo tohk, yoo tohk, yoo tohk... ze DRAH-gon, 'ee eez dead of old AGE." | You talk, you talk, you talk... the dragon, he is dead of old age. |
+| **They want to split up** | "Yoo go lef, 'ee go right. Beau-tee-FOOL. I deeg two 'OLES." | You go left, he go right. Beautiful. I dig two holes. |
+| **They walked into a trap** | "Eet say DAN-JAIR. Een beeg let-TAIRS. And yoo sink: ah, zees eez foor ozzair PEE-POL." | It say danger. In big letters. And you think: ah, this is for other people. |
+| **They have no money left** | "Mo-NAY, she come, she go. Like my first wife. And my SEC-OND wife. Same wo-MAHN." | Money, she come, she go. Like my first wife. And my second wife. Same woman. |
+| **Somebody is in love** | "Do not say eet weez flow-AIRS. Say eet weez CHEESE. Flow-airs, zey DIE. Cheese, 'ee get bet-TAIR." | Do not say it with flowers. Say it with cheese. Flowers, they die. Cheese, he get better. |
+| **Somebody lied and got caught** | "Yoo lie like my fee-SHING. Beeg stoh-REE, no FEESH." | You lie like my fishing. Big story, no fish. |
+| **Somebody wants revenge** | "Yoo are ahn-GREE, and yoo are RIGHT. But ahn-gree, zat eez ze fie-YAIR. Yoo cook weez eet. Yoo do not SLEEP een eet." | You are angry, and you are right. But angry, that is the fire. You cook with it. You do not sleep in it. |
+| **Somebody is ashamed of what they did** | "Yoo do a bad sing. So now yoo do a GOOD sing. And zen an-ohz-ZAIR. One day yoo loose ze COUNT." | You do a bad thing. So now you do a good thing. And then another. One day you lose the count. |
+| **The night before the big day** | "Eat sum-SEENG. Sleep a leetle. And tek off ze BOOTS, mon ah-MEE. No-boh-DEE want to die weez zat SMELL." | Eat something. Sleep a little. And take off the boots, my friend. Nobody want to die with that smell. |
+| **They ask how old he is** | "'Ow OLD? When I was yong, ze ree-VAIR, she was a PUD-DELL." | How old? When I was young, the river, she was a puddle. |
+| **They ask who he really is** | "Me? I am evree-boh-DEE. A leetle beet. But most-LEE ze moos-TASH." | Me? I am everybody. A little bit. But mostly the moustache. |
+| **He says goodbye** | "I do not say good-BYE. Good-bye eez foor pee-pol 'oo pay ATT-ENTION." | I do not say goodbye. Goodbye is for people who pay attention. |
 
 If somebody asks [[Hild]] what he said: "You heard him."
 
