@@ -25,7 +25,7 @@ A muster camp where the army is gathering.
 - **Find:** how big the army is, where it is going and when it leaves. Each one is a separate scene.
 - **How big:** about 20,000 soldiers. The 2,500 at Anvilford were only the first part. This time the orcs are there too: [[Empire of Am Aupeth]] forces them to fight as shock troops.
 - **When it leaves:** in six months. It has to come together from all over the empire first. [[Vashtera Aupeth III]] has no allies, so she has to do it all with her own soldiers. That is why she can't strike while the others are finding each other.
-- **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start.
+- **Where it is going:** all the way to the east, in one fell sweep. [[Unton]] is only the start. She keeps [[Everg]] for last. Until now Am Aupeth didn't dare to touch it, because it is the holy place of [[Dorvek, Seat of the Forge]], but with Vaskor's power behind her she isn't afraid of a god anymore.
 - **Combat:** on the way out, 1 [[Imperial Sergeant]], 4 [[Imperial Shieldbearer]] and 12 [[Imperial Conscript]].
 - **Success:** all three answers.
 - **Failure:** they get out with only what they found.

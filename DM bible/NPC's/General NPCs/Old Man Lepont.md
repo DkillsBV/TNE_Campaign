@@ -30,7 +30,7 @@ Nobody in Taginumn or Grael knows where any of this comes from.
 
 [[Vaskor, the Stolen Crown]] tried to become a god by taking crowns, oaths and followers from others. When he tore the good out of himself (its name is **Alkeides**), he was too powerful for the twelve to step in. They had to stand there and watch, and could only seal him afterwards, when the split had weakened him. They believe that the good in him died that day, and that good half would have won if he had really become a god.
 
-Back then the twelve still had their will themselves, because he didn't carry it yet. Now he does, and that is why they can't seal Vaskor a second time.
+Back then the twelve still had their will themselves, because he didn't carry it yet. Now he is the one who mainly embodies it, and that is why they can't seal Vaskor a second time. The twelve still have a little of it left: enough to meet in the [[CONCORD HALL, Seat of the Senate]], decide things and look after their own domains, but not enough for something as big as a seal.
 
 He can't do it himself either. He only has magic, he doesn't control the twelve domains, and it is the domains that have the power to seal.
 
