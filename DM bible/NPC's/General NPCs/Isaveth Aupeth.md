@@ -26,7 +26,7 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 ## How she is bound
 
-[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to Vaskor, and she does, but she cannot act against her mother's word.
+[[Vashtera Aupeth III]] swore an oath to [[Vaskor, the Stolen Crown]] when Maelisse died. Isaveth was still small, and her mother's word binds her too. Isaveth did not make the oath and never agreed to it, but she cannot break it by herself. The oath lasts as long as her mother lives, and it ends the moment Vashtera dies. She can stand up to whatever pulls at her, and she does, but she cannot act against her mother's word.
 
 **Influenced, not seduced.** As long as [[Vashtera Aupeth III]] is Vaskor's vessel, he only influences Isaveth. She feels that something is pulling at her and she pushes back, but she doesn't know what it is until the party tells her about him. He only really tries to win her over once her mother is dead (see *What happens to her*).
 
@@ -40,7 +40,7 @@ To become a just queen, not an Empress. She wants to end the killing, protect ev
 
 ## Why she is the third statue
 
-The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she is not afraid of him, and he has not noticed that this is a problem for him.
+The statue in room 7 shows her as she is now, calm and with her eyes open. It is carved before she has reigned, because [[Vaskor, the Stolen Crown]] already counts her as the next to serve him. The first two statues, Maelisse and [[Vashtera Aupeth III]], look afraid. She does not, because she isn't afraid of what pulls at her, even before she knows that it is him, and he has not noticed that this is a problem for him.
 
 ## What happens to her
 
@@ -65,7 +65,7 @@ This comes after the party has bonded with her and after she has refused his off
 ## Hooks for later
 
 - She can help the party in secret, with a message, a key or information about the capital. The party meets her for the first time in the capital, where she quietly helps them get out (see [[After the seal - Three quests]], quest 1).
-- Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has already said no to him.
+- Killing [[Vashtera Aupeth III]] makes Isaveth queen, and Vaskor will want her next. The moment Vashtera dies, her oath ends, so Isaveth is free of it. Vaskor also gets a true physical form then, at the cave in the [[Frostscale Range]] on [[Navaerith]] (see [[After the seal - Three quests]]), and she is the one person who has pushed back against him all this time.
 - She is the one person who could run the empire differently. She wants the title of queen, and the party can help her get it.
 - If the party spares or protects her, Am Aupeth's ruler owes them something.
 
