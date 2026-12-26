@@ -146,6 +146,7 @@ He doesn't fight. In both battles of Anvilford he and Hild take people across th
 
 When the party is on the brink of losing, he comes. He doesn't save them. He gives them a pep talk, and this time they understand every word. Then every character gets **Heroic Inspiration**.
 
+- **When:** fights they can still win, such as the final fight against [[Vashtera Aupeth III]], or a mini boss that got out of hand (a tarrasque, for example). Not the first battle of Anvilford, because they are meant to lose that one.
 - **How often:** once per adventure, or when it really, really matters.
 - **Any other time:** roll 1d100 to see if he shows up.
 
