@@ -1,5 +1,7 @@
 _The pale expanse south of Cangansov_
 
+![[Empire of Am Aupeth heraldry.png|700]]
+
 Am Aupeth was once a modest matriarchal kingdom, ruled — as it has been for as long as records survive — by an unbroken line of Empresses descended from the first **Motherhouse**, which declared that only a woman's hand could hold the realm together. Sons of the royal line are honored but constitutionally barred from the throne.
 
 Under the current Empress, **Vashtera Aupeth III**, that quiet kingdom became something else entirely. The Motherhouse began preaching a new doctrine: that the surrounding lands were never truly foreign, only _unreunited_ — territories stolen from Am Aupeth's rightful inheritance generations ago, and that humanity, guided by the Empress's sacred bloodline, was owed their return. Within the last several years, this doctrine has been made real. Neighbor after neighbor has been folded into the empire — through arranged marriages that ended conveniently in a groom's early death, through debt and engineered famine, and through open war fought with a brutality now whispered about as far as Taginumn. State criers call it reunification. Everyone else calls it conquest.

@@ -1,5 +1,7 @@
 _The dark ridgelands east of Lansoomeshiz_
 
+![[Tuis heraldry.png|700]]
+
 ### The Landing
 
 Two hundred and fifty years ago, the grey highlands east of what is now Lansoomeshiz belonged to scattered clans loosely tied to Untore's outer reaches — the land to the west was nothing yet either, just unclaimed woodland dotted with the earliest hidden hamlets of refugees who hadn't yet thought to call themselves a nation. Into this came the ships: a fleet of exiles from **Malagaerûn**, a distant continent whose name now survives in Tuis only in old ship-registries and war-songs, fleeing a homeland collapse their descendants still argue about — a war, a famine, a broken dynasty, depending on whose account you trust. What's certain is that they didn't ask to settle. They took the ridgelands by force, driving off or subjugating the clans already living there within a single brutal generation, and built Tuis on ground that was never theirs to begin with.

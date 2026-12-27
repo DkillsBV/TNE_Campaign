@@ -1,5 +1,7 @@
 _The wealthy south-eastern coast beside Taginumn_
 
+![[Baval Pen heraldry.png|700]]
+
 ### Gold Before Crowns
 
 Baval Pen was never the largest power on the continent, and it has never needed to be. Where other nations measure themselves in territory or ancient bloodlines, Baval Pen measures itself the way it always has: in ledgers. Its harbors sit astride some of the richest trade routes in the region, and generations of shrewd merchant-lords turned a modest coastal holding into what is, by any honest accounting, the wealthiest nation on the continent — a fortune built on shipping tariffs, mineral concessions bought cheap off desperate neighbors, and a court that has always understood that a well-placed loan wins more wars than a well-placed sword.

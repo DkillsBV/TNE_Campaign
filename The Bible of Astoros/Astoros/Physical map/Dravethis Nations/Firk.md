@@ -1,5 +1,7 @@
 _The grey uplands between Lansoomeshiz, Wesch, and Tuis_
 
+![[Firk heraldry.png|700]]
+
 ### An Old, Steady Hand
 
 Firk is not a nation known for drama, and it prefers it that way. Settled for centuries by a patchwork of highland clans that formalized into a single kingdom well before most of its neighbors had settled their own borders, Firk has built its reputation on being reliable rather than remarkable — steady trade, unspectacular but competent governance, and a foreign policy best summarized as _stay out of other people's wars long enough that they eventually need you for something_. It has watched Cangansov bleed, Manorn Nore squabble, and Am Aupeth rise with the detached patience of a nation that has learned, correctly, that outlasting a crisis is usually cheaper than winning one.

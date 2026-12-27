@@ -1,5 +1,7 @@
 _The small, ambitious highland nation beside Firk_
 
+![[Virk heraldry.png|700]]
+
 ### A Nation Out of Impatience
 
 Virk is barely ten years old, and it knows it — every civic building, every newly minted coin, every over-eager trade agreement carries the slightly try-hard energy of a nation that split off from its parent specifically because it thought it could do things faster and bolder. Where Firk is patient, Virk is restless. Where Firk waits to be needed, Virk goes looking for relevance, aggressively courting trade deals, positioning itself as a mediator between Wesch and Lansoomeshiz, and generally behaving like a nation twice its size and age would.
