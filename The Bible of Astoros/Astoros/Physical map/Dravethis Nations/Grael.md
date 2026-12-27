@@ -1,5 +1,7 @@
 _The ore-rich highlands north of the Kingdom of Taginumn_
 
+![[Grael heraldry.png|700]]
+
 ### The Miners' Republic
 
 Grael was never conquered, married into an empire, or born from tragedy — it was built, quite deliberately, on money. Generations ago, dwarven prospectors discovered a rare, ice-touched ore running deep through the highland rock, prized by smiths and engineers across the continent for weapons and tools that could withstand the harshest cold without cracking. What began as a handful of scattered dwarven mining camps — too small individually for any neighboring power to bother annexing — grew wealthy fast enough that by the time larger kingdoms took real notice, the camps had already pooled their fortunes, hired their own guards, and bought enough influence to make annexation more expensive than simply recognizing them as a nation in their own right.

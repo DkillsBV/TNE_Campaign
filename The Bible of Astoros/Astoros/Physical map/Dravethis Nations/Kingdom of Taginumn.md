@@ -1,5 +1,7 @@
 _The frozen bastion beyond Firk and Unton_
 
+![[Kingdom of Taginumn heraldry.png|700]]
+
 ### Winter's Own Kingdom
 
 Taginumn is the coldest nation on the continent, sitting at a near-constant chill of around 5°C even at the height of its short summers — a climate few races can call comfortable, but that Taginumn's people have never treated as a hardship. The kingdom's fortress-capital sits behind walls of quarried ice-stone that have never fallen to a besieging army — not because no one has tried, but because no army has ever managed to keep a siege alive through a Taginumn winter. The cold itself is Taginumn's oldest soldier, and its people have simply learned to be its allies rather than its victims.

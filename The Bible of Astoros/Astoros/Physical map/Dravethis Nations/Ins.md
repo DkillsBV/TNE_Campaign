@@ -1,5 +1,7 @@
 _The gnomish republic of the eastern coast_
 
+![[Ins heraldry.png|700]]
+
 ### The Nation That Remembers Being Hungry
 
 Ins began as a famine. A generation of gnome tinker-clans, scattered along the eastern coast and trading what they made for what they could not grow, saw a run of failed harvests turn into winters where entire clans went without. Nobody came to help. Some neighbours could not spare the grain, and some chose not to. The clans that survived swore that it would never happen again, and the way they chose to make sure of it was not to grow larger or stronger, but to become something every neighbour needed.

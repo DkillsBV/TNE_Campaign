@@ -1,5 +1,7 @@
 _Crimson lands beneath the shadow of Untore_
 
+![[Walingand heraldry.png|700]]
+
 One of the oldest nations on the continent, Walingand traces its founding to ancient elven waystone circles raised over eleven centuries ago, when the land was known as _Ael'wyn Sorreth_, "the Waiting Wood." While younger kingdoms rose through conquest, Walingand endured through patience — a small, insular realm respected by its neighbors for remembering what no other dynasty could.
 
 That changed a generation ago, when **Cerrehiven**, until then the north-eastern province of Cangansov — home to halflings, gnome tinker-clans, and human foresters, worn down by two generations of border wars between Cangansov and Manorn Nore — offered its lord's daughter in marriage to Walingand's elder-queen **Sillevane Duskthorn** in exchange for protection. The union was sealed without a single battle, and Walingand grew larger than at any point in its recorded history.

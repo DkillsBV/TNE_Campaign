@@ -1,5 +1,7 @@
 _The eastern coast beyond Ins and Grael_
 
+![[Everg heraldry.png|700]]
+
 ### Fire and Faith
 
 Everg is small, and has never once needed to be anything more. Where its neighbors measure themselves in territory, armies, or gold, Everg measures itself in two things it has never had to share the continent's respect for: the quality of what its forges produce, and the weight of what its temples hold. It is, by near-universal agreement, home to the finest blacksmiths in Dravethis — and the holiest seat on the continent for **Dorvek, Seat of the Forge**, god of smithing, craft, and oaths.

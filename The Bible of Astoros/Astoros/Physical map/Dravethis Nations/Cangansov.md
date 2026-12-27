@@ -1,5 +1,7 @@
 _The war-scarred heartland between Manorn Nore and Am Aupeth_
 
+![[Cangansov heraldry.png|700]]
+
 Cangansov has never had the luxury of being left alone. Wedged between the raiding coasts of Manorn Nore, the old elven border of Walingand, and now the swelling ambitions of Am Aupeth to the south, it occupies some of the most fought-over ground on the continent — and its history reads accordingly: a long, grinding record of border wars, occupations, and territory lost as often as it's been reclaimed.
 
 ### A History of Being Fought Over

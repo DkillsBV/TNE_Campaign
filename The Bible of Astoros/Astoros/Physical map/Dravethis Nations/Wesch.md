@@ -1,5 +1,7 @@
 _The contested marches between Cangansov and Firk_
 
+![[Wesch heraldry.png|700]]
+
 ### A Border That Became a Nation
 
 Wesch was never meant to be a nation. It began as a string of fortified farms and watch-towers on the wide, rolling ground between Cangansov and the grey uplands of Firk, held by march-lords who answered to whichever crown was strongest at the time. For centuries the land changed hands more often than its harvests did. Cangansov took it, lost it, and took it again. Firk's kings claimed it when they felt ambitious and forgot it when they didn't. The march-lords learned a simple lesson from all of it: the only ground that stays yours is the ground you can hold without help.

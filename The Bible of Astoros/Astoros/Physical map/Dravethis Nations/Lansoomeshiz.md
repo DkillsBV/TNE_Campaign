@@ -1,5 +1,7 @@
 _The green heartland below Untore_
 
+![[Lansoomeshiz heraldry.png|700]]
+
 ### The Refuge That Became a Nation
 
 Lansoomeshiz began as nothing at all — dense, unclaimed woodland nobody wanted enough to hold, which made it perfect for people who had nowhere else to go. Over generations it quietly filled with refugees: halflings displaced by Cangansov's endless border wars, gnome artisans fleeing debt or persecution, orcs who'd left Manorn Nore rather than live by the Reckoning, and tiefling families unwelcome anywhere doctrine ruled. Scattered hidden hamlets slowly stitched into villages, then provinces, then — almost by accident — a nation, simply because there were finally enough people here to call it one.
