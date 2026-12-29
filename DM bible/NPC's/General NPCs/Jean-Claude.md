@@ -6,8 +6,6 @@ The man at the front of the carriage. He comes from [[Antwin — Capital of the 
 
 He drove them the whole 5000 km. He is polite, patient and very well informed, and he has an answer to every question. Most of the time the answer is right.
 
-"Clode" is a working name. Change it whenever you like.
-
 ## The joke he starts with
 
 He has been sitting there for more than four months, and nobody ever asked him anything. Play him as if he was always there, because he was.
@@ -68,7 +66,7 @@ He doesn't know what it is called. "I asked. It is still thinking about it." **L
 [[Old Man Lepont]] has the water, and he has the road. One of them is always right, and nobody understands him. The other one is always clear, and sometimes wrong.
 
 - He is the only person who tries to write down what [[Old Man Lepont]] says. He has filled eleven pages. He has understood one word.
-- [[Old Man Lepont]] pronounces his name perfectly. It is the only name he ever gets right.
+- [[Old Man Lepont]] pronounces his name perfectly. It is the only name he ever gets right. He is very moved by it, because his own name is Jean-François. "Anoz-ZAIR JEAN!" (Another Jean!) From then on they are family, whether Jean-Claude likes it or not.
 - [[Hild]] sometimes reads over his shoulder and corrects the spelling.
 
 ## Where he is

@@ -8,7 +8,7 @@
 [[Commander Torgrim Ashvein]]
 [[Isaveth Aupeth]]
 [[Old Man Lepont]]
-[[Clode]]
+[[Jean-Claude]]
 [[Hild]]
 
 ## Adventure 1
