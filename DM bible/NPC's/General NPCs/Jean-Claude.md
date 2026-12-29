@@ -96,19 +96,31 @@ That is what he said to [[Hild]] when he came home and she didn't know his face 
 
 ### He learns to understand him
 
-As time goes on, he understands his brother a little better every time. It isn't magic. He just keeps listening. And with the words, the memories come back too.
+By the end of adventure 1 he understands his brother. It isn't magic. He just keeps listening. And with the words, the memories come back too.
 
 | When | What he understands | What comes back |
 |---|---|---|
-| Adventure 1, first meeting | Nothing | Nothing. He sleeps badly that night, and dreams of snow |
-| Adventure 1, later on | One word. "Soup. He definitely said soup." He is so proud that he underlines it twice | He suddenly knows how that soup tasted. He has never had it in Antwin |
-| Adventure 2, at the start | Half a sentence, always the wrong half. "Something about a goat." | He hums a song on the road. [[Hild]] knows how it goes on |
-| Adventure 2, later on | Whole sentences, if the old man is tired and talks a bit slower | He calls [[Hild]] by her name before anybody has told him what it is |
-| Adventure 3 | Nearly everything | See the idea below |
+| The first meeting in Anvilford | Nothing | Nothing. He sleeps badly that night, and dreams of snow |
+| The first battle | Nothing, but he hears [[Hild]] call "Papa" | He cries for a man he doesn't know, and can't explain why |
+| While the party is captured | One word, then half a sentence, always the wrong half. "Something about a goat." | The taste of the soup. A song. He hums it, and [[Hild]] knows how it goes on |
+| Quests 2 and 3 | Whole sentences, if the old man is tired and talks a bit slower | He calls [[Hild]] his niece, stops, and asks her if that is right. "Yes." |
+| After the second battle | Everything | Everything. See *When he remembers* |
 
 - **At the table:** let him translate now and then, next to [[Hild]]. In the beginning he is completely wrong, and she just says "No." Later she says nothing, because it is right.
-- **Near the end** he laughs at one of [[Old Man Lepont]]'s jokes. Out loud, at the right moment, before [[Hild]] has said anything. The old man stops in the middle of his sentence. Nobody has ever done that.
+- **Just before the second battle** he laughs at one of [[Old Man Lepont]]'s jokes. Out loud, at the right moment, before [[Hild]] has said anything. The old man stops in the middle of his sentence. Nobody has ever done that.
 - **He is the only one besides [[Hild]] who ever learns it,** and he learned it the same way she did: "I listened."
+
+### While the party is captured: he follows them
+
+The players aren't there for this. They hear about it later, from him.
+
+[[Vashtera Aupeth III]] strikes [[Old Man Lepont]] down, and [[Hild]] carries him away. Jean-Claude doesn't know them. But he turns the carriage around and drives after her.
+
+> **He:** "Forgive me. You shouldn't have to carry him alone."
+
+She looks at him for a long time. Then she lays her father down between the books. They drive all night without saying anything, and he cries the whole way. In the morning a voice behind him says: "Zees PEE-low eez too HARD." (This pillow is too hard.) He drives the carriage into a ditch.
+
+From then on he stays with them. The road runs along the river, so the carriage and the ferry go the same way, and in the evening they sit at one fire. The old man talks, [[Hild]] coils her rope, and Jean-Claude writes it down. That is where he learns it.
 
 ### How the party finds out
 
@@ -120,15 +132,17 @@ Leave little things lying around, and let them put it together themselves:
 
 If they ask [[Old Man Lepont]], he tells them the truth, and nobody understands it. If they ask [[Hild]]: "He has to remember it himself."
 
-### Idea: when he remembers (not final)
+### When he remembers
 
-On the very first page of the oldest book in the carriage, in his own handwriting, there is one sentence that he has never been able to place:
+After the second battle of Anvilford, on the evening of the same day. On the very first page of the oldest book in the carriage, in his own handwriting, there is one sentence that he has never been able to place:
 
 > *My brother talks too fast. Listen anyway.*
 
-The party can find it, or he reads it out himself, on an evening when [[Old Man Lepont]] is sitting right there. He looks at the page. He looks at the old man, who is talking, as always. And this time he understands every word of it, and he knows who is saying it.
+He reads it out to the party, because he thinks it is a strange sentence. [[Old Man Lepont]] is sitting right there. He looks at the page. He looks at the old man, who is talking, as always. And this time he understands every word of it, and he knows who is saying it.
 
 > **Jean-Claude:** "...Jean-François. Slower, please. I have missed three hundred years."
+
+From adventure 2 on there are three of them. He translates everything his brother says, in full, with footnotes. [[Hild]] still says: "He says hello."
 
 ## Where he is
 
@@ -137,9 +151,9 @@ The party can find it, or he reads it out himself, on an evening when [[Old Man 
 | On the road to [[Unton]] | At the front. Nobody noticed |
 | Anvilford, before the battle | At the Hitching Well, brushing the elk and asking everybody about the town |
 | The first battle | He fills the carriage with people who can't walk and drives them to the walls of Dunmarch Hold. He is terrified the whole time, and he goes back twice |
-| While the party is captured | He looks for them. He has worked out the three roads they could come back on. He waits at the wrong two first |
-| Quests 2 and 3 | He finds them in [[Cangansov]]. "You are late. Or I am early. I have it written down somewhere." From here on they have the carriage again |
-| Adventures 2 and 3 | Wherever there is a road. The elk doesn't like ships |
+| While the party is captured | He follows his brother and his niece, without knowing that they are. See *While the party is captured: he follows them* |
+| Quests 2 and 3 | The three of them are waiting in [[Cangansov]]. "You are late. Or we are early. I have it written down somewhere." From here on the party has the carriage again |
+| Adventures 2 and 3 | With his family. Wherever there is a road, he has the carriage, and where the road stops, the ferry is waiting. The elk doesn't like ships |
 
 ## What he wants from the party
 
