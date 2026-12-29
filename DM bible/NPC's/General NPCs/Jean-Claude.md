@@ -90,9 +90,25 @@ The old man drops his pole. He walks up to the carriage and starts talking, fast
 That is what he said to [[Hild]] when he came home and she didn't know his face either (see [[Their will and its child]]). The players may recognise the line if they have read the story. Don't point it out.
 
 - **What [[Hild]] says,** if they ask what that was about: "He says hello." She waits longer than usual before she says it.
-- **Afterwards** [[Old Man Lepont]] tells him everything, at every river: who he is, who they were, about [[Vaskor, the Stolen Crown]] and the last seal. Jean-Claude doesn't understand a word, but he writes it all down, because he feels that he should. He doesn't know why.
+- **Afterwards** [[Old Man Lepont]] tells him everything, at every river: who he is, who they were, about [[Vaskor, the Stolen Crown]] and the last seal. At first Jean-Claude doesn't understand a word, but he writes it all down, because he feels that he should. He doesn't know why. See *He learns to understand him*.
 - **[[Old Man Lepont]] pronounces his name perfectly.** It is the only name he ever gets right.
 - **[[Hild]] saves him the dry seat.** He thinks that she does that for everybody.
+
+### He learns to understand him
+
+As time goes on, he understands his brother a little better every time. It isn't magic. He just keeps listening. And with the words, the memories come back too.
+
+| When | What he understands | What comes back |
+|---|---|---|
+| Adventure 1, first meeting | Nothing | Nothing. He sleeps badly that night, and dreams of snow |
+| Adventure 1, later on | One word. "Soup. He definitely said soup." He is so proud that he underlines it twice | He suddenly knows how that soup tasted. He has never had it in Antwin |
+| Adventure 2, at the start | Half a sentence, always the wrong half. "Something about a goat." | He hums a song on the road. [[Hild]] knows how it goes on |
+| Adventure 2, later on | Whole sentences, if the old man is tired and talks a bit slower | He calls [[Hild]] by her name before anybody has told him what it is |
+| Adventure 3 | Nearly everything | See the idea below |
+
+- **At the table:** let him translate now and then, next to [[Hild]]. In the beginning he is completely wrong, and she just says "No." Later she says nothing, because it is right.
+- **Near the end** he laughs at one of [[Old Man Lepont]]'s jokes. Out loud, at the right moment, before [[Hild]] has said anything. The old man stops in the middle of his sentence. Nobody has ever done that.
+- **He is the only one besides [[Hild]] who ever learns it,** and he learned it the same way she did: "I listened."
 
 ### How the party finds out
 
@@ -110,7 +126,9 @@ On the very first page of the oldest book in the carriage, in his own handwritin
 
 > *My brother talks too fast. Listen anyway.*
 
-The party can find it, or he reads it out himself, on an evening when [[Old Man Lepont]] is sitting right there. He looks at the page. He looks at the old man. And then, for the first time, he understands a whole sentence.
+The party can find it, or he reads it out himself, on an evening when [[Old Man Lepont]] is sitting right there. He looks at the page. He looks at the old man, who is talking, as always. And this time he understands every word of it, and he knows who is saying it.
+
+> **Jean-Claude:** "...Jean-François. Slower, please. I have missed three hundred years."
 
 ## Where he is
 
