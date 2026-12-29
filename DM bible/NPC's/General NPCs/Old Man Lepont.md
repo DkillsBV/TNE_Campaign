@@ -69,6 +69,10 @@ His full name is **Jean-François Lepont**, Jeff for short. Your players will he
 
 [[Hild]] is his daughter and his deckhand, a tall, calm goliath woman who understands him perfectly. He talks for a full minute, waving his arms. Then she says: "He says hello." She has her own page.
 
+## His brother
+
+[[Jean-Claude]], who drives the party's carriage, is his little brother. He is very proud of him and tells him everything. Jean-Claude has never understood any of it. He pronounces his name perfectly, and it is the only name he ever gets right.
+
 ## What he looks like
 
 Small and brown from the sun, with a white moustache that moves before the words come out. He wears a straw hat with a fish hook in it and a coat with far too many pockets. He laughs at his own jokes, and nobody knows which parts are the jokes.
@@ -203,7 +207,7 @@ Like Loki, he dies dozens of times during the campaign, and he always comes back
 - **The first time, play it straight.** Big, sad and heroic, with last words. Let them mourn him. Then let him wave at them from the next river. This is the first battle of Anvilford.
 - **After that, it gets sillier every time.** By the fifth death nobody should even stand up.
 - **It never helps the party.** He doesn't die to win a fight or to save somebody.
-- **Only he and [[Hild]] come back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
+- **Only he, [[Hild]] and [[Jean-Claude]] come back.** When somebody else dies, it is real. That is why his line for when they lose somebody is serious.
 - **[[Hild]] keeps count.** She cuts a notch in his pole every time. If they look at the pole closely, it is almost all notches.
 
 | How he dies | His last words | What it actually is | When he is back |

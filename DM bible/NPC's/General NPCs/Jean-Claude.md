@@ -1,4 +1,4 @@
-Carriage driver · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
+Brother of [[Old Man Lepont]] and driver of the carriage · Recurring NPC, all adventures · Does not fight · Homebrew (new NPC)
 
 ## Who he is
 
@@ -47,7 +47,7 @@ The party can ask him anything about the world: roads, nations, customs, history
 3. **If a player doubts him,** he is delighted. He looks it up again, finds his mistake and gives the right answer. So it always pays off to listen to him, and it always pays off to think for yourself as well.
 4. **He never decides for them.** He knows the road. They know where they want to go.
 
-**What he doesn't know:** anything secret. He has never heard of [[Vaskor, the Stolen Crown]], and he doesn't know what is wrong in [[Empire of Am Aupeth]]. If they ask him, he says so. If they tell him, he writes it down and sleeps badly.
+**What he doesn't know:** anything secret. As far as he knows he has never heard of [[Vaskor, the Stolen Crown]], and he doesn't know what is wrong in [[Empire of Am Aupeth]]. If they ask him, he says so. If they tell him, he writes it down and sleeps badly.
 
 ## His book
 
@@ -63,11 +63,28 @@ He doesn't know what it is called. "I asked. It is still thinking about it." **L
 
 ## Him and Old Man Lepont
 
+They are **brothers**. Jean-François and Jean-Claude. The party doesn't know this at first, and neither of them thinks it is worth mentioning.
+
 [[Old Man Lepont]] has the water, and he has the road. One of them is always right, and nobody understands him. The other one is always clear, and sometimes wrong.
 
-- He is the only person who tries to write down what [[Old Man Lepont]] says. He has filled eleven pages. He has understood one word.
-- [[Old Man Lepont]] pronounces his name perfectly. It is the only name he ever gets right. He is very moved by it, because his own name is Jean-François. "Anoz-ZAIR JEAN!" (Another Jean!) From then on they are family, whether Jean-Claude likes it or not.
-- [[Hild]] sometimes reads over his shoulder and corrects the spelling.
+- **Long ago** he was a goliath from [[Kingdom of Taginumn|Taginumn]] too, the younger brother. Jean-François only wanted power. Jean-Claude only wanted to read. When [[Old Man Lepont]] could do whatever he wanted, he asked his little brother what he would like. "To fit between the shelves." So he became a thin human and went to [[Grael]], to the records.
+- **He doesn't age and he can't die, and he doesn't know it.** [[Old Man Lepont]] shares his gift with him, just like with [[Hild]]. He has told him so, many times. Jean-Claude didn't understand a word of it. He thinks the air in Antwin is good for him. That is why he is really terrified in a battle, and really brave when he goes back.
+- **The same goes for everything else.** [[Old Man Lepont]] has told him about [[Vaskor, the Stolen Crown]] and the last seal as well. He wrote it down. He has filled eleven pages, and he has understood one word: "soup".
+- **Even as children** he couldn't follow him. "He has always talked like that. Mother just nodded."
+- **[[Hild]] is his niece.** She calls him "Uncle", but only when nobody is listening. She sometimes reads over his shoulder and corrects the spelling.
+- **They love each other very much** and have never had a conversation.
+
+### How the party finds out
+
+Let it slip out by accident, and let it be the most normal thing in the world to him.
+
+> **A player:** "Do you know that ferryman?"
+>
+> **He:** "Jean-François? Naturally. He is my brother." He turns a page. "Did nobody ask?"
+
+A good moment is after [[Old Man Lepont]]'s first death has already turned out to be an act.
+
+If they look carefully, there is one thing all three of them have in common: the eyes.
 
 ## Where he is
 
@@ -92,4 +109,4 @@ To hear how it really was. He knows the whole world from paper, and they are the
 
 ## Stats
 
-He does not fight, so he has no stat block. If he ever needs one, use an official 5.5e (2024) stat block such as Commoner.
+He does not fight, so he has no stat block. If he ever needs one, use an official 5.5e (2024) stat block such as Commoner. If he does die, he is back the next time they need the carriage. "I must have dozed off." It doesn't count as a death, just like with his brother.
