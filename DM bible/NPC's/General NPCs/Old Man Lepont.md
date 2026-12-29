@@ -71,7 +71,7 @@ His full name is **Jean-François Lepont**, Jeff for short. Your players will he
 
 ## His brother
 
-[[Jean-Claude]], who drives the party's carriage, is his little brother. He is very proud of him and tells him everything. Jean-Claude has never understood any of it. He pronounces his name perfectly, and it is the only name he ever gets right.
+[[Jean-Claude]], who drives the party's carriage, is his little brother. They last saw each other 300 years ago, and Jean-Claude has forgotten him. He knows it, and he doesn't blame him for it. He pronounces his name perfectly, and it is the only name he ever gets right. How they meet again is on [[Jean-Claude]]'s page.
 
 ## What he looks like
 

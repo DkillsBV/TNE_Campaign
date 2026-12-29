@@ -12,7 +12,7 @@ A tiny old gnome with a goliath daughter who is three times his size: he sees no
 
 She calls him by his first name, Jean-François, but nobody ever hears it properly. She swallows half of it, so it comes out as one quick **"Zhfraswah"**. If somebody asks what she just said: "His name." She doesn't say it again. She never calls him Dad in front of other people, so the party can take her for just his deckhand until he dies for the first time.
 
-[[Jean-Claude]], the driver of the carriage, is her uncle. She calls him that too, but only when nobody is listening.
+[[Jean-Claude]], the driver of the carriage, is her uncle. He hasn't seen her for 300 years and has forgotten her. She calls him "Uncle" only when she thinks that nobody is listening.
 
 ## What she looks like
 

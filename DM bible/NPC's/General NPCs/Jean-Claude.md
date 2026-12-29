@@ -63,28 +63,54 @@ He doesn't know what it is called. "I asked. It is still thinking about it." **L
 
 ## Him and Old Man Lepont
 
-They are **brothers**. Jean-François and Jean-Claude. The party doesn't know this at first, and neither of them thinks it is worth mentioning.
+They are **brothers**, Jean-François and Jean-Claude. They last saw each other 300 years ago, and Jean-Claude has forgotten him. He has forgotten [[Hild]] too, who is his niece.
 
 [[Old Man Lepont]] has the water, and he has the road. One of them is always right, and nobody understands him. The other one is always clear, and sometimes wrong.
 
+### What happened
+
 - **Long ago** he was a goliath from [[Kingdom of Taginumn|Taginumn]] too, the younger brother. Jean-François only wanted power. Jean-Claude only wanted to read. When [[Old Man Lepont]] could do whatever he wanted, he asked his little brother what he would like. "To fit between the shelves." So he became a thin human and went to [[Grael]], to the records.
-- **He doesn't age and he can't die, and he doesn't know it.** [[Old Man Lepont]] shares his gift with him, just like with [[Hild]]. He has told him so, many times. Jean-Claude didn't understand a word of it. He thinks the air in Antwin is good for him. That is why he is really terrified in a battle, and really brave when he goes back.
-- **The same goes for everything else.** [[Old Man Lepont]] has told him about [[Vaskor, the Stolen Crown]] and the last seal as well. He wrote it down. He has filled eleven pages, and he has understood one word: "soup".
-- **Even as children** he couldn't follow him. "He has always talked like that. Mother just nodded."
-- **[[Hild]] is his niece.** She calls him "Uncle", but only when nobody is listening. She sometimes reads over his shoulder and corrects the spelling.
-- **They love each other very much** and have never had a conversation.
+- **Neither of them meant it to be this long.** The one was reading, and the other was telling a story. Then it was 300 years later.
+- **He read so much that he forgot.** Every new book pushed an old memory off the back of the shelf. The first ones to go were the oldest: the snow, his mother, his brother, his niece.
+- **He doesn't age and he can't die, and he doesn't know it.** [[Old Man Lepont]] shares his gift with him, just like with [[Hild]]. He thinks he is fifty-four. He has been fifty-four for a very long time. That is why he is really terrified in a battle, and really brave when he goes back.
+- **The signs are there.** He once found a ledger in Antwin that was 280 years old. "Whoever wrote this had lovely handwriting," he says. "Very like mine."
+
+### When they meet again
+
+This is at the river in Anvilford, before the battle. [[Old Man Lepont]] recognises him straight away. So does [[Hild]].
+
+The old man drops his pole. He walks up to the carriage and starts talking, faster than ever, with tears in his eyes. Jean-Claude listens politely until he is finished.
+
+> **Jean-Claude:** "I'm so sorry. Have we met?"
+>
+> *The old man goes quiet. It is the only time in the whole campaign that he has no answer. He looks at his hat for a while. Then he puts it back on, and smiles.*
+>
+> **Old Man Lepont:** "No-boh-DEE. But I owe yoo a great man-ee stoh-REES." (Nobody. But I owe you a great many stories.)
+
+That is what he said to [[Hild]] when he came home and she didn't know his face either (see [[Their will and its child]]). The players may recognise the line if they have read the story. Don't point it out.
+
+- **What [[Hild]] says,** if they ask what that was about: "He says hello." She waits longer than usual before she says it.
+- **Afterwards** [[Old Man Lepont]] tells him everything, at every river: who he is, who they were, about [[Vaskor, the Stolen Crown]] and the last seal. Jean-Claude doesn't understand a word, but he writes it all down, because he feels that he should. He doesn't know why.
+- **[[Old Man Lepont]] pronounces his name perfectly.** It is the only name he ever gets right.
+- **[[Hild]] saves him the dry seat.** He thinks that she does that for everybody.
 
 ### How the party finds out
 
-Let it slip out by accident, and let it be the most normal thing in the world to him.
+Leave little things lying around, and let them put it together themselves:
 
-> **A player:** "Do you know that ferryman?"
->
-> **He:** "Jean-François? Naturally. He is my brother." He turns a page. "Did nobody ask?"
+1. All three of them have the same eyes.
+2. [[Hild]] calls him "Uncle" once, when she thinks that nobody is listening.
+3. His handwriting is in a book that is much older than he is.
 
-A good moment is after [[Old Man Lepont]]'s first death has already turned out to be an act.
+If they ask [[Old Man Lepont]], he tells them the truth, and nobody understands it. If they ask [[Hild]]: "He has to remember it himself."
 
-If they look carefully, there is one thing all three of them have in common: the eyes.
+### Idea: when he remembers (not final)
+
+On the very first page of the oldest book in the carriage, in his own handwriting, there is one sentence that he has never been able to place:
+
+> *My brother talks too fast. Listen anyway.*
+
+The party can find it, or he reads it out himself, on an evening when [[Old Man Lepont]] is sitting right there. He looks at the page. He looks at the old man. And then, for the first time, he understands a whole sentence.
 
 ## Where he is
 
