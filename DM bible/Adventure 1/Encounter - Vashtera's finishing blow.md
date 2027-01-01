@@ -38,7 +38,7 @@ The conscripts and shieldbearers are fodder that die to any hit, so XP values do
 
 ## The battle mages
 
-A handful of mages stand at the edge of the forest, far behind the soldiers. They don't count towards the 100, and they don't fight the party. They carve up the ground.
+A handful of mages stand at the edge of the forest, far behind the soldiers. They don't count towards the 100, and they don't fight the party. They carve up the ground. They are just normal magic users: their magic has nothing to do with [[Vaskor, the Stolen Crown|Vaskor]].
 
 - **When:** later in the battle, from round 3, when the second group pushes in.
 - **What the party sees:** the ground tears open. Long cracks run from the forest across the field, through the ditch and the palisade, and into parts of the Ironfield. Tents and buildings fall in, and the water from the ditch pours into the cracks.
