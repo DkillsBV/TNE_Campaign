@@ -8,7 +8,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 
 ## Adventure 1
 
-- [ ] **Where the party wakes up** after the first battle of Anvilford. A keep or something like it, the exact place is open.
+- [x] **Where the party wakes up** after the first battle of Anvilford. In [[Marenne and Solenne — The Two Sisters|Marenne]], one of two small towns on the river just south of the seal lake, in the cellar under the tithe barn. See [[Encounter - Vashtera's finishing blow]].
 - [x] **Where the party ends up after the seal.** In the capital of [[Empire of Am Aupeth]], where [[Vashtera Aupeth III]] tries to win them over. Quest 1 is getting out. See [[After the seal - Three quests]].
 
 ## Adventure 2
