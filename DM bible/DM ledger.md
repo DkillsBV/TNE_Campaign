@@ -1,3 +1,5 @@
+> **What this campaign is about:** accept the power, and still accept that you are the one who needs to listen to others.
+
 ## Whole campaign
 [[Open threads]]
 [[Voice cheat sheet]]
@@ -6,6 +8,7 @@
 [[Commander Torgrim Ashvein]]
 [[Isaveth Aupeth]]
 [[Old Man Lepont]]
+[[Jean-Claude]]
 [[Hild]]
 
 ## Adventure 1

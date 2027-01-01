@@ -8,6 +8,7 @@ ONLY FOR THE DM · All voices on one page · The full version is on everybody's 
 |---|---|---|---|
 | **[[Old Man Lepont]]** | Rough, breathy, heavy French accent, all in one breath | Hunched, hands always waving | "Me, I fohl een ze ree-VAIR... evree DAY!" |
 | **[[Hild]]** | Your own, a bit lower, flat and slow. Wait a second first | Straight, still, no smile | "You didn't ask." |
+| **[[Jean-Claude]]** | Your own, a bit lighter, clear and polite. "Ah" first | Pushes up his glasses, looks at a page | "Left here. ... That is a lake." |
 
 ## Anvilford: Coppercross and Hitchwell
 
