@@ -31,7 +31,7 @@ ONLY FOR THE DM · Things that are not decided yet · Tick one off once it has a
 - [ ] **How Old Man Lepont gets from one river to the next.**
 - [x] **[[Jean-Claude]], the carriage driver.** The party has already seen him.
 - [x] **When [[Jean-Claude]] remembers his brother.** By the end of adventure 1. See his page.
-- [x] **The name of the elk.** It has none. [[Jean-Claude]] just calls it "buddy".
+- [ ] **The name of the elk.** The players get to name him. Until then [[Jean-Claude]] just calls him "buddy".
 - [x] **How Old Man Lepont helps the party.** They meet him regularly, and he gives them Heroic Inspiration, a little healing and a tip before the fight. See his page.
 - [ ] **[[Hild]].** Why she is on a ferry when she swore the Long Oath.
 - [ ] **A Magneto-like character.** Wanted for the world, not written yet.

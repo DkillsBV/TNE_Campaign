@@ -59,7 +59,7 @@ He leaves nothing out and judges nobody. If they ever read a page, they see them
 
 The carriage is about 20 m long and is pulled by one ancient elk. He is very fond of it and a little afraid of it.
 
-It has no name. Jean-Claude just calls it "buddy".
+He has no name yet. Jean-Claude just calls him "buddy". **Let the players name him.**
 
 ## Him and Old Man Lepont
 
