@@ -8,7 +8,7 @@ He drove them the whole 5000 km. He is polite, patient and very well informed, a
 
 ## The joke he starts with
 
-He has been sitting there for more than four months, and nobody ever asked him anything. Play him as if he was always there, because he was.
+The party has already seen him: he has been sitting at the front for more than four months. Play him as if he was always there, because he was.
 
 > **A player:** "What's your name, actually?"
 >
@@ -59,7 +59,7 @@ He leaves nothing out and judges nobody. If they ever read a page, they see them
 
 The carriage is about 20 m long and is pulled by one ancient elk. He is very fond of it and a little afraid of it.
 
-He doesn't know what it is called. "I asked. It is still thinking about it." **Let the players name it.**
+It has no name. Jean-Claude just calls it "buddy".
 
 ## Him and Old Man Lepont
 
@@ -148,7 +148,7 @@ From adventure 2 on there are three of them. He translates everything his brothe
 
 | When | Where |
 |---|---|
-| On the road to [[Unton]] | At the front. Nobody noticed |
+| On the road to [[Unton]] | At the front. The party has seen him |
 | Anvilford, before the battle | At the Hitching Well, brushing the elk and asking everybody about the town |
 | The first battle | He fills the carriage with people who can't walk and drives them to the walls of Dunmarch Hold. He is terrified the whole time, and he goes back twice |
 | While the party is captured | He follows his brother and his niece, without knowing that they are. See *While the party is captured: he follows them* |
