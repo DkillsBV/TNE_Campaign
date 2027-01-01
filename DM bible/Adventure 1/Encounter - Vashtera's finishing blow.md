@@ -8,6 +8,8 @@ The army wears the party down. [[Vashtera Aupeth III]] arrives when they are alr
 
 The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]], at the bottom of Dravethis. The town of [[Anvilford — Border Town of Unton|Anvilford]] lies in [[Unton]], with the border on its western side. The battle is fought in the open ground west of the town, beyond the Ironfield army camp. The party is in [[Anvilford — Border Town of Unton|Anvilford]] gathering information before the fight. Dunmarch Hold, the capital of an old country, is part of the town. The scar at the heart of the empire is within reach to the north-west, which fits the clues in [[The Price of the First Crown]].
 
+A forest lies between the two camps, with the old road running through it. Unton has cut back the trees on its own side, so there are about 130 m of open field in front of the Ironfield. Behind that field are a ditch filled from the river and a wooden palisade with watchtowers. The road crosses the ditch on two wooden bridges and enters the camp through a gate.
+
 ## The battle at large
 
 - **Am Aupeth:** about 2,500 soldiers cross the border. [[Vashtera Aupeth III]] is their general and leads them directly, with no other commander above the four Sergeants' groups. She does not fight until the moment she arrives.
@@ -26,13 +28,26 @@ The southern end of the border between [[Unton]] and the [[Empire of Am Aupeth]]
 
 ## The forces
 
-All human (the orcs only come with the big army, in the second battle), all melee only, no ranged attacks. About 100 soldiers on the battlefield in total:
+All human (the orcs only come with the big army, in the second battle), all melee only, no ranged attacks. About 100 soldiers on the battlefield in total: The battle mages below are the one exception, and they never aim at the party.
 
 - 70 [[Imperial Conscript]] (1 HP each)
 - 25 [[Imperial Shieldbearer]] (1 HP each)
 - 4 [[Imperial Sergeant]] (27 HP each, one per group of about 25)
 
 The conscripts and shieldbearers are fodder that die to any hit, so XP values do not reflect their threat. Their danger is numbers: many attacks at once, often with advantage.
+
+## The battle mages
+
+A handful of mages stand at the edge of the forest, far behind the soldiers. They don't count towards the 100, and they don't fight the party. They carve up the ground.
+
+- **When:** later in the battle, from round 3, when the second group pushes in.
+- **What the party sees:** the ground tears open. Long cracks run from the forest across the field, through the ditch and the palisade, and into parts of the Ironfield. Tents and buildings fall in, and the water from the ditch pours into the cracks.
+- **What it does:** it breaks the Unton line into pieces, so the soldiers can't help each other anymore. That is why the line slowly gives ground.
+- **In the party's sector:** a crack or a crater can run through the battlefield as difficult terrain. It doesn't do damage by itself.
+
+The battlefield after the mages are done:
+
+![[AnvilfordMapBattle.png|700]]
 
 ## Setup
 
