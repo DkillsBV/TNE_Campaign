@@ -31,5 +31,5 @@ The western town, on the river, with about 250 people. The road from the north-w
 The eastern town, with about 350 people. It lives from its sheep and from the road.
 
 - **The registry hall:** the blue-roofed building on the square. This is where the empire keeps the lists of who counts as a citizen and who doesn't.
-- **The sheep market:** the pens on the east side.
+- **The sheep meadow:** a fenced meadow on the east side. On market days the sheep are sold on the square.
 - **The rows:** two lines of small houses on the south side, for the halflings and gnomes who work here. They are not citizens, and they live apart from the others.
